@@ -1,6 +1,6 @@
 # Nursing practice questions with answers
 
-376 free practice questions for nursing students and their instructors: 216 dosage calculation problems, 100 NCLEX-RN questions and 60 questions for the CNA written exam. Every answer is explained. Take them as a PDF, a Word file, a quiz for Canvas or Moodle, or flashcards for Anki.
+616 free practice questions for nursing students and their instructors: 216 dosage calculation problems, 100 NCLEX-RN questions and 300 questions for the CNA written exam. Every answer is explained. Take them as a PDF, a Word file, a quiz for Canvas or Moodle, or flashcards for Anki.
 
 Answer them on screen, free and without signing up: [dosage calculation practice](https://nursingjobs.now/dosage-calculation-practice?utm_source=github&utm_medium=question-bank), [NCLEX-RN practice questions](https://nursingjobs.now/nclex-practice-questions?utm_source=github&utm_medium=question-bank), [CNA practice test](https://nursingjobs.now/cna-practice-test?utm_source=github&utm_medium=question-bank).
 
@@ -46,7 +46,11 @@ The same questions as an [Anki deck](files/nclex-rn/nclex-rn-practice-questions.
 
 | Set | Questions | PDF | Word | Canvas | Moodle |
 |---|---|---|---|---|---|
-| [Whole test](https://nursingjobs.now/cna-practice-test?utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-with-answers.pdf) | [Word](files/cna/cna-practice-test-with-answers.docx) | [Canvas](files/cna/cna-practice-test-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-with-answers-moodle.txt) |
+| [Practice test 1](https://nursingjobs.now/cna-practice-test?utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-with-answers.pdf) | [Word](files/cna/cna-practice-test-with-answers.docx) | [Canvas](files/cna/cna-practice-test-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-with-answers-moodle.txt) |
+| [Practice test 2](https://nursingjobs.now/cna-practice-test?test=2?utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-2-with-answers.pdf) | [Word](files/cna/cna-practice-test-2-with-answers.docx) | [Canvas](files/cna/cna-practice-test-2-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-2-with-answers-moodle.txt) |
+| [Practice test 3](https://nursingjobs.now/cna-practice-test?test=3?utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-3-with-answers.pdf) | [Word](files/cna/cna-practice-test-3-with-answers.docx) | [Canvas](files/cna/cna-practice-test-3-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-3-with-answers-moodle.txt) |
+| [Practice test 4](https://nursingjobs.now/cna-practice-test?test=4?utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-4-with-answers.pdf) | [Word](files/cna/cna-practice-test-4-with-answers.docx) | [Canvas](files/cna/cna-practice-test-4-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-4-with-answers-moodle.txt) |
+| [Practice test 5](https://nursingjobs.now/cna-practice-test?test=5?utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-5-with-answers.pdf) | [Word](files/cna/cna-practice-test-5-with-answers.docx) | [Canvas](files/cna/cna-practice-test-5-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-5-with-answers-moodle.txt) |
 
 The same questions as an [Anki deck](files/cna/cna-practice-test.apkg).
 

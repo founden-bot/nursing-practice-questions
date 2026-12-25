@@ -1,0 +1,484 @@
+// CNA practice test 5: 60 questions with answers
+// From https://nursingjobs.now/cna-practice-test, CC BY 4.0: free to use and change for your class with this line. NNAAP® is a registered trademark of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your instructor, your facility's policy or the care plan. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: CNA practice test 5: 60 questions with answers
+
+::bn-85::A resident with arthritis has stiff, sore hands. The care plan allows heat or cold. Which should be used?{
+~Cold, because it works best for everyone
+=The one the resident finds helps most
+~Both at once, one on top of the other
+~Heat, as hot as the resident can bear
+####Relief differs from person to person, so the resident chooses. Very hot packs can burn older skin. Source\: Open RN, Nursing Assistant, chapter 11, Apply Knowledge of Body Systems to Client Care
+}
+
+::dl-53::The nurse asks the aide to apply an ice pack to a resident's knee. How should it be placed?{
+~Directly on the bare skin so it cools faster
+=With a thin towel between the pack and the skin
+~Under the knee where the resident lies on it
+~Taped on tightly and left until it has melted
+####A cloth barrier keeps cold from damaging the skin. Ice is usually left on only 15 to 20 minutes. Source\: Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs
+}
+
+::bn-86::During a bath, the nurse aide sees that a resident’s healing cut is now red, warm and swollen. What should the aide do?{
+~Cover it and check next week
+=Report it to the nurse
+~Put a warm cloth on it
+~Apply an antibiotic cream
+####Redness, warmth and swelling are signs of infection. Treating a wound is not the aide’s job. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}
+
+::em-21::A dying resident no longer responds and breathes through an open mouth. The lips look dry. What care should the nurse aide give?{
+~Put ice cubes in the resident's mouth to melt
+~Leave the mouth alone so the resident is not disturbed
+~Give sips of water through a straw every few minutes
+=Moisten the mouth with a swab often and apply lip balm
+####Frequent mouth care gives comfort. Water or ice given to an unresponsive person can cause choking. Source\: Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs
+}
+
+::ri-21::A resident needs to use the toilet but is not safe to be left alone. How can the nurse aide protect privacy?{
+~Shut the door and go to help another resident meanwhile
+~Ask the roommate to watch and call if something is wrong
+~Leave the door wide open so that help can come quickly
+=Close the door as far as possible and keep them in sight
+####Safety and privacy are both kept by closing the door as much as possible while still seeing the resident. Leaving them alone risks a fall. Source\: Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients
+}
+
+::dl-54::The nurse aide is changing bed linens. What is the right way to handle the used sheets?{
+=Roll them up without shaking and put them in the linen bag
+~Hold them against the uniform while carrying them
+~Shake each one out to find items before bagging it
+~Drop them on the floor until the new bed is made
+####Shaking spreads germs through the air, and the floor and uniform pick up or pass on germs. Source\: Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment
+}
+
+::bn-87::The nurse aide has used a blood pressure cuff on one resident and needs it for the next. What should the aide do?{
+=Clean the cuff before using it again
+~Clean it once at the end of the shift
+~Use it again if it looks clean
+~Put a paper towel under the old cuff
+####Shared equipment is cleaned between residents. A cuff can look clean and still carry germs. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}
+
+::sc-17::Before moving a resident from the bed to a chair, how does the nurse aide know how much help this resident needs?{
+~Ask a family member how it is done at home
+~Try a one-person transfer and see how it goes
+~Judge by the resident's size and weight
+=Check the transfer status in the care plan
+####The care plan gives the current transfer status. Trying it first to see can end in a fall or an injury. Source\: Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients
+}
+
+::co-17::A resident has very poor vision. What should the nurse aide do before leaving the room?{
+=Say where the call light and personal items are
+~Move the items to a neat new spot without saying
+~Wave goodbye so the resident knows the aide is going
+~Put the call light away so the cord is not in reach
+####The resident needs to know where to find things. Moving items without saying, or a silent wave, leaves the resident lost. Source\: Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care
+}
+
+::te-17::A coworker on the earlier shift often leaves rooms messy. What should the nurse aide do first?{
+~Leave that coworker’s rooms messy in return
+~Complain about the coworker to other aides
+=Talk calmly with the coworker about it
+~Ask residents to tell the coworker to do better
+####A conflict is first taken up with the person involved. Gossip and getting even hurt the team and the residents. Source\: Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting
+}
+
+::bn-88::After rinsing soapy hands, what is the right way to turn off the faucet?{
+~With the back of one wrist
+~With clean bare hands
+=With a clean paper towel
+~With the used, wet towel
+####The faucet was touched with dirty hands, so a clean paper towel keeps the washed hands clean. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}
+
+::le-13::A nurse aide’s own phone buzzes with a text while the aide is helping a resident eat. What should the aide do?{
+=Leave it until a break, away from care
+~Read it quickly while the resident chews
+~Reply if the text is from a family member
+~Ask the resident if it is fine to answer
+####Personal phones are not used in resident care areas. A quick look or the resident’s permission does not make it professional. Source\: Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace
+}
+
+::dl-55::How should a resident's fingernails be filed?{
+~Deep down into the corners on each side
+=From the outside edge toward the middle
+~Back and forth quickly across the whole nail
+~From the middle down toward the cuticle
+####Filing from each side toward the middle shapes the nail smoothly. Sawing back and forth can split nails, and digging into corners can injure skin. Source\: Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients
+}
+
+::bn-89::The nurse aide’s face mask becomes damp during care. What should the aide do?{
+~Let it dry and then reuse it
+=Change to a new, dry mask
+~Wear it until the shift ends
+~Pull it under the chin for a while
+####A damp mask may no longer block germs. It is replaced, not dried or pulled down. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}
+
+::bn-90::How should the legs of a portable full-body lift stand while it carries a resident, when there is room?{
+~One open and one closed
+~Closed, so nobody trips
+~Closed, so it turns easily
+=Open, so it stands firmly
+####Open legs give the lift a wide base, so it is least likely to tip. Close them only where there is no space, such as under some beds. Source\: Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients
+}
+
+::dl-56::Which body areas does the nurse aide wash during a daily partial bath?{
+~Arms, legs, back, feet and between the toes
+=Face, underarms, arms, hands and perineal area
+~Face, chest, back, legs, feet and hair
+~Hands, feet, chest, stomach and back
+####A partial bath cleans the face, underarms, arms, hands and perineal area. Washing the whole body every day can dry and damage older skin. Source\: Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients
+}
+
+::em-22::A resident says, "If I go to church every week, maybe God will let me get better." Which stage of grief is this?{
+~Depression
+~Acceptance
+~Denial
+=Bargaining
+####Bargaining is trying to make a deal to change the outcome. Denial is refusing to believe the loss at all. Source\: Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs
+}
+
+::ri-22::What does a long-term care ombudsman do?{
+~Orders medicines and treatments for residents who need them
+~Hires and trains the nurse aides who work in the facility
+=Works to solve residents’ complaints and protect their rights
+~Writes each resident’s care plan and changes it when needed
+####The ombudsman speaks up for residents and works on their complaints. Care plans are written by registered nurses. Source\: Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace
+}
+
+::bn-91::A resident suddenly has severe pain under the breastbone that spreads down the left arm. What is this a typical sign of?{
+~A seizure
+~A blocked airway
+=A heart attack
+~A stroke
+####Sudden pain under the breastbone that spreads to the left arm or jaw is a typical sign of a heart attack. Call the nurse at once. A stroke shows as a drooping face, a weak arm or slurred speech. Source\: Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment
+}
+
+::dl-57::During a bed bath, how should the nurse aide handle the resident's skin folds?{
+~Fill them with a thick layer of lotion
+~Leave them damp so they stay soft
+=Wash them gently and dry them well
+~Rub them hard with a towel until red
+####Moisture left in skin folds can lead to skin breakdown and infection, so they are dried well. Hard rubbing can tear fragile skin. Source\: Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients
+}
+
+::bn-92::A resident is on oxygen when the nurse aide checks oxygen saturation. What should be written down?{
+~The reading only, the same as for room air
+~The reading minus the amount the oxygen adds
+~The reading taken after removing the oxygen
+=The reading, and that the resident was on oxygen
+####The record shows whether oxygen was in use, with the device and amount. An aide does not take oxygen off to get a reading. Source\: Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data
+}
+
+::sc-18::A resident who needs help to stand has a fresh wound on the abdomen. The nurse aide was about to use a gait belt. What should the aide do?{
+~Have the resident hold on around the aide's neck
+~Put the belt right over the wound and pull it snug
+~Lift the resident under the arms instead
+=Skip the belt and check with the nurse
+####A gait belt should not be used over abdominal wounds. Lifting under the arms or by the neck can injure both people. Source\: Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients
+}
+
+::co-18::A resident says, "I'm scared about my surgery." Which reply is best?{
+="It sounds hard. What worries you most?"
+~"If I were you, I would not think about it."
+~"Why would you be scared of that?"
+~"Don't worry, everything will be fine."
+####An open question invites the resident to share. "Everything will be fine" is false comfort that ends the talk. Source\: Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting
+}
+
+::te-18::A nurse aide feels stressed and on edge after many hard shifts. Which choice is a healthy way to cope?{
+=Get enough sleep and make time to exercise
+~Take extra shifts to stay busy and distracted
+~Skip breaks so the work is finished sooner
+~Drink more coffee to get through each shift
+####Sleep and exercise lower stress. Caffeine can add to the feeling of being on edge, and skipping rest leads to burnout. Source\: Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting
+}
+
+::bn-93::A resting adult resident has a pulse of 48 beats per minute. What should the nurse aide do?{
+~Mention it at the end-of-shift report
+~Have the resident walk, then count again
+~Record it as a normal resting pulse
+=Report it to the nurse right away
+####An adult pulse below 60 or above 100 is reported at once. Exercising the resident to raise it hides the problem and may be unsafe. Source\: Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data
+}
+
+::dl-58::A resident's hands shake so much that food falls off the spoon. Which utensil is made for this problem?{
+~A nosey cup
+=A weighted spoon
+~A drinking straw
+~A plate guard
+####The heavy handle of weighted silverware slows the shaking. A nosey cup is for a person who cannot tip the head back. Source\: Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients
+}
+
+::bn-94::While washing their hands at the sink, how should the nurse aide hold them?{
+~Level with the shoulders
+~Higher than the elbows
+~Resting on the sink
+=Lower than the elbows
+####With hands lower than elbows, dirty water runs off the fingertips and not down the arms. The inside of the sink is dirty. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}
+
+::dl-59::A resident's urine output during the shift was 350 mL, 275 mL and 200 mL. What is the total output?{
+~625 mL
+~725 mL
+=825 mL
+~925 mL
+####350 + 275 + 200 \= 825 mL. Every amount from the shift is added together. Source\: Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients
+}
+
+::bn-95::Which body fluid is left out of standard precautions?{
+~Saliva
+~Urine
+~Vomit
+=Sweat
+####All blood and body fluids except sweat are treated as if they may carry germs. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}
+
+::em-23::A resident who moved in last month eats alone and says, "I don't belong here." Which action best meets the need to belong?{
+~Keep visits short so the resident learns to cope
+~Serve meals in the room so the resident is not bothered
+=Help the resident join others who share an interest
+~Tell the resident that everyone feels that way
+####Contact with people who share interests builds a sense of belonging. Eating alone in the room adds to loneliness. Source\: Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting
+}
+
+::sp-05::A new resident belongs to a religion that often limits certain foods. How should the nurse aide learn what this resident eats?{
+~Follow the usual rules of that religion
+~Serve what other residents of that faith eat
+~Leave all meat off every tray to be safe
+=Ask the resident about their own food choices
+####People of one faith or culture do not all eat the same way. Never assume a diet from a stated religion. Source\: Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs
+}
+
+::ri-23::A resident has a seat belt on the wheelchair to help them sit well. When is it NOT a restraint?{
+~When it is used only while the staff are busy
+~When the family has asked the staff to use it
+=When the resident can take it off when asked
+~When it is buckled behind the back of the chair
+####A device the resident can remove on request does not take away their freedom. A family’s wish does not change what a restraint is. Source\: Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients
+}
+
+::le-14::During a state survey, an inspector asks the nurse aide something the aide does not know. What is the best reply?{
+~“I am not allowed to talk to inspectors.”
+~“Yes, we always do that here, every time.”
+~“I think so, that is how we usually do it.”
+=“I don’t know, but I will find out for you.”
+####Give only facts to surveyors. Say when you do not know and then find out. Guessing gives information that may be wrong. Source\: Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace
+}
+
+::bn-96::A resident has a red, swollen area on the lower leg and asks for a massage there. What should the aide do?{
+~Massage firmly to bring down the swelling
+=Do not massage it, and tell the nurse
+~Put a heating pad on it, then massage
+~Massage it gently for a few minutes
+####Red or swollen areas are never massaged\: it can harm the tissue, and in a leg it may be a blood clot. Source\: Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs
+}
+
+::dl-60::Where should the urine drainage bag and tubing of a resident with a catheter be kept?{
+~Coiled tightly on the resident's stomach
+=Lower than the bladder, with no kinks
+~Level with the bladder, resting on the bed
+~Higher than the bladder, hung on an IV pole
+####Urine drains by gravity. A bag or tubing raised to bladder level or above lets urine flow back and can cause infection. Source\: Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients
+}
+
+::bn-97::What is the rule for a nurse aide’s fingernails at work?{
+~Long nails that are kept clean
+~Polished nails, even if chipped
+=Short, natural nails
+~Artificial tips under gloves
+####Artificial nails and chipped polish hold more germs, even after good hand washing, and long nails can tear gloves. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}
+
+::sc-19::A resident gets very tired partway through morning care but wants to do it without much help. What is the best plan?{
+=Split the care into parts, with rest in between
+~Do all the care for the resident to save energy
+~Hurry the resident so it is over before tiring
+~Skip dressing and grooming for the day
+####Breaking tasks into smaller parts lets the resident keep doing them. Doing everything for the resident takes away independence. Source\: Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care
+}
+
+::co-19::A nurse aide is charting on a computer in the hall and is called to help a resident. What should the aide do first?{
+~Turn the screen toward the wall and leave it open
+~Leave it open to finish more quickly later
+=Log out of the computer
+~Ask a visitor to watch the screen
+####Charts are private. An open screen can be read or used by someone else under the aide's name. Source\: Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting
+}
+
+::te-19::A resident needs two people to move from bed to chair. How should the nurse aide handle this in the day’s work?{
+=Set a time with a coworker to do the move together
+~Do it alone when the coworker seems too busy
+~Leave the resident in bed until the next shift
+~Ask a visiting family member to be the second
+####Care that needs two people is planned with coworkers at the start of the shift. Family members are not a stand-in for trained staff. Source\: Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting
+}
+
+::bn-98::A resident’s blood splashes into the nurse aide’s eye. What should the aide do?{
+~Watch for signs of illness before reporting
+~Put in eye drops and finish the care
+~Wipe the eye and report it at shift end
+=Flush the eye and tell the nurse supervisor
+####Flush right away and report, because the check after an exposure must happen at once. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}
+
+::dl-61::The nurse aide sees that a resident's stool is black and looks like tar. What should the aide do?{
+=Report it to the nurse immediately
+~Flush it and note it as a large stool
+~Offer prune juice with the next meal
+~Wait to see the next bowel movement
+####Black, tarry stool can mean bleeding inside the body and must be reported at once. The nurse may want to see it. Source\: Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients
+}
+
+::bn-99::A nurse aide touches a wet, draining wound dressing, then helps another resident without cleaning their hands. How can germs spread this way?{
+~By droplets from a cough
+~Through food or water
+~Through the air
+=By contact
+####Germs carried on unwashed hands move by contact. Airborne and droplet spread come from tiny bits breathed, coughed or sneezed out. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}
+
+::em-24::A resident who loved bingo now stays in bed, skips meals and says nothing matters anymore. What should the nurse aide do?{
+=Tell the nurse about these changes
+~Say that everyone feels sad sometimes
+~Leave the resident alone until the mood lifts
+~Tell the resident to cheer up and join in
+####Loss of interest, poor eating and hopelessness can signal depression, which can lead to suicide. The nurse must know. Source\: Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting; Open RN, Nursing Assistant, chapter 10, Provide Care for Clients Experiencing Acute and Chronic Health Conditions
+}
+
+::ri-24::What must be in place before a physical restraint is used on a resident?{
+~A written request from the family
+=An order from a health care provider
+~A note from the charge aide on duty
+~The agreement of two nurse aides
+####A restraint needs a provider’s order and facility policy must be followed. A family cannot order one. Source\: Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients
+}
+
+::dl-62::A resident has trouble sleeping at night. Which action by the nurse aide may help?{
+=Lower the noise and lights and keep the room comfortable
+~Turn on the television loudly to cover hallway sounds
+~Keep the room light on so the resident feels safe
+~Bring a cup of strong coffee at bedtime
+####Noise, light and temperature all affect sleep, so the aide keeps them comfortable. Coffee and loud sound keep a person awake. Source\: Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment
+}
+
+::bn-100::The nurse aide needs a gown, a mask, goggles and gloves. Which one is put on last?{
+~Gown
+=Gloves
+~Goggles
+~Mask
+####The order is gown, mask, goggles, then gloves, so the gloves can cover the cuffs of the gown. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}
+
+::bn-101::Which mask is needed to enter the room of a person with measles on airborne precautions?{
+=An N95 or higher respirator
+~A regular surgical mask
+~A cloth mask with two layers
+~A face shield with no mask
+####Airborne germs are tiny and float far, so a fitted respirator of N95 or higher is needed. A surgical mask does not fit closely. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}
+
+::dl-63::What should the nurse aide check before giving a meal tray to a resident?{
+~That the tray has the same food as the roommate's
+=That the name and diet on the card match the resident
+~That the family has approved each food on the tray
+~That the resident has had a bath and is fully dressed
+####Matching the name, diet, texture and liquid thickness to the resident prevents choking, allergic reactions and wrong diets. Source\: Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients
+}
+
+::bn-102::A resident is weighed while sitting in a wheelchair on a wheelchair scale. How is the true weight found?{
+~Record the number shown on the scale as it is
+~Add the chair's weight to the number on the scale
+=Subtract the weight of the chair and its attachments
+~Subtract the chair only, leaving the footrests in
+####The chair, foot pedals and cushions are all taken off the total. Leaving any of them in makes the resident seem heavier. Source\: Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data
+}
+
+::le-15::A coworker keeps making sexual jokes to a resident, who looks upset. The coworker never touches the resident. This is\:{
+~rude, but not a matter to report
+~allowed if there is no touching
+~a problem only if family complains
+=sexual abuse that must be reported
+####Sexual abuse includes acts without contact, such as sexual harassment. No touching and no family complaint are needed before reporting. Source\: Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace
+}
+
+::sc-20::It would be faster to push a resident to the dining room in a wheelchair, but the care plan says to walk with help. What should the nurse aide do?{
+~Bring the meal to the room to save the trip
+~Use the wheelchair so the meal is not late
+=Walk with the resident as the plan says
+~Use the wheelchair there and walk back later
+####Saving time this way harms the resident, who loses strength and independence. Source\: Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care
+}
+
+::co-20::Where is a suitable place for the nurse aide to give an oral report about a resident?{
+~In the elevator on the way to lunch
+=At the nurse's station, away from common areas
+~In the lounge while other residents watch television
+~In the hallway outside the dining room
+####Report is private. It is given where others cannot overhear. Source\: Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting
+}
+
+::te-20::A resident is worried about benefits and where to live after leaving the facility. Who on the team helps with this?{
+~Physical therapist
+~Dietary director
+=Social worker
+~Nurse aide
+####Social workers help with personal and emotional problems, benefits and discharge. The aide passes the worry on but does not arrange it. Source\: Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace
+}
+
+::bn-103::The nurse aide sees water spilled in the hallway where residents walk. What should the aide do?{
+~Tell residents to step over it
+=Clean it up right away
+~Finish rounds, then wipe it
+~Leave it for the next shift
+####A wet floor can cause a fall, so a spill is cleaned up at once. Source\: Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment
+}
+
+::dl-64::A resident asks to use the toilet for the fifth time in two hours. What should the nurse aide do?{
+=Help without showing annoyance, and tell the nurse
+~Offer less to drink for the rest of the day
+~Put a brief on the resident and tell them to use it
+~Ask the resident to wait until the next round
+####Help is given willingly every time, and frequent urination can be a sign of a urinary tract infection. Cutting fluids can make it worse. Source\: Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients
+}
+
+::em-25::A resident is suddenly very afraid, sweating, trembling and short of breath, and says, "I am losing control." What should the nurse aide do?{
+~Take the resident to a busy activity room
+=Stay, speak calmly and call for the nurse
+~Tell the resident there is nothing to fear
+~Leave the room so the resident can calm down
+####These can be signs of a panic attack or of a physical emergency, so the nurse is needed and the resident should not be alone. Source\: Open RN, Nursing Assistant, chapter 10, Provide Care for Clients Experiencing Acute and Chronic Health Conditions; Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting
+}
+
+::ri-25::A resident likes to sleep until 9, but the unit usually starts morning care at 7. What should the nurse aide do?{
+~Wake the resident at 7 like the others
+~Wake the resident at 7 but skip the bath
+=Plan this resident’s care for after 9
+~Tell the resident the unit times are fixed
+####Residents keep their own habits, so care is fitted to them when it can be. Unit routine alone is not a reason to wake someone. Source\: Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace
+}
+
+::bn-104::A resident with a cold is coughing and has no tissue. Where should the nurse aide teach the resident to cough?{
+~Over one shoulder
+~Toward the floor
+=Into the inside of the elbow
+~Into both bare hands
+####The elbow catches the spray and does not touch things the way hands do. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}
+
+::dl-65::A resident has an order for a mechanical soft diet. Which food fits this diet?{
+=Ground meat with soft, cooked vegetables
+~A whole grilled steak with raw carrots
+~Every food blended into a thick paste
+~Only clear broth, juice and gelatin
+####Mechanical soft food is soft or easy to mash, with ground meat. Food blended to a paste is a pureed diet. Source\: Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs
+}
+
+::bn-105::How should the nurse aide take off a used isolation gown?{
+=Pull it from the shoulders and turn it inside out
+~Grab the front and pull it over the head
+~Shake it out and then fold it soiled side out
+~Leave it tied and step out of it
+####The front of the gown is dirty. Turning it inside out from the shoulders traps the soiled side inside. Source\: Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control
+}

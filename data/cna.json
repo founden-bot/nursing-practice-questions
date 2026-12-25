@@ -1,5 +1,5 @@
 {
- "title": "CNA practice test: 60 questions with answers",
+ "title": "CNA practice test: 300 questions with answers",
  "source": "https://nursingjobs.now/cna-practice-test",
  "license": "CC BY 4.0",
  "notes": "NNAAP® is a registered trademark of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your instructor, your facility's policy or the care plan.",
@@ -1023,6 +1023,4091 @@
    "reason": "Bending the knees with the feet apart lets the legs do the work and protects the back.",
    "sources": [
     "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "bn-22",
+   "question": "Where should the thermometer probe be placed for an oral temperature?",
+   "options": [
+    "On top of the tongue, near the front teeth",
+    "Under the tongue, to one side of its base",
+    "Between the cheek and the lower teeth",
+    "Under the tongue tip, just behind the lips"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The reading is reliable near the artery at either side of the base of the tongue. A probe near the front of the mouth can read wrong.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "dl-14",
+   "question": "A resident has full dentures. After taking them out, how should the nurse aide care for the mouth?",
+   "options": [
+    "Leave the mouth alone because there are no teeth",
+    "Wipe only the lips with a dry paper towel",
+    "Brush the gums hard with the denture brush",
+    "Gently clean the gums and tongue with an oral swab"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Gums and tongue still need gentle cleaning, and it is a chance to spot sores. A denture brush is too stiff for gums.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-23",
+   "question": "The nurse aide must move a box from a table to a shelf behind them. How should the aide turn?",
+   "options": [
+    "Lean sideways from the hips",
+    "Reach back with one arm",
+    "Move the feet to face the shelf",
+    "Twist at the waist"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Point the feet and body where you are going. Twisting at the waist can injure the back.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "em-06",
+   "question": "A resident with dementia keeps saying he has to catch his bus to work. What is the best response?",
+   "options": [
+    "Sit with him and ask about his job",
+    "Tell him firmly that there is no bus here",
+    "Walk away until he forgets about the bus",
+    "Remind him that he stopped working years ago"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Validation accepts the person's reality and answers the feeling. Correcting him often brings more distress.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 10, Provide Care for Clients Experiencing Acute and Chronic Health Conditions"
+   ]
+  },
+  {
+   "id": "ri-06",
+   "question": "A resident often tries to get up without help. What can the nurse aide do instead of using a restraint?",
+   "options": [
+    "Offer the toilet often and help the resident walk",
+    "Put a tray on the chair that the resident cannot lift",
+    "Push the chair tightly under a heavy table",
+    "Keep the resident in bed with all the rails up"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Meeting needs such as toileting and walking deals with why the resident gets up. The other choices trap the resident and are restraints.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "dl-15",
+   "question": "After washing and rinsing the penis of a resident who is not circumcised, what must the nurse aide do?",
+   "options": [
+    "Leave the foreskin pulled back to let the area dry",
+    "Tape the foreskin back until the next brief change",
+    "Gently return the foreskin to its natural position",
+    "Put lotion under the foreskin so it moves easily"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A foreskin left pulled back can cause painful swelling and cut off blood flow. It is returned after the area is patted dry.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-24",
+   "question": "While making a bed, a clean sheet falls to the floor. What should the nurse aide do?",
+   "options": [
+    "Use it as the top layer only",
+    "Put it with the soiled laundry",
+    "Shake it off and use it",
+    "Fold it and put it back on the cart"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Anything that touches the floor is dirty. Shaking it only spreads germs into the air.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "sc-05",
+   "question": "A resident is raised off the bed in a full-body mechanical lift. What should the nurse aide do about the lift's brakes?",
+   "options": [
+    "Lock them each time the lift stops moving",
+    "Lock them so the lift cannot roll away",
+    "Lock only the brake nearest the chair",
+    "Leave them off while the resident is up"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "With the brakes on, a shift in the resident's weight can tip the lift. Brakes on beds and wheelchairs are locked, a lift is different.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "co-05",
+   "question": "A resident with hearing loss is looking out the window. How should the nurse aide get the resident's attention?",
+   "options": [
+    "Clap loudly close to the resident's ear",
+    "Touch the resident lightly, then face them to speak",
+    "Start talking from behind until the resident turns",
+    "Shout the resident's name from the doorway"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A light touch and standing in front let the resident see who is speaking. Shouting distorts speech and can upset.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "te-05",
+   "question": "A nurse aide is asked to use a mechanical lift but has not used one in a long time. What should the aide do?",
+   "options": [
+    "Use it alone and go slowly to stay safe",
+    "Ask the resident to explain how it works",
+    "Ask for training or a refresher before using it",
+    "Lift the resident by hand instead of using it"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A task may be in scope but still unsafe if the aide is out of practice. Going slowly does not replace knowing the steps.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-25",
+   "question": "Which is a normal change in the skin of an older adult?",
+   "options": [
+    "It sweats more and cools the body better",
+    "It grows a thicker layer of fat",
+    "It becomes drier and tears more easily",
+    "It becomes oilier and heals faster"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Oil and sweat glands work less with age, so skin is dry and fragile. The fat layer gets thinner, not thicker.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "le-04",
+   "question": "A resident is often rude. A nurse aide is free when that resident’s call light goes on. What should the aide do?",
+   "options": [
+    "Answer it as promptly as any other",
+    "Leave it for the next aide to answer",
+    "Wait a while so the resident calms",
+    "Answer only if it rings a second time"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Avoiding a resident because of how they act, or leaving a call light when free, is unprofessional and can be unsafe.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "dl-16",
+   "question": "Why should ice cubes not be put into a resident's thickened drink?",
+   "options": [
+    "They make the drink too thick to sip",
+    "They add too much salt to the drink",
+    "They take away the taste of the drink",
+    "They melt and make the drink thinner"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Melting ice thins the liquid, so a resident with swallowing trouble could aspirate it.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "bn-26",
+   "question": "Which oral temperature should the nurse aide report to the nurse as a fever?",
+   "options": [
+    "97.4°F",
+    "98.6°F",
+    "99.0°F",
+    "101.2°F"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A temperature above 100.4°F is a fever. The other readings are within the usual range, even 99.0°F.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "bn-27",
+   "question": "A resident is to be placed in the prone position. How will the resident lie?",
+   "options": [
+    "On the back, with the bed completely flat",
+    "On the back, with the head of the bed raised",
+    "On the stomach, with the head turned to one side",
+    "On the left side, with the left arm behind"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Prone means face down. Flat on the back is supine, and back with the head raised is Fowler's.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "dl-17",
+   "question": "While cleaning a resident's dentures over the sink, what should the nurse aide do to keep them from breaking?",
+   "options": [
+    "Wrap them in a paper tissue to carry them",
+    "Hold them high above the running water",
+    "Line the sink with a towel or washcloth",
+    "Scrub them while standing over the floor"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A cloth in the sink cushions a dropped denture. Dentures wrapped in tissue are easily thrown away by mistake.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "em-07",
+   "question": "A resident with dementia is frightened and asks, \"Do you see that man in the corner?\" No one is there. What is the best answer?",
+   "options": [
+    "\"Yes, I see him. I will tell him to leave right now.\"",
+    "\"I don't see him, but I can see you are scared. I'm here.\"",
+    "\"Nobody is there. You are only imagining things.\"",
+    "\"Let's not talk about that. It is time for lunch.\""
+   ],
+   "right": [
+    1
+   ],
+   "reason": "An honest, calm answer that accepts the fear does not feed or argue with the hallucination.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 10, Provide Care for Clients Experiencing Acute and Chronic Health Conditions"
+   ]
+  },
+  {
+   "id": "ri-07",
+   "question": "Which problem can be caused by keeping a resident in a restraint?",
+   "options": [
+    "Pressure injuries and muscle loss",
+    "Better strength from resting more",
+    "A lower chance of getting tangled or hurt",
+    "A calmer mood and more trust in staff"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Restraints stop movement, which leads to pressure injuries, contractures and muscle loss. They often cause fear and anger, not calm.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "bn-28",
+   "question": "Which part of a used face mask may the nurse aide touch to take it off?",
+   "options": [
+    "The ear loops",
+    "The nose strip",
+    "The bottom edge",
+    "The front of the mask"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The front is dirty. Take the mask off by the ear loops or ties.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "dl-18",
+   "question": "An older resident says, \"I'm never thirsty,\" and drinks very little. There is no fluid limit. What should the aide do?",
+   "options": [
+    "Bring one large pitcher in the morning and leave it",
+    "Give fluids only with meals to avoid wet briefs",
+    "Offer drinks the resident likes often during the day",
+    "Wait until the resident asks before bringing a drink"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Thirst weakens with age, so older people need fluids offered even when not thirsty. Waiting to be asked leads to dehydration.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "bn-29",
+   "question": "A resident suddenly sits leaning forward, arms on the table, using neck muscles to breathe. What should the aide do?",
+   "options": [
+    "Call the nurse immediately",
+    "Offer a drink of water and wait",
+    "Finish the vital signs, then report",
+    "Help the resident lie down flat"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "These are signs of trouble breathing and need the nurse at once. Lying flat makes breathing harder.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "sc-06",
+   "question": "A resident refuses restorative exercises this morning. What should the nurse aide try first?",
+   "options": [
+    "Tell the resident they will lose privileges",
+    "Offer the exercises again at a later time",
+    "Record the exercises as done and move on",
+    "Do the exercises anyway, since they are ordered"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A resident may refuse. Coming back later often works, and if refusals go on the aide reports to the nurse and records the choice.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "co-06",
+   "question": "A resident cannot speak but can point. Which tool would help most?",
+   "options": [
+    "A printed copy of the care plan",
+    "A louder call light bell",
+    "A board with pictures of common needs",
+    "A radio set to a favorite station"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A communication board lets the resident point to what they need.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "te-06",
+   "question": "The nurse aide has talked with a coworker about a repeated problem, but nothing has changed. What is the next step?",
+   "options": [
+    "Raise it in front of the residents",
+    "Post about it in a staff group chat",
+    "Refuse to work with the coworker",
+    "Take the matter to the supervisor"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "When talking it through does not solve the problem, the chain of command is next: the supervisor. Refusing to work harms residents.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "bn-30",
+   "question": "A resident’s seizure has ended, and the nurse has seen the resident. Now the resident sleeps deeply. What should the nurse aide know?",
+   "options": [
+    "The resident needs a large drink now",
+    "Long sleep after a seizure is common",
+    "The resident must be woken and walked",
+    "Sleep means that a new seizure has begun"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A seizure is hard on the body, so people often sleep for several hours after it. Walking or drinking while so sleepy could cause a fall or choking.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "dl-19",
+   "question": "A resident's right arm is weak after a stroke. When taking off the resident's shirt, which arm comes out first?",
+   "options": [
+    "The left arm, which is the stronger one",
+    "The right arm, which is the weaker one",
+    "Both arms at the same moment",
+    "Whichever arm is closer to the aide"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Clothes come off the stronger side first and go on the weaker side first. Starting with the weak arm pulls on it and can cause injury.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-31",
+   "question": "A resident cannot stand. How can the nurse aide measure this resident's height?",
+   "options": [
+    "With a tape measure while the resident sits up",
+    "With a tape measure while the resident lies in bed",
+    "With the standing scale's height rod and two aides",
+    "By asking the resident and recording that number"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A person who cannot stand is measured lying down with a tape measure. A remembered or seated height is not accurate.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "dl-20",
+   "question": "A resident can use only one hand and keeps pushing food off the plate. What would help the resident eat alone?",
+   "options": [
+    "Having the aide feed them",
+    "A plate guard",
+    "A clothing protector",
+    "A covered cup"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Food can be pushed against a plate guard onto the utensil. Feeding the resident takes away independence they can keep.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-32",
+   "question": "A resident with COPD gets very tired and short of breath during morning care. What is the best approach?",
+   "options": [
+    "Keep the resident flat in bed all morning",
+    "Do care in small steps, with rests between",
+    "Turn the resident's oxygen up during care",
+    "Finish all care quickly without stopping"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Breaking tasks into parts saves breath. Rushing tires the resident more, and changing oxygen flow is the nurse's job.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 11, Apply Knowledge of Body Systems to Client Care"
+   ]
+  },
+  {
+   "id": "em-08",
+   "question": "The nurse aide is helping a resident with moderate dementia get dressed. How should the aide offer a choice?",
+   "options": [
+    "\"Do you want to get dressed now, later or not at all?\"",
+    "\"Would you like the blue shirt or the white shirt?\"",
+    "\"Why don't you pick out a whole outfit for today?\"",
+    "\"What would you like to wear from your closet?\""
+   ],
+   "right": [
+    1
+   ],
+   "reason": "One or two choices let the resident decide without being overwhelmed. An open question can confuse and upset.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 10, Provide Care for Clients Experiencing Acute and Chronic Health Conditions"
+   ]
+  },
+  {
+   "id": "sp-02",
+   "question": "A resident asks the nurse aide to pray with her. The aide does not feel comfortable praying. What should the aide do?",
+   "options": [
+    "Tell the nurse, so someone else can pray with her",
+    "Change the subject and carry on with care",
+    "Explain the aide's own beliefs and why they differ",
+    "Say that staff are not allowed to pray with residents"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The aide need not pray, but the request should still be met by someone. Praying with a resident is not forbidden.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "ri-08",
+   "question": "A resident plans to spend their own money on something the nurse aide thinks is a waste. What should the aide do?",
+   "options": [
+    "Keep the money safe in the aide’s own locker",
+    "Hide the money until the family can be called",
+    "Tell the resident to save the money for care",
+    "Accept that it is the resident’s choice to make"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Residents have the right to manage their own money. Holding or hiding it, even with good intentions, takes that right away.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "le-05",
+   "question": "A new coworker has no computer login yet and asks to use the nurse aide’s password to chart. What should the aide do?",
+   "options": [
+    "Log in and let the coworker chart under that name",
+    "Write the password down where staff can find it",
+    "Keep the password private and tell the nurse",
+    "Give the password just for this one shift"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Passwords are never shared. Charting under another person’s login makes a false record, even for one shift.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "bn-33",
+   "question": "The care plan says to place a resident in the lateral position. Where should a pillow go to keep the resident from rolling onto their back?",
+   "options": [
+    "Under both of the resident's heels",
+    "Against the soles of the feet",
+    "Behind the resident's back",
+    "In front of the resident's chest"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A support behind the back keeps a side-lying resident from rolling onto their back.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "dl-21",
+   "question": "The nurse aide is going to feed a resident. Where should the aide be?",
+   "options": [
+    "Standing over the resident at the side of the bed",
+    "Across the room, coming over for each bite",
+    "Behind the resident, reaching over one shoulder",
+    "At the resident's eye level, facing the resident"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Sitting at eye level lets the aide watch swallowing and keeps the resident from tipping the head back. Standing over the resident does not.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-34",
+   "question": "In a nursing home, what most often carries germs from one person to another?",
+   "options": [
+    "The air from open windows",
+    "The hands of the staff",
+    "The food served on meal trays",
+    "The water used for bathing"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Staff hands touch many people and objects, so they are the most common carrier. This is why hand hygiene matters most.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "sc-07",
+   "question": "After hip surgery a resident cannot bend far enough to put on socks. Which item helps the resident do this without help?",
+   "options": [
+    "A gait belt",
+    "A transfer board",
+    "A sock aid",
+    "A hand roll"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A sock aid lets the resident pull socks on without bending to the floor. A gait belt is for moving and walking.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "co-07",
+   "question": "A resident who speaks little English needs to hear important information about care. Who should translate?",
+   "options": [
+    "A visitor who knows a few words",
+    "The resident's young grandchild",
+    "Another resident who speaks the language",
+    "A trained medical interpreter"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A medical interpreter gives accurate and private translation. Children, residents and visitors may get it wrong or should not hear it.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "te-07",
+   "question": "A nurse aide starts a shift. Which step helps most before giving care to the assigned residents?",
+   "options": [
+    "Chart the usual care ahead of time",
+    "Ask residents what the last aide did",
+    "Read each assigned resident’s plan of care",
+    "Restock the supplies for the next shift"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The care plan tells the aide each resident’s diet, transfer needs and help required. Charting ahead of time is never allowed.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "bn-35",
+   "question": "A fire has started and everyone near it has been moved to safety. In RACE, what does the nurse aide do next?",
+   "options": [
+    "Activate the fire alarm",
+    "Close the doors and windows",
+    "Move all residents outside",
+    "Use the fire extinguisher"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "RACE is Rescue, Activate the alarm, Contain, Extinguish. The alarm comes before closing doors or fighting the fire.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "dl-22",
+   "question": "How should the nurse aide use an electric razor on a resident's face?",
+   "options": [
+    "Press hard and go over one spot until it is smooth",
+    "Let the skin stay loose and hold the shaver flat",
+    "Wet the face well and plug the razor in beside the sink",
+    "Pull the skin tight and hold the shaver at a right angle"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Holding the skin taut with the shaver at a right angle prevents snags and cuts. Using a plugged-in razor near water risks a shock.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-36",
+   "question": "A resident wears dark nail polish and needs a pulse oximeter reading with a finger clip. What is needed?",
+   "options": [
+    "Remove the polish from the finger being used",
+    "Wrap the finger in tissue before clipping it",
+    "Put the clip on over the polish and press it",
+    "Hold the clip in place for five full minutes"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Polish can give a wrong reading, so it is taken off that nail. Pressing or waiting longer does not help the sensor read through it.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "em-09",
+   "question": "A resident has a Do-Not-Resuscitate (DNR) order. What does this mean for the nurse aide?",
+   "options": [
+    "No food or water may be offered",
+    "No CPR, but all other care goes on",
+    "No care of any kind is given",
+    "No bathing or turning is needed"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A DNR order covers CPR only. Comfort care, hygiene, food and drink continue as planned.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "ri-09",
+   "question": "A friend comes to visit a resident. The two want to talk alone. What should the nurse aide do?",
+   "options": [
+    "Give them a private place to talk",
+    "Ask the friend to talk in the hallway only",
+    "Say visits must be approved by the family",
+    "Stay in the room to listen for problems"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Residents have the right to spend time with visitors and to have privacy. The family does not decide who the resident may see.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "dl-23",
+   "question": "A resident who sits in a shower chair is being taken down the hall to the shower room. What is most important?",
+   "options": [
+    "Carry the resident's clothes on their lap",
+    "Cover the resident so that no skin shows",
+    "Undress the resident fully before leaving",
+    "Take the resident barefoot to save time"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A bath blanket tucked behind the back and under the legs protects dignity and warmth. Bare feet can be injured on the way.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-37",
+   "question": "A resident with heart failure weighs 4 pounds more than yesterday morning. What should the nurse aide do?",
+   "options": [
+    "Report it to the nurse right away",
+    "Give less to drink for the rest of the day",
+    "Tell the resident to eat smaller meals",
+    "Note it and compare again next week"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Quick weight gain is often the first sign that heart failure is getting worse. Limiting fluids is not the aide's decision.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "bn-38",
+   "question": "Where on the body is a pressure injury most likely to form?",
+   "options": [
+    "Over soft, padded spots, such as the belly",
+    "On the inner forearm, where the skin is thin",
+    "On the palms, where the hands often grip",
+    "Over bony spots, such as heels, hips and tailbone"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Bony areas have the least cushion between bone and skin, so pressure damages them first.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "dl-24",
+   "question": "At a snack, a resident drinks 6 ounces of tea and eats 4 ounces of gelatin. What is the fluid intake?",
+   "options": [
+    "120 mL",
+    "180 mL",
+    "240 mL",
+    "300 mL"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Gelatin melts in the body, so it counts as fluid. 10 ounces x 30 = 300 mL. Counting only the tea gives 180 mL.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-39",
+   "question": "A resident has influenza and is on droplet precautions. What must the nurse aide put on to give close care?",
+   "options": [
+    "A mask and gloves",
+    "Gloves only",
+    "A gown only",
+    "A hair cover and shoe covers"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Droplets from coughs and sneezes reach the nose and mouth, so a mask is needed with gloves. Gloves alone leave the face open.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "le-06",
+   "question": "A nurse aide writes the wrong number on a paper chart. How should the mistake be fixed?",
+   "options": [
+    "Cover it with correction fluid and write again",
+    "Tear out the page and copy it onto a new one",
+    "Draw one line through it, mark it and initial it",
+    "Scribble over it until it cannot be read"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A chart is a legal record, so the old entry must stay readable: one line, “mistaken entry” and initials. Hiding it can look like fraud.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "sc-08",
+   "question": "The nurse aide puts a gait belt around a resident's waist. How tight should it be?",
+   "options": [
+    "Loose, so that it can turn around the waist",
+    "Loose enough for two fists to fit under it",
+    "Snug, with room for the fingers under it",
+    "As tight as it will go, with no space at all"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A snug belt does not slide up when the resident stands, and the fingers still fit under it to hold it.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "co-08",
+   "question": "A daughter complains angrily that her mother's care is poor. What is the best response from the nurse aide?",
+   "options": [
+    "Say that no one here would ever give poor care",
+    "Explain that the unit is short of staff today",
+    "Listen calmly and tell the nurse",
+    "Walk away until the daughter has cooled down"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Listening without defending helps calm anger, and the nurse can follow up. Excuses and denials make it worse.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "te-08",
+   "question": "The nurse gives the nurse aide a task, but the aide is not sure exactly what is wanted. What should the aide do?",
+   "options": [
+    "Start the task and find out along the way",
+    "Do the part that is clear and leave out the rest",
+    "Ask the resident what the nurse most likely meant",
+    "Ask the nurse to make it clear before starting"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Each delegated task must be clear. When in doubt, ask the supervising nurse first. Guessing can harm the resident.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-40",
+   "question": "A resident sits up to get out of bed and says the room is spinning. What should the nurse aide do?",
+   "options": [
+    "Stay while the resident sits until it passes",
+    "Stand the resident up quickly",
+    "Leave the resident sitting and finish other tasks",
+    "Walk the resident to get the blood moving"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A sudden drop in blood pressure can cause dizziness and a fall. Stay, wait, and ask again before moving, and tell the nurse.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "dl-25",
+   "question": "While giving mouth care, the nurse aide notices a resident's dentures are loose and the gums are sore. What should the aide do?",
+   "options": [
+    "Put in extra denture adhesive",
+    "Wait to see if it is better next week",
+    "Leave the dentures out from now on",
+    "Report it to the nurse right away"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Poorly fitting dentures and mouth pain affect eating and can cause choking, so the nurse needs to know. Adhesive only hides the problem.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "em-10",
+   "question": "A resident with dementia who is usually calm suddenly starts hitting out during care. What should the nurse aide consider first?",
+   "options": [
+    "Whether the resident is doing it to get attention",
+    "Whether pain or another unmet need is the cause",
+    "Whether the resident should be tied to the chair",
+    "Whether a scolding would stop the behavior"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "People with dementia often show pain, hunger or the need for a toilet through behavior. It is not done on purpose.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 10, Provide Care for Clients Experiencing Acute and Chronic Health Conditions"
+   ]
+  },
+  {
+   "id": "ri-10",
+   "question": "A family wants to read the facility’s latest state survey results. What should the nurse aide tell them?",
+   "options": [
+    "Only the resident’s doctor is allowed to see the results",
+    "The results are posted at the entrance for anyone to read",
+    "The results are private and are kept by the administrator",
+    "Families may see them only after a complaint has been filed"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Survey results must be open to the public and posted at the entrance, with ombudsman contact details. They are not private records.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-41",
+   "question": "A resident spends most of the day in a chair. What is the best way for the nurse aide to help prevent blood clots in the legs?",
+   "options": [
+    "Help the resident walk as much as they are able",
+    "Rub the calves firmly twice a day",
+    "Keep the legs crossed at the ankles",
+    "Offer less to drink"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Moving keeps blood flowing, so it is the best way to prevent clots. Never rub the calves: if there is a clot, it could break loose.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "dl-26",
+   "question": "How should the nurse aide read the amount of urine in a graduated cylinder?",
+   "options": [
+    "Tilted to one side on the bed",
+    "From above while standing over it",
+    "Held up in one hand near the light",
+    "On a flat surface, at eye level"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The amount is accurate only when the container is level and read at eye height. Holding it or looking down gives a wrong number.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-42",
+   "question": "A resident on their back has pressure injury risk. How should the aide protect the heels?",
+   "options": [
+    "Put a pillow right under the heels to cushion them",
+    "Rub the heels firmly with lotion every two hours",
+    "Pull the top sheet tight over the feet and heels",
+    "Put a pillow under the calves so the heels are off the bed"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Floating the heels removes all pressure from them. A pillow right under the heels still presses on them.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "bn-43",
+   "question": "A resident has a dialysis fistula in the right arm. How should the nurse aide take the blood pressure?",
+   "options": [
+    "Use the left arm",
+    "Use the right arm and pump it less",
+    "Use the right arm, below the fistula",
+    "Use the right arm with a larger cuff"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A cuff must not go on an arm with a fistula, because it can damage it. No cuff size or position makes that arm safe.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "dl-27",
+   "question": "A resident may have 600 mL of fluid this shift and has had 8 ounces of water and 4 ounces of juice. How much is left?",
+   "options": [
+    "120 mL",
+    "240 mL",
+    "360 mL",
+    "480 mL"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "12 ounces x 30 = 360 mL already taken, and 600 - 360 = 240 mL. 360 mL is what was drunk, not what is left.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs",
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-44",
+   "question": "A resident carries MRSA in the nose but does not feel or look sick. What should the nurse aide understand?",
+   "options": [
+    "The germ is dead once no signs are seen",
+    "The resident can still spread it to others",
+    "Only a cough can pass this germ to others",
+    "The resident cannot pass it on without a fever"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A carrier has no signs of illness but can still pass the germ on. Waiting for a fever or a cough misses this.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "em-11",
+   "question": "Told of a serious illness, a resident says, \"The test is wrong. This can't be happening.\" What is the best thing for the nurse aide to do?",
+   "options": [
+    "Insist that the resident face the facts",
+    "Agree that the test is surely wrong",
+    "Promise that everything will turn out fine",
+    "Listen and give the resident time"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Denial protects the person at first. Support and time help, while arguing or false promises do not.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "ri-11",
+   "question": "A resident is able to tell the nurse aide how they like to be washed and dressed. What should the aide do?",
+   "options": [
+    "Do it all quickly so the resident can rest sooner",
+    "Use the same steps for this resident as for all",
+    "Ask the family to decide how care should be done",
+    "Let the resident direct the care where they can"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Residents have a part in their own care. Letting them direct it gives control and independence. The family does not decide for a resident who can.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "dl-28",
+   "question": "An older resident who is usually clear-minded is suddenly confused and weaker. The urine smells strong. What should the aide do?",
+   "options": [
+    "Let the resident rest and check tomorrow",
+    "Remind the resident of the date and move on",
+    "Write it in the notes at the end of the week",
+    "Report it to the nurse immediately"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "In older people, new confusion and weakness can be the main signs of a urinary tract infection, which can turn serious quickly.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-45",
+   "question": "The nurse aide has put alcohol-based hand rub on both hands. When may the aide touch the resident?",
+   "options": [
+    "After the hands are completely dry",
+    "As soon as the rub covers the palms",
+    "After shaking the hands in the air",
+    "After wiping the extra onto a towel"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Rub until dry. Wiping or shaking the hands to dry them is a common error.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "sc-09",
+   "question": "What is the main goal of restorative care?",
+   "options": [
+    "Replace the nurse's daily assessment",
+    "Cure the illness that caused the weakness",
+    "Have staff do tasks so the resident can rest",
+    "Keep the level of function the resident has reached"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Restorative care starts when therapy has brought the person as far as possible, so that the gains are not lost.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "co-09",
+   "question": "A resident starts to talk about something painful. Which body language shows the nurse aide cares and is listening?",
+   "options": [
+    "Sitting at eye level and facing the resident",
+    "Standing in the doorway with arms crossed",
+    "Looking at the chart and nodding now and then",
+    "Checking a watch while the resident talks"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Body language can speak louder than words. Looking away or standing off says the aide is not interested.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "te-09",
+   "question": "A nurse aide is about to do a task and finds that the right equipment is missing. What should the aide do?",
+   "options": [
+    "Hold off until the proper equipment is there",
+    "Skip the task and chart that it was done",
+    "Do the task without it, taking extra care",
+    "Use something close to it from the room"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Doing a task without the proper equipment is unsafe. A makeshift item can harm the resident or the aide.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-46",
+   "question": "A resident says their knee hurts badly, but they are smiling and watching TV. What should the nurse aide do?",
+   "options": [
+    "Explain that the pain cannot be very bad",
+    "Wait to see if the resident mentions it again",
+    "Believe the report and tell the nurse",
+    "Record no pain, since the resident smiles"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Pain is what the person says it is. People show pain in different ways, so a calm face does not rule it out.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "le-07",
+   "question": "A nurse aide learns that a coworker used a resident’s bank card to buy things for herself. What kind of abuse is this?",
+   "options": [
+    "Physical",
+    "Emotional",
+    "Financial",
+    "Neglect"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Using a resident’s money or property for someone else’s benefit without permission is financial abuse. Report it to the nurse.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "dl-29",
+   "question": "Which observation about a sleeping resident should the nurse aide report to the nurse?",
+   "options": [
+    "Sleeping with two pillows as usual",
+    "Turning over to the other side",
+    "Wanting an extra blanket at night",
+    "Loud snoring with gasping for air"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Heavy snoring and gasping can mean breathing problems during sleep. Changing position is normal.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "bn-47",
+   "question": "Which footwear is safest for a resident who is about to walk?",
+   "options": [
+    "Soft open-back slippers",
+    "Shoes or socks with rubber soles",
+    "Bare feet on a dry floor",
+    "Smooth cotton socks"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Nonskid soles grip the floor. Smooth socks and loose slippers slip or come off.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "bn-48",
+   "question": "The nurse aide picks up a fire extinguisher to put out a small fire. What is the first step?",
+   "options": [
+    "Sweep side to side",
+    "Aim the nozzle",
+    "Pull the pin",
+    "Squeeze the handle"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "PASS is Pull, Aim, Squeeze, Sweep. The handle will not work until the pin is out.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "dl-30",
+   "question": "A resident is dressed and is about to walk to the dining room. What should be on the resident's feet?",
+   "options": [
+    "Smooth leather soles",
+    "Plain cotton socks with no shoes",
+    "Loose backless slippers",
+    "Nonskid footwear"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Nonskid footwear helps prevent falls. Plain socks and loose slippers can easily slip on a smooth floor.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "em-12",
+   "question": "A new resident seems to feel that nothing is in her control anymore. What can the nurse aide do to help?",
+   "options": [
+    "Decide things for her so she has less to worry about",
+    "Tell her she will soon forget about her old home",
+    "Let her choose her clothes and when to bathe if possible",
+    "Change her daily routine often to keep her interested"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Real choices give back some control. Deciding everything for her adds to the sense of loss.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "ri-12",
+   "question": "A resident is unhappy about how care is given at night. The nurse aide cannot fix the problem. What should the aide do?",
+   "options": [
+    "Say the night staff are doing their best",
+    "Ask the resident not to upset the others",
+    "Listen and pass the concern to the nurse",
+    "Wait to see if the resident brings it up again"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Residents have the right to complain. A concern the aide cannot solve goes to the nurse or supervisor. Defending the staff shuts the resident down.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "bn-49",
+   "question": "A sign on a resident’s door says to see the nurse before entering. The nurse aide is not sure what to wear. What should the aide do?",
+   "options": [
+    "Go in and look for clues",
+    "Ask the nurse before going in",
+    "Ask the resident’s roommate",
+    "Go in wearing only gloves"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Ask before entering. Guessing at protective equipment can expose the aide and other residents.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "dl-31",
+   "question": "While urine runs from a catheter bag into the measuring container, what should the aide do with the spout?",
+   "options": [
+    "Lay it on the barrier on the floor",
+    "Rest it against the bottom of the container",
+    "Dip it into the urine to stop splashing",
+    "Keep it from touching the container"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Touching the container, urine or floor can carry germs up the spout into the bag.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-50",
+   "question": "A resident in Fowler's position keeps sliding down the bed. What helps most to prevent this?",
+   "options": [
+    "Move the pillow from the head to the back",
+    "Put a slippery sheet under the buttocks",
+    "Raise the knee part of the bed a little as well",
+    "Raise the head of the bed even higher"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Bent knees reduce the pull that makes the body slide, which causes shear on the tailbone. A higher head adds to the sliding.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "sc-10",
+   "question": "The care plan says \"active range of motion.\" What does this mean?",
+   "options": [
+    "A machine bends and straightens the joint",
+    "The resident moves the joints without outside help",
+    "The nurse aide moves the joints while the resident relaxes",
+    "The resident and the aide each do half the movement"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "In active range of motion the resident does the movement. The aide may give spoken cues only.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "co-10",
+   "question": "Since a stroke, a resident is slow to find words. What should the nurse aide do when the resident is trying to speak?",
+   "options": [
+    "Finish each sentence to spare the effort",
+    "Wait and give the resident plenty of time",
+    "Ask the family to answer for the resident",
+    "Say the words louder back to the resident"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Feeling rushed can make aphasia worse. Finishing sentences takes away the resident's own voice.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "te-10",
+   "question": "Therapists have set up a plan to help a resident keep the walking skill gained in therapy. What is the nurse aide’s part?",
+   "options": [
+    "Carry out the walking plan and record it",
+    "Stop the plan once the resident walks well",
+    "Leave all walking to the physical therapist",
+    "Add harder exercises when it seems too easy"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Aides give the restorative care the therapy team plans, and document it. Changing or ending the plan is not the aide’s decision.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "bn-51",
+   "question": "Why does the nurse aide write down the route, such as oral or axillary, next to a temperature?",
+   "options": [
+    "Each route uses a different unit of measure",
+    "Only oral readings are kept in the medical record",
+    "Normal readings differ from one body site to another",
+    "The route shows how long the resident was resting"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "An armpit reading can be a degree or more lower than a mouth reading, so the nurse must know which was used.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "dl-32",
+   "question": "A resident with dementia refuses the morning shower and becomes upset. What should the nurse aide do?",
+   "options": [
+    "Skip bathing until the resident asks for it",
+    "Offer another kind of bath or try again later",
+    "Explain that today is bath day and continue",
+    "Ask a coworker to hold the resident's arms"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A bath can be moved to another time or done another way, as long as hygiene needs are met. Going on against a refusal forces care on the resident.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-52",
+   "question": "Why are older residents more likely to become constipated?",
+   "options": [
+    "The mouth makes much more saliva than before",
+    "Food waste moves more slowly through the bowel",
+    "The bowel stops taking water out of food waste",
+    "The stomach empties too fast to form stool"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Slower movement lets the bowel take out more water, leaving hard, dry stool. Fiber, fluids and activity help.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 11, Apply Knowledge of Body Systems to Client Care"
+   ]
+  },
+  {
+   "id": "dl-33",
+   "question": "A urine sample is being collected with a toilet hat. What should the resident be told?",
+   "options": [
+    "Have a bowel movement into the hat too",
+    "Flush the toilet while still using the hat",
+    "Pour some water into the hat before using it",
+    "Do not put toilet paper into the hat"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Paper, stool or water would spoil the urine sample. The hat should hold only urine.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-53",
+   "question": "A resident has no isolation sign. During which task are gloves usually NOT needed?",
+   "options": [
+    "Shaving the resident’s face",
+    "Taking the resident’s vital signs",
+    "Cleaning up after incontinence",
+    "Cleaning up a small blood spill"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Gloves are not needed for routine tasks like vital signs. Shaving and body fluids carry a risk of contact with blood or fluids.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "em-13",
+   "question": "A nurse aide feels stressed in the middle of a busy shift, with a racing heart. Which is a healthy way to calm down right away?",
+   "options": [
+    "Take a few slow, deep breaths",
+    "Drink a large energy drink",
+    "Step outside to smoke",
+    "Snap at coworkers to let it out"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Relaxation breathing calms the stress response. Caffeine and nicotine can make the edgy feeling worse.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "sp-03",
+   "question": "A resident grimaces when turned but says nothing, and his family says people in their culture do not complain. What should the nurse aide do?",
+   "options": [
+    "Tell the resident he ought to speak up more",
+    "Wait until the resident asks for medicine",
+    "Report the signs of pain to the nurse",
+    "Assume there is no pain since none is reported"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Some people are quiet about pain. Grimacing is a sign that must still be reported.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "ri-13",
+   "question": "A resident has an ordered physical restraint. How often should it be removed so the skin can be checked and joints moved?",
+   "options": [
+    "Once during each shift",
+    "Every 4 to 6 hours",
+    "Only when the order ends",
+    "Every 1 to 2 hours"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A restraint is removed every 1 to 2 hours for range of motion and skin checks. Waiting for the order to end risks injury.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "le-08",
+   "question": "A nurse aide wants to post a happy photo of a resident on a personal social media page. What should the aide do?",
+   "options": [
+    "Post it if the resident’s name is left out",
+    "Post it, then delete it by the end of the day",
+    "Post it if only close friends can see it",
+    "Not post it, to protect the resident’s privacy"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A resident’s photo from care is private information. Leaving out the name or limiting who sees it still shares it without proper consent.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-54",
+   "question": "How can the nurse aide help a resident with poor vision move around their room safely?",
+   "options": [
+    "Move the furniture often so it feels new",
+    "Keep the lights low to rest the eyes",
+    "Keep furniture and belongings in the same places",
+    "Put small rugs along the way to the bathroom"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "When things stay where they were, the resident knows the way. Small rugs can trip the resident, and low light makes it harder to see.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "dl-34",
+   "question": "A resident on a bedpan wants privacy and is safe to be left alone in bed. What should the nurse aide do?",
+   "options": [
+    "Go on break and come back to check after about an hour",
+    "Stay at the bedside and watch until the resident has finished",
+    "Take the call light away so the resident does not roll onto it",
+    "Leave toilet tissue and the call light within reach, then wait nearby"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The resident gets privacy and can call as soon as they finish. Long waits on a bedpan hurt the skin.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-55",
+   "question": "A resident suddenly cannot lift one arm. It was moving normally an hour ago. What should the aide think of?",
+   "options": [
+    "Poor sleep, so let the resident rest",
+    "Arthritis, so apply a warm pack",
+    "Stiff joints, so exercise the arm",
+    "A stroke, so get the nurse at once"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Sudden weakness on one side is an early sign of stroke, and treatment works best when it starts fast.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "sc-11",
+   "question": "While helping a resident sit up on the side of the bed, where should the resident's arms NOT go?",
+   "options": [
+    "On the bed rail to steady the body",
+    "Against the mattress to help push up",
+    "Around the nurse aide's neck or shoulders",
+    "At the resident's own sides for balance"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A resident who hangs on the aide's shoulders can cause a serious back injury. Pushing up from the bed is encouraged.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "co-11",
+   "question": "The nurse aide gives a bath at 3:30 p.m. How is this time written in military time?",
+   "options": [
+    "0330",
+    "1330",
+    "1530",
+    "1730"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "After 1:00 p.m., add 12 to the hour: 3 plus 12 is 15. 0330 is half past three in the morning.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "te-11",
+   "question": "A nurse aide thinks a step in a resident’s care plan is no longer working. What should the aide do?",
+   "options": [
+    "Rewrite that step in the care plan",
+    "Drop the step and keep it between aides",
+    "Keep doing it and say nothing about it",
+    "Tell the nurse so the plan can be reviewed"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Aides do not create or edit care plans, but they report what is not working so the nurse can change it.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-56",
+   "question": "A resident with advanced dementia cannot speak. Which signs during care most likely show pain?",
+   "options": [
+    "Grimacing and guarding one side",
+    "Sleeping soundly after a meal",
+    "Humming while looking at photos",
+    "Smiling and resting quietly"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Grimacing, guarding, moaning and rubbing are signs of pain in a person who cannot say it. Report them to the nurse.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "dl-35",
+   "question": "While being fed, a resident coughs and clears the throat again and again. What should the nurse aide do?",
+   "options": [
+    "Give a big drink of water to help",
+    "Stop feeding and tell the nurse",
+    "Feed faster so the meal ends sooner",
+    "Tip the head back and go on feeding"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Coughing while eating may mean food or fluid is entering the airway. A big drink or a tipped-back head makes that more likely.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients",
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "bn-57",
+   "question": "The nurse aide has gloves on and is about to empty a urine bag that may splash. What protects the aide’s eyes?",
+   "options": [
+    "A face shield or goggles",
+    "Turning the head to one side",
+    "The aide’s own eyeglasses",
+    "A face mask with ear loops"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Eye protection is worn when fluids may splash. Regular eyeglasses are not eye protection; they go under a shield or goggles.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "em-14",
+   "question": "A resident who is dying no longer talks or opens his eyes. Which sense is believed to be the last to fail?",
+   "options": [
+    "Smell",
+    "Taste",
+    "Hearing",
+    "Sight"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Hearing is the last sense to fail, so keep talking to the resident and watch what is said near the bed.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "ri-14",
+   "question": "A nurse aide is meeting a new resident. What is the right way to choose what to call the resident?",
+   "options": [
+    "Use the room number until the two know each other",
+    "Ask the resident what name they like to be called",
+    "Use the first name, because it sounds friendly",
+    "Call the resident “honey” to sound warm and kind"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Asking how a person wishes to be addressed respects their dignity. Words like “honey” or “sweetie” are demeaning.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "dl-36",
+   "question": "Which of these must be counted as fluid intake?",
+   "options": [
+    "A frozen fruit popsicle",
+    "A serving of mashed potatoes",
+    "A banana cut into slices",
+    "A slice of dry toast"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A popsicle melts at room temperature, so it is recorded as fluid. The other foods are recorded as food intake.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-58",
+   "question": "A resident starts to have a seizure in bed. The resident may bite their tongue. What should the nurse aide put in the mouth?",
+   "options": [
+    "A padded spoon",
+    "The aide’s gloved fingers",
+    "Nothing at all",
+    "A folded washcloth"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Putting anything in the mouth raises the risk of choking and can cause injury.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "bn-59",
+   "question": "A resident on isolation precautions seems lonely. What should the nurse aide do?",
+   "options": [
+    "Spend extra effort talking with the resident",
+    "Visit only when a meal tray is due",
+    "Take off the mask so the visit feels closer",
+    "Bring the resident to the lounge to sit"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "People in isolation often feel alone, so make extra effort to interact. Removing the mask or leaving the room breaks the precautions.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "dl-37",
+   "question": "A resident often has hard stools. Which help from the nurse aide can prevent constipation?",
+   "options": [
+    "Offering white bread and cheese often",
+    "Asking the resident to strain harder",
+    "Encouraging bed rest and smaller drinks",
+    "Encouraging fluids, fiber foods and activity"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Fiber, fluids and moving keep stool soft and moving through the bowel, within the resident's diet order. Rest and little fluid slow it.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 11, Apply Knowledge of Body Systems to Client Care"
+   ]
+  },
+  {
+   "id": "bn-60",
+   "question": "How should the nurse aide take off the first used glove?",
+   "options": [
+    "Slide a bare finger under it and pull it off",
+    "Grasp it at the wrist and roll it down with bare fingers",
+    "Grasp its outside near the wrist and peel it inside out",
+    "Pull it off by the fingertips with the teeth"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Glove touches glove for the first one, so the skin stays clean. A bare finger goes inside only for the second glove.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "le-09",
+   "question": "A nurse aide hears a coworker tell a resident, “Ring that bell again and you can just sit there wet.” What is this?",
+   "options": [
+    "Emotional abuse",
+    "Financial abuse",
+    "Physical abuse",
+    "Acceptable limit setting"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A threat that causes fear is emotional (verbal) abuse, even with no touching. It must be reported to the nurse.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "sc-12",
+   "question": "A resident starts to fall while walking with the nurse aide. What should the aide do?",
+   "options": [
+    "Ease the resident down and protect the head",
+    "Hold the resident upright until a chair is brought",
+    "Catch the resident and pull them back up to standing",
+    "Let go and step away so that neither one is hurt"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Guiding the resident down protects both people. Trying to stop the fall can injure the aide's back.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "co-12",
+   "question": "A resident with a hearing aid still cannot follow what the nurse aide says in the room. The television is on. What should the aide do first?",
+   "options": [
+    "Speak into the resident's ear as loudly as possible",
+    "Ask to turn down the television",
+    "Finish the care without trying to explain it",
+    "Take out the hearing aid so it does not buzz"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Hearing aids pick up background noise too, so cutting the noise helps the resident hear speech.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "te-12",
+   "question": "A resident often coughs while eating, and the nurse aide tells the nurse. Which therapist checks for swallowing problems?",
+   "options": [
+    "Physical therapist",
+    "Speech therapist",
+    "Respiratory therapist",
+    "Occupational therapist"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Speech therapists assess and treat swallowing disorders as well as speech. Respiratory therapists treat breathing problems.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "bn-61",
+   "question": "A resident needs a tympanic (ear) temperature but says one ear hurts and may be infected. What should the aide do?",
+   "options": [
+    "Take it in the sore ear, very gently",
+    "Use another method and tell the nurse",
+    "Skip the temperature until the next shift",
+    "Warm the sore ear first, then take it"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The ear method is not used when an ear infection is suspected. Pain is also something the nurse needs to hear about.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "dl-38",
+   "question": "A resident on bowel retraining says, \"I need to go, but I can wait until later.\" What should the aide do?",
+   "options": [
+    "Help the resident to the toilet now",
+    "Suggest holding it until bedtime",
+    "Agree and ask again after lunch",
+    "Put a brief on and check it later"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Bowel retraining teaches the resident to go when the urge comes. Ignoring the urge lets stool harden and leads to constipation.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "em-15",
+   "question": "A resident with dementia has been pacing the halls all afternoon. Which activity is a good way to help?",
+   "options": [
+    "Invite the resident to fold towels together",
+    "Ask the resident every few minutes to stop walking",
+    "Seat the resident in a chair with a tray locked on",
+    "Keep the resident alone in the room with the door shut"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A simple, familiar task engages the resident safely. Locking a tray or shutting the resident in is restraint.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 10, Provide Care for Clients Experiencing Acute and Chronic Health Conditions"
+   ]
+  },
+  {
+   "id": "ri-15",
+   "question": "A resident wants to light a real candle in the room in the evening. What is the best answer from the nurse aide?",
+   "options": [
+    "Explain the fire risk and offer an electric candle",
+    "Allow it, because the room is the resident’s home",
+    "Say no and end the talk, since rules are rules",
+    "Allow it if the resident promises to watch it"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A wish may be turned down for safety, and the aide should look for another way to meet it. Home rights do not cover a fire risk.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-62",
+   "question": "A resident has just walked back from the dining room and is due for a blood pressure. What should the aide do first?",
+   "options": [
+    "Have the resident stand while the cuff inflates",
+    "Let the resident sit and rest for a few minutes",
+    "Take it at once, before the heart rate slows",
+    "Take it twice right away and keep the lower one"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Recent activity can raise the reading, so the resident rests first. Picking the lower of two quick readings does not fix that.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "dl-39",
+   "question": "Why should the nurse aide look at the feet and between the toes of a resident with diabetes every day?",
+   "options": [
+    "Diabetes makes the feet sweat much more than usual",
+    "The toenails need to be trimmed by the aide daily",
+    "Small wounds there can quickly become infected",
+    "Lotion must be added between the toes each time"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "People with diabetes can get foot wounds that become infected fast and may lead to amputation. The aide does not trim their nails.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-63",
+   "question": "When washing with soap and water, how long at least should the nurse aide scrub the hands?",
+   "options": [
+    "3 minutes",
+    "5 seconds",
+    "10 seconds",
+    "20 seconds"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Lather and scrub for at least 20 seconds. Shorter washing leaves germs on the hands.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "bn-64",
+   "question": "While counting breaths, how does the nurse aide count one respiration?",
+   "options": [
+    "Only a deep breath that lifts the shoulders",
+    "One rise and one fall of the chest",
+    "Two rises of the chest, one after another",
+    "Each rise and each fall, counted apart"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "One breath in plus one breath out is one respiration. Counting the rise and the fall apart doubles the number.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "dl-40",
+   "question": "In which direction should the nurse aide clean the tube during catheter care?",
+   "options": [
+    "Away from the body, starting where the tube comes out",
+    "Back and forth along the part closest to the body",
+    "Around the tube without holding it in place",
+    "Toward the body, starting near the drainage bag"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Stroking away from the urethra keeps germs from being pushed into the body. The tube is held near the body so it is not pulled.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-65",
+   "question": "Which finding in a resident’s urine should the nurse aide report as a possible infection?",
+   "options": [
+    "It is clear and light yellow",
+    "It has almost no smell",
+    "It is pale after many drinks",
+    "It is cloudy and smells bad"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Cloudy, bloody or bad-smelling urine may mean infection. Clear, light yellow urine is expected.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "em-16",
+   "question": "Which step helps calm a resident with dementia who grows restless every evening?",
+   "options": [
+    "Keep the television loud to hold attention",
+    "Plan the busiest activities for early evening",
+    "Close the curtains at dusk and keep it quiet",
+    "Offer a cup of coffee late in the afternoon"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Closing curtains cuts shadows, and a quiet early evening eases sundowning. Caffeine and noise make it worse.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 10, Provide Care for Clients Experiencing Acute and Chronic Health Conditions"
+   ]
+  },
+  {
+   "id": "ri-16",
+   "question": "A new resident arrives with a watch, a radio and clothes. What helps protect these belongings?",
+   "options": [
+    "Sending them all home with the family that day",
+    "Writing them on the resident’s belongings list",
+    "Trusting the resident to remember what was brought",
+    "Locking them in the nurses’ station drawer"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Facilities keep a written inventory of belongings, often filled in by the nurse aide. The resident keeps the items and may use them.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "dl-41",
+   "question": "A resident is on a standard bedpan. Once it is in place, what should the nurse aide do to help the resident?",
+   "options": [
+    "Raise the head of the bed to a comfortable height",
+    "Turn the resident onto one side on the pan",
+    "Keep the head of the bed flat until they finish",
+    "Lower the foot of the bed and remove the pillow"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A more upright position is more natural and comfortable for emptying the bladder or bowels. Lying flat makes it harder.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-66",
+   "question": "When is the best time to put elastic (TED) stockings on a resident?",
+   "options": [
+    "In the evening, after a long day of sitting",
+    "After lunch, once the legs begin to swell",
+    "At bedtime, to be worn all through the night",
+    "In the morning, before the resident gets up"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Swelling is usually lowest after a night in bed. Once the legs swell, the stockings are harder to put on and help less.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "sc-13",
+   "question": "During passive range-of-motion exercises on a resident's shoulder, where should the nurse aide's hands be?",
+   "options": [
+    "Around the neck and the upper back",
+    "Under the elbow and the wrist",
+    "On the fingers only",
+    "On top of the shoulder joint only"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The aide supports the joints below the one being exercised. Pulling on the fingers alone leaves the arm unsupported.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "co-13",
+   "question": "A resident is telling the nurse aide about missing home. Which shows that the aide is actively listening?",
+   "options": [
+    "Changing to a happier subject to lift the mood",
+    "Making the bed while saying \"uh-huh\" now and then",
+    "Telling a longer story about the aide's own home",
+    "Restating what was said to check it"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Active listening shows interest and checks understanding. Half listening while working is passive.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "te-13",
+   "question": "A resident has trouble buttoning a shirt after an illness. Which team member teaches the use of tools for dressing?",
+   "options": [
+    "Speech therapist",
+    "Dietitian",
+    "Occupational therapist",
+    "Social worker"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Occupational therapists help with daily tasks such as dressing and teach adaptive devices like button tools.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "bn-67",
+   "question": "What happens to a blood pressure reading if the cuff is too small for the resident's arm?",
+   "options": [
+    "It reads falsely low",
+    "It reads the same as usual",
+    "It reads falsely high",
+    "Only the pulse number changes"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A small cuff gives a falsely high number, and a large cuff gives a falsely low one.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "le-10",
+   "question": "A resident who needs help with care has soiled clothes, poor mouth care and is losing weight. What might these be signs of?",
+   "options": [
+    "Sundowning",
+    "Neglect",
+    "Financial abuse",
+    "Normal aging"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Dirty clothing, poor oral care and weight loss can mean basic needs are not being met. They are not a normal part of aging.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "dl-42",
+   "question": "A resident has a stiff neck and cannot tip the head back to drink. Which cup helps?",
+   "options": [
+    "A heavy mug with two large handles",
+    "A tall narrow glass filled halfway",
+    "A nosey cup with a cut-out for the nose",
+    "A small paper cup squeezed flat"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The cut-out of a nosey cup lets it tilt far without the head moving back. A narrow glass forces the head back.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-68",
+   "question": "The nurse aide took too many clean towels into a resident’s room. What should be done with the unused ones?",
+   "options": [
+    "Return them to the clean linen cart",
+    "Store them in the hallway closet for later",
+    "Keep them out of other residents’ rooms",
+    "Use them next door if they are still folded"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Linen that has been in one resident’s room can carry germs, so it does not go to another room or back to the clean cart, even if nobody used it.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "bn-69",
+   "question": "What is the best way to move a resident up in bed without rubbing or tearing the skin?",
+   "options": [
+    "Hold under the armpits and drag toward the head",
+    "Pull the resident up by the arms and shoulders",
+    "Push on the knees while the resident slides up",
+    "Use a lift sheet, with a second person helping"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A lift sheet takes the rubbing off the skin. Pulling on arms or armpits can bruise, tear skin and injure joints.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "dl-43",
+   "question": "When giving perineal care to a male resident, how should the tip of the penis be cleaned?",
+   "options": [
+    "In a circle, starting at the scrotum and moving inward",
+    "Back and forth with the same part of the cloth",
+    "In a circle, starting at the urethra and moving outward",
+    "From the base of the penis up toward the urethra"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Cleaning starts at the urethra and moves away so germs are not carried into it. Wiping toward the urethra does the opposite.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "em-17",
+   "question": "A resident with dementia gets upset when the day does not go as expected. What helps most?",
+   "options": [
+    "Surprise the resident with new activities",
+    "Send a different aide each day for variety",
+    "Change mealtimes to fit the busiest hours",
+    "Keep the same daily routine for care and meals"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A steady routine helps the resident feel safe and prevents agitation. Frequent change causes anxiety.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "ri-17",
+   "question": "A resident keeps refusing exercises, even after the nurse aide explains them and tries again later. What should the aide do?",
+   "options": [
+    "Do the exercises anyway, since they are in the care plan",
+    "Say the resident will lose meals out with family if not",
+    "Tell the nurse and chart that the resident chose not to",
+    "Chart the exercises as done so the plan stays on track"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A resident may refuse restorative care. The aide reports it and records the choice. Forcing care or threatening breaks the resident’s rights.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "bn-70",
+   "question": "Why should the nurse aide not use the thumb to feel a resident's pulse?",
+   "options": [
+    "The thumb is too weak to press on the artery",
+    "The thumb carries more germs than the fingers",
+    "The thumb blocks the view of the watch",
+    "The thumb has its own pulse that could be counted"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "With the thumb, the aide may count their own heartbeat instead of the resident's. Use the first two fingers.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "dl-44",
+   "question": "Soon after eating, a resident's lips and tongue begin to swell. What should the nurse aide do?",
+   "options": [
+    "Call the nurse right away",
+    "Offer a cool drink of water",
+    "Help the resident lie down flat to rest",
+    "Write it down at the end of the shift"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Swelling of the lips or tongue can be a food allergy that blocks breathing. It cannot wait, and lying flat can make breathing harder.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 11, Apply Knowledge of Body Systems to Client Care"
+   ]
+  },
+  {
+   "id": "bn-71",
+   "question": "A resident with Parkinson's disease is very slow to button a shirt. What should the nurse aide do?",
+   "options": [
+    "Give extra time and let the resident keep trying",
+    "Keep the resident in a gown all day instead",
+    "Ask the resident to hurry before breakfast",
+    "Take over and dress the resident each time"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Parkinson's slows movement. Allowing more time keeps the resident's skills and dignity, while taking over removes them.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 11, Apply Knowledge of Body Systems to Client Care"
+   ]
+  },
+  {
+   "id": "sc-14",
+   "question": "The nurse aide is moving a resident's shoulder through range-of-motion exercises and feels resistance. What should the aide do?",
+   "options": [
+    "Go no farther than the point of slight resistance",
+    "Move the arm faster to get through the tight spot",
+    "Push gently past it to reach the full range",
+    "Hold the arm past that point to stretch it"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A joint is moved gently, only to the point of slight resistance, and is never forced, even to reach full range.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "co-14",
+   "question": "A resident says, “It’s that thing again,” and looks worried. The nurse aide does not know what is meant. What is the best reply?",
+   "options": [
+    "“Don’t worry, it will pass.”",
+    "“Let’s talk about something nicer.”",
+    "“I’m not sure I understand. Can you tell me more?”",
+    "“You must be tired today.”"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Asking the resident to explain shows interest and gets the facts. Telling the resident not to worry, or changing the subject, stops the talk.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "te-14",
+   "question": "What should the nurse aide include when giving the end of shift report on a resident?",
+   "options": [
+    "When care was given and any changes seen",
+    "Only the tasks that were left unfinished",
+    "News about the resident’s family quarrels",
+    "The aide’s own guess about the illness"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A good report is short and factual: times of care and what was observed or changed. Aides do not diagnose.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "bn-72",
+   "question": "A resident is fed through a feeding tube. How should the head of the bed be?",
+   "options": [
+    "Raised just a little, about 10 degrees",
+    "Lower than the feet",
+    "Flat, so the resident can rest",
+    "Raised at least 30 degrees"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "With the head below 30 degrees, the feeding can flow back and enter the lungs. Flat or almost flat is not safe while a resident gets tube feeding.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "dl-45",
+   "question": "The nurse aide is shampooing a resident's hair in bed. How can shampoo be kept out of the resident's eyes?",
+   "options": [
+    "Pour the water quickly from high above the head",
+    "Tip the head forward so water runs over the face",
+    "Give the resident a dry washcloth to hold over the face",
+    "Ask the resident to keep both eyes open and watch"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A dry washcloth or towel over the face catches water and shampoo. Tipping the head forward sends water straight into the eyes.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-73",
+   "question": "The nurse aide finishes cleaning a resident after a bowel movement. Next the resident needs mouth care. What should the aide do?",
+   "options": [
+    "Remove gloves, clean hands, put on new gloves",
+    "Wash the gloves with soap and reuse them",
+    "Rub hand sanitizer on the gloves",
+    "Keep the same gloves for the mouth care"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Gloves are for one task only. They are never washed or sanitized to be used again.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "dl-46",
+   "question": "A resident has a wound on the leg and is due for a bath. What should the nurse aide do first?",
+   "options": [
+    "Remove the dressing and wash the wound",
+    "Tell the nurse before starting the bath",
+    "Cover the wound with lotion and tape",
+    "Soak the leg in the basin to clean it"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The nurse needs to assess a wound before the bath. Removing a dressing or cleaning a wound is not the aide's job.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-74",
+   "question": "A nurse aide is stuck by a used needle left in the bed. Which illness can spread to the aide this way?",
+   "options": [
+    "Tuberculosis",
+    "Influenza",
+    "Measles",
+    "Hepatitis B"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Blood on a needle can carry hepatitis B and HIV, so a needlestick is reported at once. Influenza, tuberculosis and measles spread through the air or by droplets.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "em-18",
+   "question": "The nurse aide is caring for a resident who receives hospice care. What is the main aim of this care?",
+   "options": [
+    "Comfort and quality of life",
+    "Making death come sooner to end suffering",
+    "Curing the illness with stronger treatment",
+    "Rebuilding strength so the resident can go home"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Hospice focuses on comfort. It does not try to cure, and it does not speed up death.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "sp-04",
+   "question": "A resident has died. The family says that in their culture relatives wash the body. What should the nurse aide do?",
+   "options": [
+    "Tell the family to take this up after the body has left",
+    "Tell the nurse and help to meet the request",
+    "Explain that only staff may wash the body",
+    "Wash the body quickly before they can ask again"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Religious and cultural wishes after death should be met as much as possible.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "ri-18",
+   "question": "A resident’s cousin asks the nurse aide what is in the resident’s care plan. What should the aide do first?",
+   "options": [
+    "Show the cousin the chart but not let them copy it",
+    "Make sure the resident has allowed it to be shared",
+    "Share only the parts about meals and bathing",
+    "Explain the plan, since the cousin is a relative"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Care information is shared only when the resident has permitted it. Being a relative does not give a right to know.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "le-11",
+   "question": "A nurse aide walks in and sees a visitor slapping a resident. What should the aide do?",
+   "options": [
+    "Leave at once to write it in the chart",
+    "Stay with the resident and call for the nurse",
+    "Finish rounds and report it at shift change",
+    "Ask the visitor why before telling anyone"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The aide stays with the resident until no more abuse can happen, and calls for the nurse from there. Leaving or waiting puts the resident at risk.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-75",
+   "question": "The nurse aide has finished care and is about to leave a resident who is in bed. How should the bed be left?",
+   "options": [
+    "At the aide’s waist height",
+    "High, with the brakes locked",
+    "Low, with the brakes off",
+    "Low, with the brakes locked"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A low, locked bed lowers the chance and harm of a fall. Waist height is for giving care only.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "dl-47",
+   "question": "A sign over a resident's bed says NPO. The resident asks for a cup of coffee. What should the nurse aide do?",
+   "options": [
+    "Give half a cup, since coffee is a drink and not food",
+    "Offer a few crackers instead of anything to drink",
+    "Explain nothing may be taken by mouth and tell the nurse",
+    "Give the coffee and write it on the intake record"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "NPO means nothing by mouth, which covers drinks as well as food. Even a little coffee can cancel a test or cause aspiration.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "bn-76",
+   "question": "The nurse aide is asked to take a resident's radial pulse. Where is it felt?",
+   "options": [
+    "On the thumb side of the inner wrist",
+    "On the side of the neck, below the jaw",
+    "On the top of the foot, near the ankle",
+    "On the inner side of the upper arm"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The radial pulse is beside the radial bone at the wrist. The neck, upper arm and foot have other pulse points.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "sc-15",
+   "question": "A resident cannot bear any weight on either leg and must move from bed to chair. What is used?",
+   "options": [
+    "A sit-to-stand lift with one nurse aide",
+    "A full-body mechanical lift with two staff",
+    "A gait belt with two nurse aides",
+    "A walker with one aide standing behind"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A resident who bears no weight needs a full-body lift. A sit-to-stand lift only works if the resident can bear some weight.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "co-15",
+   "question": "Which of these is subjective information?",
+   "options": [
+    "The resident says, \"My stomach hurts.\"",
+    "The resident vomited once after lunch",
+    "The resident's skin is red on the left heel",
+    "The resident drank 240 mL of juice"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Subjective information is what the person reports feeling. The others can be seen or measured.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "te-15",
+   "question": "Which team member works with a resident on strength, balance and learning to use a walker?",
+   "options": [
+    "Speech therapist",
+    "Physical therapist",
+    "Registered dietitian",
+    "Social worker"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Physical therapists work on strength, balance, gait and walking aids. The others do not train residents to walk.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "bn-77",
+   "question": "A resident with diabetes is suddenly shaky, sweaty and confused. What should the nurse aide do?",
+   "options": [
+    "Take the resident for a short walk",
+    "Help the resident lie down for a nap",
+    "Give the resident an insulin shot",
+    "Tell the nurse immediately"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "These are signs of low blood sugar, which can lead to coma if not treated fast. Insulin would lower the sugar even more. A nap or a walk only delays help.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 11, Apply Knowledge of Body Systems to Client Care"
+   ]
+  },
+  {
+   "id": "dl-48",
+   "question": "Why should the nurse aide smooth out all wrinkles in a resident's bottom sheet?",
+   "options": [
+    "Wrinkles can injure fragile skin",
+    "Wrinkles keep the call light from working",
+    "Wrinkles make the bed harder to lower",
+    "Wrinkles cause the brakes to slip"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Lying on creases presses and rubs the skin, which can lead to skin breakdown.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "bn-78",
+   "question": "A resident with heart failure is short of breath while lying flat. What should the aide do while calling the nurse?",
+   "options": [
+    "Raise the foot of the bed high",
+    "Lower the head of the bed",
+    "Raise the head of the bed",
+    "Turn the resident face down"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "An upright position gives the lungs more room to expand. Flat or raised legs can make breathing harder.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "em-19",
+   "question": "A resident who was clear this morning is now suddenly confused and seeing things. What should the nurse aide do?",
+   "options": [
+    "Treat it as a normal part of growing old",
+    "Wait until tomorrow to see if it passes",
+    "Chart it at the end of the shift",
+    "Tell the nurse right away"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Sudden confusion may be delirium, which has a medical cause that can often be treated. It must not wait.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients",
+    "Open RN, Nursing Assistant, chapter 10, Provide Care for Clients Experiencing Acute and Chronic Health Conditions"
+   ]
+  },
+  {
+   "id": "ri-19",
+   "question": "A resident in a wheelchair cannot undo the brakes alone. The nurse aide wants the resident to stay in one spot. Leaving the brakes on is:",
+   "options": [
+    "a form of restraint",
+    "allowed if staff are busy",
+    "fine for a short time",
+    "a normal safety step"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Anything that stops a resident from moving freely, and that they cannot undo, is a restraint. Being busy does not make it allowed.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "dl-49",
+   "question": "A resident has just finished being fed in bed. How should the nurse aide leave the resident?",
+   "options": [
+    "Lying flat on the back to rest",
+    "With the feet raised higher than the head",
+    "With the head of the bed still raised",
+    "Lying on the stomach with one pillow"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Keeping the head raised after a meal helps stop food from coming back up and entering the lungs. Lying flat raises that risk.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-79",
+   "question": "The nurse aide is giving a complete bath. Which order keeps germs from moving to clean parts of the body?",
+   "options": [
+    "Clean areas first, then dirtier areas",
+    "The area the resident picks as dirtiest first",
+    "Dirtier areas first, then clean areas",
+    "Any order, if the water stays warm"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Care moves from cleaner areas to areas with more germs, so the face comes first and perineal care last.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "bn-80",
+   "question": "An adult resident's blood pressure is 82/50, much lower than usual. What should the nurse aide do?",
+   "options": [
+    "Record it as a healthy low reading",
+    "Get the resident up to walk around",
+    "Wait and check it again tomorrow",
+    "Report it to the nurse at once"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A top number under 90 or bottom number under 60 is low blood pressure. Getting up could cause dizziness and a fall.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "dl-50",
+   "question": "A carton holds 8 ounces of milk. A resident drinks half of it. How much should the nurse aide record?",
+   "options": [
+    "40 mL",
+    "120 mL",
+    "150 mL",
+    "240 mL"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Half of 8 ounces is 4 ounces, and 4 x 30 = 120 mL. 240 mL would be the whole carton.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-81",
+   "question": "A resident who cannot speak has a warm pack on the shoulder. How often should the aide check the skin under it?",
+   "options": [
+    "Once an hour",
+    "Every five minutes",
+    "Every thirty minutes",
+    "Once, when it is removed"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A resident who cannot say it is too hot can be burned quickly, so the pack is lifted and the skin checked every five minutes.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "le-12",
+   "question": "A coworker is leaving late and asks the nurse aide to chart a bath that the coworker gave. What should the aide do?",
+   "options": [
+    "Chart it and sign the coworker’s name",
+    "Say no; the one who gave the care charts it",
+    "Chart it under the aide’s own name",
+    "Chart it after asking the resident about it"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Never chart for someone else. Even if the bath was given, the aide did not do or see it, and the record would be false.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "sc-16",
+   "question": "A nurse aide walks with a resident who has a weak left side and wears a gait belt. Where should the aide be?",
+   "options": [
+    "On the left side, slightly behind the resident",
+    "On the right side, slightly ahead of the resident",
+    "On the right side, holding the resident's arm",
+    "In front of the resident, walking backward"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The aide stands on the weaker side and slightly behind, with a hand on the gait belt, ready to steady the resident.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "co-16",
+   "question": "Which question lets a resident choose what to talk about?",
+   "options": [
+    "“Is your daughter coming today?”",
+    "“Did you sleep well?”",
+    "“Do you want the blue sweater?”",
+    "“What’s on your mind today?”"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "An open question lets the resident decide what to say. The other three can be answered with yes or no.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "te-16",
+   "question": "Which member of the team writes a resident’s nursing care plan?",
+   "options": [
+    "The social worker",
+    "The registered nurse",
+    "The nurse aide",
+    "The physical therapist"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The registered nurse writes the nursing care plan. The nurse aide follows it, and tells the nurse what works and what has changed.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-82",
+   "question": "How should the arm be placed when a seated resident's blood pressure is measured?",
+   "options": [
+    "Held out in the air by the resident",
+    "Hanging straight down beside the chair",
+    "Raised on a pillow above the shoulder",
+    "Supported, with the elbow at heart level"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The arm rests on a table or the aide's arm at heart level. An arm that hangs, is raised or is held up changes the reading.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "dl-51",
+   "question": "A resident has a low-sodium diet and asks for ketchup on the meal. What is the right response?",
+   "options": [
+    "Take away the whole meal tray until the next meal",
+    "Give two packets because ketchup is not table salt",
+    "Explain it is high in salt and offer an allowed choice",
+    "Add it under the food so no one else will notice"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Ketchup, soy sauce and steak sauce are high in sodium and are avoided on this diet. Salt comes in more than the salt shaker.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "em-20",
+   "question": "A resident is upset about a new diagnosis and yells at the nurse aide over a small delay. How should the aide understand this?",
+   "options": [
+    "The resident should be avoided for the rest of the day",
+    "The aide should answer sharply to set a limit",
+    "The anger is likely about the loss, not about the aide",
+    "The resident has taken a personal dislike to the aide"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "In grief, anger is often turned onto whoever is near. It should not be taken as a personal attack or met by avoiding the resident.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "ri-20",
+   "question": "A new resident wants family photos placed in a certain way that the nurse aide would not choose. What should the aide do?",
+   "options": [
+    "Say that shared rooms cannot have photos",
+    "Set them up in the way that looks neatest",
+    "Leave the photos packed until family visits",
+    "Help set them up the way the resident wants"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The room is the resident’s home, so belongings are arranged to fit the resident’s wishes, not the aide’s taste.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "bn-83",
+   "question": "The nurse asks the aide to place a resident in Sims’ position for an enema. How should the resident lie?",
+   "options": [
+    "On the back, with the knees bent",
+    "On the left side, with the left arm behind the body",
+    "On the stomach, with the head to one side",
+    "On the right side, with a pillow at the back"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "In Sims’ position the resident is always on the left side with the left arm behind the body. Lying on the stomach is the prone position.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "dl-52",
+   "question": "The nurse aide has finished shaving a resident with a disposable razor. Where does the razor go?",
+   "options": [
+    "Into a sharps container",
+    "Into the soiled linen bag",
+    "Into the room wastebasket",
+    "Into the bedside drawer"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A used razor can cut skin and may carry blood, so it goes in a sharps container. A wastebasket bag can be cut open and injure staff.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "bn-84",
+   "question": "After putting on a resident's elastic stockings, what should the nurse aide make sure of?",
+   "options": [
+    "The heel marker sits on the top of the foot",
+    "The top is folded down to hold them up",
+    "They are smooth, with no wrinkles or twists",
+    "They are loose enough to slide at the knee"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Wrinkles and folds press into the skin and can block blood flow. The heel marker belongs on the heel.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "bn-85",
+   "question": "A resident with arthritis has stiff, sore hands. The care plan allows heat or cold. Which should be used?",
+   "options": [
+    "Cold, because it works best for everyone",
+    "The one the resident finds helps most",
+    "Both at once, one on top of the other",
+    "Heat, as hot as the resident can bear"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Relief differs from person to person, so the resident chooses. Very hot packs can burn older skin.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 11, Apply Knowledge of Body Systems to Client Care"
+   ]
+  },
+  {
+   "id": "dl-53",
+   "question": "The nurse asks the aide to apply an ice pack to a resident's knee. How should it be placed?",
+   "options": [
+    "Directly on the bare skin so it cools faster",
+    "With a thin towel between the pack and the skin",
+    "Under the knee where the resident lies on it",
+    "Taped on tightly and left until it has melted"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A cloth barrier keeps cold from damaging the skin. Ice is usually left on only 15 to 20 minutes.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "bn-86",
+   "question": "During a bath, the nurse aide sees that a resident’s healing cut is now red, warm and swollen. What should the aide do?",
+   "options": [
+    "Cover it and check next week",
+    "Report it to the nurse",
+    "Put a warm cloth on it",
+    "Apply an antibiotic cream"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Redness, warmth and swelling are signs of infection. Treating a wound is not the aide’s job.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "em-21",
+   "question": "A dying resident no longer responds and breathes through an open mouth. The lips look dry. What care should the nurse aide give?",
+   "options": [
+    "Put ice cubes in the resident's mouth to melt",
+    "Leave the mouth alone so the resident is not disturbed",
+    "Give sips of water through a straw every few minutes",
+    "Moisten the mouth with a swab often and apply lip balm"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Frequent mouth care gives comfort. Water or ice given to an unresponsive person can cause choking.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "ri-21",
+   "question": "A resident needs to use the toilet but is not safe to be left alone. How can the nurse aide protect privacy?",
+   "options": [
+    "Shut the door and go to help another resident meanwhile",
+    "Ask the roommate to watch and call if something is wrong",
+    "Leave the door wide open so that help can come quickly",
+    "Close the door as far as possible and keep them in sight"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Safety and privacy are both kept by closing the door as much as possible while still seeing the resident. Leaving them alone risks a fall.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "dl-54",
+   "question": "The nurse aide is changing bed linens. What is the right way to handle the used sheets?",
+   "options": [
+    "Roll them up without shaking and put them in the linen bag",
+    "Hold them against the uniform while carrying them",
+    "Shake each one out to find items before bagging it",
+    "Drop them on the floor until the new bed is made"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Shaking spreads germs through the air, and the floor and uniform pick up or pass on germs.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "bn-87",
+   "question": "The nurse aide has used a blood pressure cuff on one resident and needs it for the next. What should the aide do?",
+   "options": [
+    "Clean the cuff before using it again",
+    "Clean it once at the end of the shift",
+    "Use it again if it looks clean",
+    "Put a paper towel under the old cuff"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Shared equipment is cleaned between residents. A cuff can look clean and still carry germs.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "sc-17",
+   "question": "Before moving a resident from the bed to a chair, how does the nurse aide know how much help this resident needs?",
+   "options": [
+    "Ask a family member how it is done at home",
+    "Try a one-person transfer and see how it goes",
+    "Judge by the resident's size and weight",
+    "Check the transfer status in the care plan"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The care plan gives the current transfer status. Trying it first to see can end in a fall or an injury.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "co-17",
+   "question": "A resident has very poor vision. What should the nurse aide do before leaving the room?",
+   "options": [
+    "Say where the call light and personal items are",
+    "Move the items to a neat new spot without saying",
+    "Wave goodbye so the resident knows the aide is going",
+    "Put the call light away so the cord is not in reach"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The resident needs to know where to find things. Moving items without saying, or a silent wave, leaves the resident lost.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "te-17",
+   "question": "A coworker on the earlier shift often leaves rooms messy. What should the nurse aide do first?",
+   "options": [
+    "Leave that coworker’s rooms messy in return",
+    "Complain about the coworker to other aides",
+    "Talk calmly with the coworker about it",
+    "Ask residents to tell the coworker to do better"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A conflict is first taken up with the person involved. Gossip and getting even hurt the team and the residents.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "bn-88",
+   "question": "After rinsing soapy hands, what is the right way to turn off the faucet?",
+   "options": [
+    "With the back of one wrist",
+    "With clean bare hands",
+    "With a clean paper towel",
+    "With the used, wet towel"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The faucet was touched with dirty hands, so a clean paper towel keeps the washed hands clean.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "le-13",
+   "question": "A nurse aide’s own phone buzzes with a text while the aide is helping a resident eat. What should the aide do?",
+   "options": [
+    "Leave it until a break, away from care",
+    "Read it quickly while the resident chews",
+    "Reply if the text is from a family member",
+    "Ask the resident if it is fine to answer"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Personal phones are not used in resident care areas. A quick look or the resident’s permission does not make it professional.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "dl-55",
+   "question": "How should a resident's fingernails be filed?",
+   "options": [
+    "Deep down into the corners on each side",
+    "From the outside edge toward the middle",
+    "Back and forth quickly across the whole nail",
+    "From the middle down toward the cuticle"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Filing from each side toward the middle shapes the nail smoothly. Sawing back and forth can split nails, and digging into corners can injure skin.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-89",
+   "question": "The nurse aide’s face mask becomes damp during care. What should the aide do?",
+   "options": [
+    "Let it dry and then reuse it",
+    "Change to a new, dry mask",
+    "Wear it until the shift ends",
+    "Pull it under the chin for a while"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A damp mask may no longer block germs. It is replaced, not dried or pulled down.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "bn-90",
+   "question": "How should the legs of a portable full-body lift stand while it carries a resident, when there is room?",
+   "options": [
+    "One open and one closed",
+    "Closed, so nobody trips",
+    "Closed, so it turns easily",
+    "Open, so it stands firmly"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Open legs give the lift a wide base, so it is least likely to tip. Close them only where there is no space, such as under some beds.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "dl-56",
+   "question": "Which body areas does the nurse aide wash during a daily partial bath?",
+   "options": [
+    "Arms, legs, back, feet and between the toes",
+    "Face, underarms, arms, hands and perineal area",
+    "Face, chest, back, legs, feet and hair",
+    "Hands, feet, chest, stomach and back"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A partial bath cleans the face, underarms, arms, hands and perineal area. Washing the whole body every day can dry and damage older skin.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "em-22",
+   "question": "A resident says, \"If I go to church every week, maybe God will let me get better.\" Which stage of grief is this?",
+   "options": [
+    "Depression",
+    "Acceptance",
+    "Denial",
+    "Bargaining"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Bargaining is trying to make a deal to change the outcome. Denial is refusing to believe the loss at all.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "ri-22",
+   "question": "What does a long-term care ombudsman do?",
+   "options": [
+    "Orders medicines and treatments for residents who need them",
+    "Hires and trains the nurse aides who work in the facility",
+    "Works to solve residents’ complaints and protect their rights",
+    "Writes each resident’s care plan and changes it when needed"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The ombudsman speaks up for residents and works on their complaints. Care plans are written by registered nurses.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-91",
+   "question": "A resident suddenly has severe pain under the breastbone that spreads down the left arm. What is this a typical sign of?",
+   "options": [
+    "A seizure",
+    "A blocked airway",
+    "A heart attack",
+    "A stroke"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Sudden pain under the breastbone that spreads to the left arm or jaw is a typical sign of a heart attack. Call the nurse at once. A stroke shows as a drooping face, a weak arm or slurred speech.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "dl-57",
+   "question": "During a bed bath, how should the nurse aide handle the resident's skin folds?",
+   "options": [
+    "Fill them with a thick layer of lotion",
+    "Leave them damp so they stay soft",
+    "Wash them gently and dry them well",
+    "Rub them hard with a towel until red"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Moisture left in skin folds can lead to skin breakdown and infection, so they are dried well. Hard rubbing can tear fragile skin.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-92",
+   "question": "A resident is on oxygen when the nurse aide checks oxygen saturation. What should be written down?",
+   "options": [
+    "The reading only, the same as for room air",
+    "The reading minus the amount the oxygen adds",
+    "The reading taken after removing the oxygen",
+    "The reading, and that the resident was on oxygen"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The record shows whether oxygen was in use, with the device and amount. An aide does not take oxygen off to get a reading.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "sc-18",
+   "question": "A resident who needs help to stand has a fresh wound on the abdomen. The nurse aide was about to use a gait belt. What should the aide do?",
+   "options": [
+    "Have the resident hold on around the aide's neck",
+    "Put the belt right over the wound and pull it snug",
+    "Lift the resident under the arms instead",
+    "Skip the belt and check with the nurse"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A gait belt should not be used over abdominal wounds. Lifting under the arms or by the neck can injure both people.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "co-18",
+   "question": "A resident says, \"I'm scared about my surgery.\" Which reply is best?",
+   "options": [
+    "\"It sounds hard. What worries you most?\"",
+    "\"If I were you, I would not think about it.\"",
+    "\"Why would you be scared of that?\"",
+    "\"Don't worry, everything will be fine.\""
+   ],
+   "right": [
+    0
+   ],
+   "reason": "An open question invites the resident to share. \"Everything will be fine\" is false comfort that ends the talk.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "te-18",
+   "question": "A nurse aide feels stressed and on edge after many hard shifts. Which choice is a healthy way to cope?",
+   "options": [
+    "Get enough sleep and make time to exercise",
+    "Take extra shifts to stay busy and distracted",
+    "Skip breaks so the work is finished sooner",
+    "Drink more coffee to get through each shift"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Sleep and exercise lower stress. Caffeine can add to the feeling of being on edge, and skipping rest leads to burnout.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "bn-93",
+   "question": "A resting adult resident has a pulse of 48 beats per minute. What should the nurse aide do?",
+   "options": [
+    "Mention it at the end-of-shift report",
+    "Have the resident walk, then count again",
+    "Record it as a normal resting pulse",
+    "Report it to the nurse right away"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "An adult pulse below 60 or above 100 is reported at once. Exercising the resident to raise it hides the problem and may be unsafe.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "dl-58",
+   "question": "A resident's hands shake so much that food falls off the spoon. Which utensil is made for this problem?",
+   "options": [
+    "A nosey cup",
+    "A weighted spoon",
+    "A drinking straw",
+    "A plate guard"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The heavy handle of weighted silverware slows the shaking. A nosey cup is for a person who cannot tip the head back.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-94",
+   "question": "While washing their hands at the sink, how should the nurse aide hold them?",
+   "options": [
+    "Level with the shoulders",
+    "Higher than the elbows",
+    "Resting on the sink",
+    "Lower than the elbows"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "With hands lower than elbows, dirty water runs off the fingertips and not down the arms. The inside of the sink is dirty.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "dl-59",
+   "question": "A resident's urine output during the shift was 350 mL, 275 mL and 200 mL. What is the total output?",
+   "options": [
+    "625 mL",
+    "725 mL",
+    "825 mL",
+    "925 mL"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "350 + 275 + 200 = 825 mL. Every amount from the shift is added together.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-95",
+   "question": "Which body fluid is left out of standard precautions?",
+   "options": [
+    "Saliva",
+    "Urine",
+    "Vomit",
+    "Sweat"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "All blood and body fluids except sweat are treated as if they may carry germs.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "em-23",
+   "question": "A resident who moved in last month eats alone and says, \"I don't belong here.\" Which action best meets the need to belong?",
+   "options": [
+    "Keep visits short so the resident learns to cope",
+    "Serve meals in the room so the resident is not bothered",
+    "Help the resident join others who share an interest",
+    "Tell the resident that everyone feels that way"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Contact with people who share interests builds a sense of belonging. Eating alone in the room adds to loneliness.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "sp-05",
+   "question": "A new resident belongs to a religion that often limits certain foods. How should the nurse aide learn what this resident eats?",
+   "options": [
+    "Follow the usual rules of that religion",
+    "Serve what other residents of that faith eat",
+    "Leave all meat off every tray to be safe",
+    "Ask the resident about their own food choices"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "People of one faith or culture do not all eat the same way. Never assume a diet from a stated religion.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "ri-23",
+   "question": "A resident has a seat belt on the wheelchair to help them sit well. When is it NOT a restraint?",
+   "options": [
+    "When it is used only while the staff are busy",
+    "When the family has asked the staff to use it",
+    "When the resident can take it off when asked",
+    "When it is buckled behind the back of the chair"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A device the resident can remove on request does not take away their freedom. A family’s wish does not change what a restraint is.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "le-14",
+   "question": "During a state survey, an inspector asks the nurse aide something the aide does not know. What is the best reply?",
+   "options": [
+    "“I am not allowed to talk to inspectors.”",
+    "“Yes, we always do that here, every time.”",
+    "“I think so, that is how we usually do it.”",
+    "“I don’t know, but I will find out for you.”"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Give only facts to surveyors. Say when you do not know and then find out. Guessing gives information that may be wrong.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-96",
+   "question": "A resident has a red, swollen area on the lower leg and asks for a massage there. What should the aide do?",
+   "options": [
+    "Massage firmly to bring down the swelling",
+    "Do not massage it, and tell the nurse",
+    "Put a heating pad on it, then massage",
+    "Massage it gently for a few minutes"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Red or swollen areas are never massaged: it can harm the tissue, and in a leg it may be a blood clot.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "dl-60",
+   "question": "Where should the urine drainage bag and tubing of a resident with a catheter be kept?",
+   "options": [
+    "Coiled tightly on the resident's stomach",
+    "Lower than the bladder, with no kinks",
+    "Level with the bladder, resting on the bed",
+    "Higher than the bladder, hung on an IV pole"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Urine drains by gravity. A bag or tubing raised to bladder level or above lets urine flow back and can cause infection.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-97",
+   "question": "What is the rule for a nurse aide’s fingernails at work?",
+   "options": [
+    "Long nails that are kept clean",
+    "Polished nails, even if chipped",
+    "Short, natural nails",
+    "Artificial tips under gloves"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Artificial nails and chipped polish hold more germs, even after good hand washing, and long nails can tear gloves.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "sc-19",
+   "question": "A resident gets very tired partway through morning care but wants to do it without much help. What is the best plan?",
+   "options": [
+    "Split the care into parts, with rest in between",
+    "Do all the care for the resident to save energy",
+    "Hurry the resident so it is over before tiring",
+    "Skip dressing and grooming for the day"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Breaking tasks into smaller parts lets the resident keep doing them. Doing everything for the resident takes away independence.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "co-19",
+   "question": "A nurse aide is charting on a computer in the hall and is called to help a resident. What should the aide do first?",
+   "options": [
+    "Turn the screen toward the wall and leave it open",
+    "Leave it open to finish more quickly later",
+    "Log out of the computer",
+    "Ask a visitor to watch the screen"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Charts are private. An open screen can be read or used by someone else under the aide's name.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "te-19",
+   "question": "A resident needs two people to move from bed to chair. How should the nurse aide handle this in the day’s work?",
+   "options": [
+    "Set a time with a coworker to do the move together",
+    "Do it alone when the coworker seems too busy",
+    "Leave the resident in bed until the next shift",
+    "Ask a visiting family member to be the second"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Care that needs two people is planned with coworkers at the start of the shift. Family members are not a stand-in for trained staff.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "bn-98",
+   "question": "A resident’s blood splashes into the nurse aide’s eye. What should the aide do?",
+   "options": [
+    "Watch for signs of illness before reporting",
+    "Put in eye drops and finish the care",
+    "Wipe the eye and report it at shift end",
+    "Flush the eye and tell the nurse supervisor"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Flush right away and report, because the check after an exposure must happen at once.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "dl-61",
+   "question": "The nurse aide sees that a resident's stool is black and looks like tar. What should the aide do?",
+   "options": [
+    "Report it to the nurse immediately",
+    "Flush it and note it as a large stool",
+    "Offer prune juice with the next meal",
+    "Wait to see the next bowel movement"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Black, tarry stool can mean bleeding inside the body and must be reported at once. The nurse may want to see it.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-99",
+   "question": "A nurse aide touches a wet, draining wound dressing, then helps another resident without cleaning their hands. How can germs spread this way?",
+   "options": [
+    "By droplets from a cough",
+    "Through food or water",
+    "Through the air",
+    "By contact"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Germs carried on unwashed hands move by contact. Airborne and droplet spread come from tiny bits breathed, coughed or sneezed out.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "em-24",
+   "question": "A resident who loved bingo now stays in bed, skips meals and says nothing matters anymore. What should the nurse aide do?",
+   "options": [
+    "Tell the nurse about these changes",
+    "Say that everyone feels sad sometimes",
+    "Leave the resident alone until the mood lifts",
+    "Tell the resident to cheer up and join in"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Loss of interest, poor eating and hopelessness can signal depression, which can lead to suicide. The nurse must know.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting",
+    "Open RN, Nursing Assistant, chapter 10, Provide Care for Clients Experiencing Acute and Chronic Health Conditions"
+   ]
+  },
+  {
+   "id": "ri-24",
+   "question": "What must be in place before a physical restraint is used on a resident?",
+   "options": [
+    "A written request from the family",
+    "An order from a health care provider",
+    "A note from the charge aide on duty",
+    "The agreement of two nurse aides"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A restraint needs a provider’s order and facility policy must be followed. A family cannot order one.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "dl-62",
+   "question": "A resident has trouble sleeping at night. Which action by the nurse aide may help?",
+   "options": [
+    "Lower the noise and lights and keep the room comfortable",
+    "Turn on the television loudly to cover hallway sounds",
+    "Keep the room light on so the resident feels safe",
+    "Bring a cup of strong coffee at bedtime"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Noise, light and temperature all affect sleep, so the aide keeps them comfortable. Coffee and loud sound keep a person awake.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "bn-100",
+   "question": "The nurse aide needs a gown, a mask, goggles and gloves. Which one is put on last?",
+   "options": [
+    "Gown",
+    "Gloves",
+    "Goggles",
+    "Mask"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The order is gown, mask, goggles, then gloves, so the gloves can cover the cuffs of the gown.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "bn-101",
+   "question": "Which mask is needed to enter the room of a person with measles on airborne precautions?",
+   "options": [
+    "An N95 or higher respirator",
+    "A regular surgical mask",
+    "A cloth mask with two layers",
+    "A face shield with no mask"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Airborne germs are tiny and float far, so a fitted respirator of N95 or higher is needed. A surgical mask does not fit closely.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "dl-63",
+   "question": "What should the nurse aide check before giving a meal tray to a resident?",
+   "options": [
+    "That the tray has the same food as the roommate's",
+    "That the name and diet on the card match the resident",
+    "That the family has approved each food on the tray",
+    "That the resident has had a bath and is fully dressed"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Matching the name, diet, texture and liquid thickness to the resident prevents choking, allergic reactions and wrong diets.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "bn-102",
+   "question": "A resident is weighed while sitting in a wheelchair on a wheelchair scale. How is the true weight found?",
+   "options": [
+    "Record the number shown on the scale as it is",
+    "Add the chair's weight to the number on the scale",
+    "Subtract the weight of the chair and its attachments",
+    "Subtract the chair only, leaving the footrests in"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The chair, foot pedals and cushions are all taken off the total. Leaving any of them in makes the resident seem heavier.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "le-15",
+   "question": "A coworker keeps making sexual jokes to a resident, who looks upset. The coworker never touches the resident. This is:",
+   "options": [
+    "rude, but not a matter to report",
+    "allowed if there is no touching",
+    "a problem only if family complains",
+    "sexual abuse that must be reported"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Sexual abuse includes acts without contact, such as sexual harassment. No touching and no family complaint are needed before reporting.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "sc-20",
+   "question": "It would be faster to push a resident to the dining room in a wheelchair, but the care plan says to walk with help. What should the nurse aide do?",
+   "options": [
+    "Bring the meal to the room to save the trip",
+    "Use the wheelchair so the meal is not late",
+    "Walk with the resident as the plan says",
+    "Use the wheelchair there and walk back later"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Saving time this way harms the resident, who loses strength and independence.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 9, Promote Independence Through Rehabilitation/Restorative Care"
+   ]
+  },
+  {
+   "id": "co-20",
+   "question": "Where is a suitable place for the nurse aide to give an oral report about a resident?",
+   "options": [
+    "In the elevator on the way to lunch",
+    "At the nurse's station, away from common areas",
+    "In the lounge while other residents watch television",
+    "In the hallway outside the dining room"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Report is private. It is given where others cannot overhear.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "te-20",
+   "question": "A resident is worried about benefits and where to live after leaving the facility. Who on the team helps with this?",
+   "options": [
+    "Physical therapist",
+    "Dietary director",
+    "Social worker",
+    "Nurse aide"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Social workers help with personal and emotional problems, benefits and discharge. The aide passes the worry on but does not arrange it.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-103",
+   "question": "The nurse aide sees water spilled in the hallway where residents walk. What should the aide do?",
+   "options": [
+    "Tell residents to step over it",
+    "Clean it up right away",
+    "Finish rounds, then wipe it",
+    "Leave it for the next shift"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A wet floor can cause a fall, so a spill is cleaned up at once.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "dl-64",
+   "question": "A resident asks to use the toilet for the fifth time in two hours. What should the nurse aide do?",
+   "options": [
+    "Help without showing annoyance, and tell the nurse",
+    "Offer less to drink for the rest of the day",
+    "Put a brief on the resident and tell them to use it",
+    "Ask the resident to wait until the next round"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Help is given willingly every time, and frequent urination can be a sign of a urinary tract infection. Cutting fluids can make it worse.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "em-25",
+   "question": "A resident is suddenly very afraid, sweating, trembling and short of breath, and says, \"I am losing control.\" What should the nurse aide do?",
+   "options": [
+    "Take the resident to a busy activity room",
+    "Stay, speak calmly and call for the nurse",
+    "Tell the resident there is nothing to fear",
+    "Leave the room so the resident can calm down"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "These can be signs of a panic attack or of a physical emergency, so the nurse is needed and the resident should not be alone.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 10, Provide Care for Clients Experiencing Acute and Chronic Health Conditions",
+    "Open RN, Nursing Assistant, chapter 1, Communicate Professionally Within a Health Care Setting"
+   ]
+  },
+  {
+   "id": "ri-25",
+   "question": "A resident likes to sleep until 9, but the unit usually starts morning care at 7. What should the nurse aide do?",
+   "options": [
+    "Wake the resident at 7 like the others",
+    "Wake the resident at 7 but skip the bath",
+    "Plan this resident’s care for after 9",
+    "Tell the resident the unit times are fixed"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Residents keep their own habits, so care is fitted to them when it can be. Unit routine alone is not a reason to wake someone.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 2, Demonstrate Professionalism in the Workplace"
+   ]
+  },
+  {
+   "id": "bn-104",
+   "question": "A resident with a cold is coughing and has no tissue. Where should the nurse aide teach the resident to cough?",
+   "options": [
+    "Over one shoulder",
+    "Toward the floor",
+    "Into the inside of the elbow",
+    "Into both bare hands"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The elbow catches the spray and does not touch things the way hands do.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
+   ]
+  },
+  {
+   "id": "dl-65",
+   "question": "A resident has an order for a mechanical soft diet. Which food fits this diet?",
+   "options": [
+    "Ground meat with soft, cooked vegetables",
+    "A whole grilled steak with raw carrots",
+    "Every food blended into a thick paste",
+    "Only clear broth, juice and gelatin"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Mechanical soft food is soft or easy to mash, with ground meat. Food blended to a paste is a pureed diet.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "bn-105",
+   "question": "How should the nurse aide take off a used isolation gown?",
+   "options": [
+    "Pull it from the shoulders and turn it inside out",
+    "Grab the front and pull it over the head",
+    "Shake it out and then fold it soiled side out",
+    "Leave it tied and step out of it"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The front of the gown is dirty. Turning it inside out from the shoulders traps the soiled side inside.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 4, Adhere to Principles of Infection Control"
    ]
   }
  ]

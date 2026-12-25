@@ -1,0 +1,76 @@
+// NCLEX-RN Basic Care and Comfort: 9 practice questions with answers
+// From https://nursingjobs.now/nclex-practice-questions/basic-care-and-comfort, CC BY 4.0: free to use and change for your class with this line. NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your facility's policy, an order or a drug's current label. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: NCLEX-RN Basic Care and Comfort: 9 practice questions with answers
+
+::bcc-01::A client’s blood pressure is 138/84 mm Hg lying down and 112/72 mm Hg after 2 minutes of standing, and the client feels dizzy. What should the nurse do first?{
+~Tell the client that this is normal with age
+~Walk the client to the bathroom quickly
+~Recheck the blood pressure at the next scheduled time
+=Help the client sit or lie back down
+####A fall of 20 mm Hg or more systolic within three minutes of standing is orthostatic hypotension. A dizzy client who is standing can fall, so safety comes first. Source\: Open RN, Nursing Fundamentals 2e, chapter 13, Mobility
+}
+
+::bcc-02::A client cannot move in bed without help. Which plan best protects the client’s skin and lungs?{
+~Turn the client only when the skin looks red
+~Turn the client once each shift and keep the bed flat
+~Leave the client in the position they find most comfortable
+=Turn the client at least every two hours and keep the head of the bed at 30 degrees
+####Turning at least every two hours takes pressure off the skin. Raising the head of the bed to 30 degrees, unless contraindicated, helps the lungs expand. For a client who cannot move, a higher angle makes sliding down more likely, and that damages the skin. Some clients, such as those being tube fed, may need the head higher. Waiting for redness means that damage has already begun. Source\: Open RN, Nursing Fundamentals 2e, chapter 13, Mobility; Open RN, Nursing Fundamentals 2e, chapter 10, Integumentary
+}
+
+::bcc-03::An older client asks the nurse how to prevent constipation. Which suggestions should the nurse make? Select all that apply.{
+~%33.33333%Be more physically active
+~%33.33333%Drink more fluids, unless the provider has set a limit
+~%-100%Take an over-the-counter stimulant laxative every day
+~%33.33333%Eat more fiber
+####Fluids, fiber and activity, as appropriate for the client, are the first steps to prevent constipation. A stimulant laxative is part of treatment when the provider prescribes it, not of prevention. Source\: Open RN, Nursing Fundamentals 2e, chapter 16, Elimination
+}
+
+::bcc-04::A client receives continuous feeding through a nasogastric tube. How should the nurse position the client?{
+~In any position the client likes
+~On the left side with the head down
+=With the head of the bed raised at least 30 degrees
+~Flat on the back
+####Keeping the head of the bed at 30 degrees or higher lowers the risk of aspiration. Source\: Open RN, Nursing Advanced Skills, chapter 5, Nasogastric Tubes
+}
+
+::bcc-05::A client with chronic obstructive pulmonary disease feels short of breath after walking to the bathroom. Which position should the nurse help the client into?{
+=Sitting and leaning forward with the elbows on the knees or on a table
+~Face down with a pillow under the abdomen
+~On the right side with the bed flat
+~Flat on the back with the legs raised
+####This is the tripod position. Leaning forward while sitting makes it easier for the lungs to expand. Source\: Open RN, Nursing Fundamentals 2e, chapter 13, Mobility
+}
+
+::bcc-06::A client who takes a potassium-wasting diuretic asks which foods are good sources of potassium. Which choices should the nurse suggest? Select all that apply.{
+~%33.33333%Bananas
+~%33.33333%Oranges
+~%33.33333%Tomatoes
+~%-100%White rice
+####Bananas, oranges and tomatoes are good food sources of potassium, which a potassium-wasting diuretic can lower. Source\: Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes
+}
+
+::bcc-07::A client with darkly pigmented skin has been lying on their back for several hours. How should the nurse check the sacrum for an early pressure injury?{
+~Look only for skin that turns white when pressed
+=Compare it with nearby skin for pain, firmness, temperature and color
+~Ask the client whether the skin looks red
+~Wait until an open area appears
+####Blanching can be hard to see in dark skin. Changes in how the area feels, its temperature, its color against nearby skin, and pain are the early signs. Source\: Open RN, Nursing Fundamentals 2e, chapter 10, Integumentary
+}
+
+::bcc-08::A client feels an urge to urinate but passes only small amounts, and the lower abdomen is distended. Which action should the nurse take first?{
+~Teach pelvic floor exercises
+=Scan the bladder after the client voids
+~Insert an indwelling catheter
+~Restrict the client’s fluids
+####The signs suggest urinary retention. A bladder scan measures the residual urine without the infection risk of catheterization. Source\: Open RN, Nursing Fundamentals 2e, chapter 16, Elimination
+}
+
+::bcc-09::A nurse is helping a client who is weak but able to bear weight stand up from the bed for the first time after knee surgery. What should the nurse use to keep the client steady?{
+~The IV pole
+~The client’s arm
+=A gait belt
+~The back of the client’s gown
+####A gait belt goes around the client’s waist, on top of clothing, and gives the nurse a secure hold that keeps the client stable. The other choices are not made to support a person’s weight. Source\: Open RN, Nursing Fundamentals 2e, chapter 13, Mobility
+}

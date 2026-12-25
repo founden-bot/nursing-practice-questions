@@ -1,0 +1,124 @@
+// Liquid Dosage Calculation: 24 practice problems with answers
+// From https://nursingjobs.now/dosage-calculation-practice/liquids, CC BY 4.0: free to use and change for your class with this line. For practice only. For a real patient, follow the order, the drug's current label and your facility's policy. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: Liquid Dosage Calculation: 24 practice problems with answers
+
+::liquids-1::Ordered\: furosemide 40 mg IV. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#4:0
+####4 mL. 40 mg ÷ 10 mg × 1 mL \= 4 mL
+}
+
+::liquids-2::Ordered\: heparin 5,000 units under the skin. On hand\: a vial labeled 10,000 units/mL. How many mL do you draw up? Write the number only (mL).{
+#0.5:0
+####0.5 mL. 5,000 units ÷ 10,000 units × 1 mL \= 0.5 mL
+}
+
+::liquids-3::Ordered\: amoxicillin suspension 500 mg by mouth. On hand\: a bottle labeled 200 mg/5 mL. How many mL do you give? Write the number only (mL).{
+#12.5:0
+####12.5 mL. 500 mg ÷ 200 mg × 5 mL \= 12.5 mL
+}
+
+::liquids-4::Ordered\: ondansetron 4 mg IV. On hand\: a vial labeled 2 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#2:0
+####2 mL. 4 mg ÷ 2 mg × 1 mL \= 2 mL
+}
+
+::liquids-5::Ordered\: morphine 6 mg IV. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.6:0
+####0.6 mL. 6 mg ÷ 10 mg × 1 mL \= 0.6 mL
+}
+
+::liquids-6::Ordered\: potassium chloride oral solution 30 mEq by mouth. On hand\: a bottle labeled 20 mEq/15 mL. How many mL do you give? Write the number only (mL).{
+#22.5:0
+####22.5 mL. 30 mEq ÷ 20 mEq × 15 mL \= 22.5 mL
+}
+
+::liquids-7::Ordered\: diphenhydramine 25 mg IV. On hand\: a vial labeled 50 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.5:0
+####0.5 mL. 25 mg ÷ 50 mg × 1 mL \= 0.5 mL
+}
+
+::liquids-8::Ordered\: digoxin 0.125 mg IV. On hand\: a vial labeled 250 mcg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.5:0
+####0.5 mL. 1 mg \= 1,000 mcg, so 0.125 × 1,000 \= 125 mcg; 125 mcg ÷ 250 mcg × 1 mL \= 0.5 mL
+}
+
+::liquids-9::Ordered\: famotidine 20 mg IV. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#2:0
+####2 mL. 20 mg ÷ 10 mg × 1 mL \= 2 mL
+}
+
+::liquids-10::Ordered\: naloxone 0.8 mg IV. On hand\: a vial labeled 0.4 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#2:0
+####2 mL. 0.8 mg ÷ 0.4 mg × 1 mL \= 2 mL
+}
+
+::liquids-11::Ordered\: furosemide 25 mg IV. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#2.5:0
+####2.5 mL. 25 mg ÷ 10 mg × 1 mL \= 2.5 mL
+}
+
+::liquids-12::Ordered\: lorazepam 3 mg IM. On hand\: a vial labeled 4 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.75:0
+####0.75 mL. 3 mg ÷ 4 mg × 1 mL \= 0.75 mL
+}
+
+::liquids-13::Ordered\: amoxicillin suspension 875 mg by mouth. On hand\: a bottle labeled 400 mg/5 mL. How many mL do you give? Round to the nearest tenth. Write the number only (mL).{
+#10.9:0.05
+####10.9 mL. 875 mg ÷ 400 mg × 5 mL \= 10.9375, which rounds to 10.9 mL
+}
+
+::liquids-14::Ordered\: ketorolac 15 mg IV. On hand\: a vial labeled 30 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.5:0
+####0.5 mL. 15 mg ÷ 30 mg × 1 mL \= 0.5 mL
+}
+
+::liquids-15::Ordered\: morphine 3 mg IV. On hand\: a vial labeled 4 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.75:0
+####0.75 mL. 3 mg ÷ 4 mg × 1 mL \= 0.75 mL
+}
+
+::liquids-16::Ordered\: potassium chloride oral solution 10 mEq by mouth. On hand\: a bottle labeled 20 mEq/15 mL. How many mL do you give? Write the number only (mL).{
+#7.5:0
+####7.5 mL. 10 mEq ÷ 20 mEq × 15 mL \= 7.5 mL
+}
+
+::liquids-17::Ordered\: furosemide 20 mg IV. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#2:0
+####2 mL. 20 mg ÷ 10 mg × 1 mL \= 2 mL
+}
+
+::liquids-18::Ordered\: naloxone 2 mg IV. On hand\: a vial labeled 0.4 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#5:0
+####5 mL. 2 mg ÷ 0.4 mg × 1 mL \= 5 mL
+}
+
+::liquids-19::Ordered\: diphenhydramine 10 mg IV. On hand\: a vial labeled 50 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.2:0
+####0.2 mL. 10 mg ÷ 50 mg × 1 mL \= 0.2 mL
+}
+
+::liquids-20::Ordered\: amoxicillin suspension 250 mg by mouth. On hand\: a bottle labeled 400 mg/5 mL. How many mL do you give? Round to the nearest tenth. Write the number only (mL).{
+#3.1:0.05
+####3.1 mL. 250 mg ÷ 400 mg × 5 mL \= 3.125, which rounds to 3.1 mL
+}
+
+::liquids-21::Ordered\: morphine 5 mg IV. On hand\: a vial labeled 8 mg/mL. How many mL do you draw up? Round to the nearest hundredth. Write the number only (mL).{
+#0.63:0.005
+####0.63 mL. 5 mg ÷ 8 mg × 1 mL \= 0.625, which rounds to 0.63 mL
+}
+
+::liquids-22::Ordered\: digoxin 0.2 mg IV. On hand\: a vial labeled 250 mcg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.8:0
+####0.8 mL. 1 mg \= 1,000 mcg, so 0.2 × 1,000 \= 200 mcg; 200 mcg ÷ 250 mcg × 1 mL \= 0.8 mL
+}
+
+::liquids-23::Ordered\: lorazepam 2 mg IV. On hand\: a vial labeled 4 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.5:0
+####0.5 mL. 2 mg ÷ 4 mg × 1 mL \= 0.5 mL
+}
+
+::liquids-24::Ordered\: acetaminophen 650 mg IV. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#65:0
+####65 mL. 650 mg ÷ 10 mg × 1 mL \= 65 mL
+}

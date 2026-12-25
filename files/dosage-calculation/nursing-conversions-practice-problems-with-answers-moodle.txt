@@ -1,0 +1,124 @@
+// Nursing Conversions: 24 practice problems with answers
+// From https://nursingjobs.now/dosage-calculation-practice/conversions, CC BY 4.0: free to use and change for your class with this line. For practice only. For a real patient, follow the order, the drug's current label and your facility's policy. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: Nursing Conversions: 24 practice problems with answers
+
+::conversions-1::Change 0.125 mg to micrograms (mcg). Write the number only (mcg).{
+#125:0
+####125 mcg. 1 mg \= 1,000 mcg, so 0.125 × 1,000 \= 125 mcg
+}
+
+::conversions-2::Change 2.5 g to milligrams (mg). Write the number only (mg).{
+#2500:0
+####2,500 mg. 1 g \= 1,000 mg, so 2.5 × 1,000 \= 2,500 mg
+}
+
+::conversions-3::A patient weighs 88 lb. What is that in kilograms (kg)? Write the number only (kg).{
+#40:0
+####40 kg. 2.2 lb \= 1 kg, so 88 ÷ 2.2 \= 40 kg
+}
+
+::conversions-4::Change 3 tsp to milliliters (mL). Write the number only (mL).{
+#15:0
+####15 mL. 1 tsp \= 5 mL, so 3 × 5 \= 15 mL
+}
+
+::conversions-5::Change 1,500 mcg to milligrams (mg). Write the number only (mg).{
+#1.5:0
+####1.5 mg. 1,000 mcg \= 1 mg, so 1,500 ÷ 1,000 \= 1.5 mg
+}
+
+::conversions-6::A patient drinks 2 oz of juice. How many mL do you record? Write the number only (mL).{
+#60:0
+####60 mL. 1 oz \= 30 mL, so 2 × 30 \= 60 mL
+}
+
+::conversions-7::Change 1.2 L to milliliters (mL). Write the number only (mL).{
+#1200:0
+####1,200 mL. 1 L \= 1,000 mL, so 1.2 × 1,000 \= 1,200 mL
+}
+
+::conversions-8::Change 750 mg to grams (g). Write the number only (g).{
+#0.75:0
+####0.75 g. 1,000 mg \= 1 g, so 750 ÷ 1,000 \= 0.75 g
+}
+
+::conversions-9::Change 0.05 mg to micrograms (mcg). Write the number only (mcg).{
+#50:0
+####50 mcg. 1 mg \= 1,000 mcg, so 0.05 × 1,000 \= 50 mcg
+}
+
+::conversions-10::Change 2 tbsp to milliliters (mL). Write the number only (mL).{
+#30:0
+####30 mL. 1 tbsp \= 15 mL, so 2 × 15 \= 30 mL
+}
+
+::conversions-11::A patient weighs 143 lb. What is that in kilograms (kg)? Write the number only (kg).{
+#65:0
+####65 kg. 2.2 lb \= 1 kg, so 143 ÷ 2.2 \= 65 kg
+}
+
+::conversions-12::Change 250 mL to liters (L). Write the number only (L).{
+#0.25:0
+####0.25 L. 1,000 mL \= 1 L, so 250 ÷ 1,000 \= 0.25 L
+}
+
+::conversions-13::Change 0.4 g to milligrams (mg). Write the number only (mg).{
+#400:0
+####400 mg. 1 g \= 1,000 mg, so 0.4 × 1,000 \= 400 mg
+}
+
+::conversions-14::A patient drinks 8 oz of water. How many mL do you record? Write the number only (mL).{
+#240:0
+####240 mL. 1 oz \= 30 mL, so 8 × 30 \= 240 mL
+}
+
+::conversions-15::Change 88 mcg to milligrams (mg). Write the number only (mg).{
+#0.088:0
+####0.088 mg. 1,000 mcg \= 1 mg, so 88 ÷ 1,000 \= 0.088 mg
+}
+
+::conversions-16::A newborn weighs 3.4 kg. What is that in grams (g)? Write the number only (g).{
+#3400:0
+####3,400 g. 1 kg \= 1,000 g, so 3.4 × 1,000 \= 3,400 g
+}
+
+::conversions-17::A child weighs 12 kg. The parents ask for the weight in pounds (lb). What do you tell them? Write the number only (lb).{
+#26.4:0
+####26.4 lb. 1 kg \= 2.2 lb, so 12 × 2.2 \= 26.4 lb
+}
+
+::conversions-18::Change 112 mcg to milligrams (mg). Write the number only (mg).{
+#0.112:0
+####0.112 mg. 1,000 mcg \= 1 mg, so 112 ÷ 1,000 \= 0.112 mg
+}
+
+::conversions-19::Change 1.5 tsp to milliliters (mL). Write the number only (mL).{
+#7.5:0
+####7.5 mL. 1 tsp \= 5 mL, so 1.5 × 5 \= 7.5 mL
+}
+
+::conversions-20::Change 4,500 mL to liters (L). Write the number only (L).{
+#4.5:0
+####4.5 L. 1,000 mL \= 1 L, so 4,500 ÷ 1,000 \= 4.5 L
+}
+
+::conversions-21::Change 0.6 mg to micrograms (mcg). Write the number only (mcg).{
+#600:0
+####600 mcg. 1 mg \= 1,000 mcg, so 0.6 × 1,000 \= 600 mcg
+}
+
+::conversions-22::A patient weighs 165 lb. What is that in kilograms (kg)? Write the number only (kg).{
+#75:0
+####75 kg. 2.2 lb \= 1 kg, so 165 ÷ 2.2 \= 75 kg
+}
+
+::conversions-23::Change 45 mL to tablespoons (tbsp). Write the number only (tbsp).{
+#3:0
+####3 tbsp. 15 mL \= 1 tbsp, so 45 ÷ 15 \= 3 tbsp
+}
+
+::conversions-24::An infusion runs for 90 minutes. How many hours is that? Write the number only (h).{
+#1.5:0
+####1.5 h. 60 min \= 1 h, so 90 ÷ 60 \= 1.5 h
+}

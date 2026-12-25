@@ -1,0 +1,76 @@
+// NCLEX-RN Psychosocial Integrity: 9 practice questions with answers
+// From https://nursingjobs.now/nclex-practice-questions/psychosocial-integrity, CC BY 4.0: free to use and change for your class with this line. NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your facility's policy, an order or a drug's current label. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: NCLEX-RN Psychosocial Integrity: 9 practice questions with answers
+
+::psi-01::A client who lost their job last month says, “My family would be better off without me.” Which response by the nurse is best?{
+=“Are you thinking about suicide?”
+~“You have so much to live for.”
+~“Why would you say something like that?”
+~“Let’s talk about something more positive.”
+####The statement is a warning sign, so the nurse asks directly. Asking does not plant the idea or increase the risk. The other answers dismiss, change the subject or sound like blame. Source\: NIMH, 5 Action Steps to Help Someone Having Thoughts of Suicide
+}
+
+::psi-02::A client tells the nurse that they are thinking about suicide and have pills at home. After making sure that the client is not left alone, what should the nurse find out next?{
+~Whether the client would rather talk to someone else tomorrow
+=Whether the client has a plan and can get to the means to carry it out
+~Whether the client has health insurance
+~Which family member upset the client
+####Asking about a plan, and putting distance between the client and lethal means, directly helps keep the client safe. Source\: NIMH, 5 Action Steps to Help Someone Having Thoughts of Suicide
+}
+
+::psi-03::Which behavior in a client with depression should the nurse treat as a warning sign of suicide?{
+~Asking when the antidepressant will start to work
+~Crying when talking about a recent loss
+~Saying that they feel tired most of the day
+=Giving away important possessions and saying goodbye to friends
+####Withdrawing, saying goodbye and giving away important items are warning signs of suicide. The client needs help as soon as possible, especially when the behavior is new. Source\: NIMH, Warning Signs of Suicide
+}
+
+::psi-04::An 82-year-old who was thinking clearly yesterday is suddenly confused, sees insects on the wall and drifts in and out of attention. A urine sample suggests infection. What does the nurse suspect?{
+~Alzheimer’s disease
+=Delirium
+~Depression
+~Normal aging
+####Delirium comes on suddenly and has a physical cause such as infection, low oxygen, an electrolyte problem or a drug effect. Dementia is a chronic condition. Source\: Open RN, Nursing Fundamentals 2e, chapter 6, Cognitive Impairments
+}
+
+::psi-05::A client whose husband died four months ago says, “I thought I had accepted it, and today I am angry all over again. Am I going backward?” What is the best response?{
+~“You should have reached acceptance by now.”
+=“People can move back and forth between these feelings. There is no one correct way to grieve.”
+~“Try to stay busy so that you do not think about it.”
+~“Anger means that something is wrong with how you are grieving.”
+####Stages of grief are not a fixed sequence. People move between them, repeat them or skip them. Source\: Open RN, Nursing Fundamentals 2e, chapter 17, Grief and Loss
+}
+
+::psi-06::A client who speaks little English needs teaching about a new medication. The client’s bilingual daughter offers to translate. What should the nurse do?{
+~Give the client a brochure in English
+=Use a trained medical interpreter
+~Speak louder and use simple gestures
+~Let the daughter translate because the client trusts her
+####Family members should not be asked to interpret. A trained medical interpreter gives accurate wording and protects the client’s privacy. Source\: Open RN, Nursing Fundamentals 2e, chapter 3, Diverse Patients
+}
+
+::psi-07::A client who has just been told they have cancer says, “I’m so scared.” Which response is therapeutic?{
+~“You’ll be fine. The doctors here are excellent.”
+=“This is frightening news. Tell me what worries you most.”
+~“Why are you scared?”
+~“At least it was found now and not later.”
+####Naming the feeling and inviting the client to say more keeps the conversation open. “You’ll be fine” is false reassurance, and “why” questions can sound like an accusation. Source\: Open RN, Nursing Fundamentals 2e, chapter 2, Communication
+}
+
+::psi-08::A client on a behavioral health unit is hitting other clients. Under federal rules for hospitals, which condition must be met before restraint is used?{
+~The unit is short of staff
+~The client has refused a meal
+~A family member has asked for restraint
+=Less restrictive measures have been judged ineffective
+####Restraint is a last resort. It is only for an immediate threat to someone’s physical safety, and only when less restrictive measures do not protect the client or others. It is never used for staff convenience. Source\: 42 CFR 482.13, Patient’s rights in hospitals
+}
+
+::psi-09::A client with Alzheimer’s disease becomes restless and more confused every day late in the afternoon. Which action helps prevent this?{
+~Schedule tests and visitors for the late afternoon
+=Limit caffeine and other stimulants that can disturb sleep
+~Encourage long naps before dinner
+~Keep the room dim from noon onward
+####This pattern is known as sundowning. Avoiding things that disturb sleep, such as caffeine, nicotine and alcohol, is one of the measures that helps. Source\: Open RN, Nursing Fundamentals 2e, chapter 6, Cognitive Impairments
+}

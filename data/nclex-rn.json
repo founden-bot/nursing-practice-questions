@@ -1,0 +1,1740 @@
+{
+ "title": "100 NCLEX-RN practice questions with answers",
+ "source": "https://nursingjobs.now/nclex-practice-questions",
+ "license": "CC BY 4.0",
+ "notes": "NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your facility's policy, an order or a drug's current label.",
+ "questions": [
+  {
+   "id": "moc-01",
+   "question": "The nurse is planning care for four stable clients with the help of unlicensed assistive personnel (UAP). Which task is appropriate to delegate to the UAP?",
+   "options": [
+    "Measuring and recording the urine output of a client taking a diuretic",
+    "Teaching a client how to use a new inhaler",
+    "Deciding whether a client’s wound is healing as expected",
+    "Judging whether a client’s pain has improved after a new analgesic"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Measuring intake and output is routine data collection that needs no clinical assessment. Teaching, judging a response to treatment and evaluating a wound all need nursing judgment, so they stay with the nurse.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision",
+    "NCSBN and ANA, National Guidelines for Nursing Delegation"
+   ]
+  },
+  {
+   "id": "ppt-01",
+   "question": "A client who takes digoxin reports several symptoms. Which could be signs of digoxin toxicity? Select all that apply.",
+   "options": [
+    "Loss of appetite",
+    "Blurred vision with yellow-green halos",
+    "Increased hunger",
+    "Nausea and vomiting"
+   ],
+   "right": [
+    0,
+    1,
+    3
+   ],
+   "reason": "Loss of appetite, nausea and vomiting can be early signs of digoxin toxicity, and blurred vision, green-yellow color changes and halos are typical visual effects.",
+   "sources": [
+    "FDA drug label, digoxin"
+   ]
+  },
+  {
+   "id": "sic-01",
+   "question": "During an outbreak of Clostridioides difficile on the unit, a nurse finishes caring for a client who has the infection. How should the nurse clean their hands after removing gloves?",
+   "options": [
+    "Hand cleaning is not needed because gloves were worn",
+    "Wipe with a chlorhexidine cloth",
+    "Use an alcohol-based hand rub",
+    "Wash with soap and water"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Alcohol-based hand rub does not kill C. difficile spores, so hands are washed with soap and water. Washing may not remove every spore, which is why gloves are worn for all care. Gloves never replace hand hygiene.",
+   "sources": [
+    "CDC, Type and Duration of Precautions for Selected Infections (Appendix A)",
+    "CDC, C. diff: Facts for Clinicians",
+    "CDC, Hand Hygiene for Healthcare Workers"
+   ]
+  },
+  {
+   "id": "pha-01",
+   "question": "A client with diabetes is shaky and sweating but awake and able to swallow. The blood glucose is 58 mg/dL. What should the nurse do first?",
+   "options": [
+    "Give 15 grams of a fast-acting carbohydrate, such as fruit juice",
+    "Give a high-protein snack and recheck in an hour",
+    "Inject glucagon",
+    "Give the scheduled dose of rapid-acting insulin"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A client who is awake and can swallow gets 15 grams of carbohydrate, and the glucose is checked again after 15 minutes. Glucagon is for severe low blood glucose when the client cannot safely swallow.",
+   "sources": [
+    "CDC, Treatment of Low Blood Sugar (Hypoglycemia)"
+   ]
+  },
+  {
+   "id": "rrp-01",
+   "question": "A nurse placed a tuberculin skin test on Monday at 10 a.m. When should the client come back to have it read?",
+   "options": [
+    "Monday at 4 p.m.",
+    "Between Wednesday 10 a.m. and Thursday 10 a.m.",
+    "Tuesday at 10 a.m.",
+    "The following Monday at 10 a.m."
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The reaction is read between 48 and 72 hours after placement.",
+   "sources": [
+    "CDC, Tuberculin Skin Test"
+   ]
+  },
+  {
+   "id": "hpm-01",
+   "question": "The parent of a 9-month-old says, “She used to go to anyone. Now she cries and clings to me when my friends hold her.” What should the nurse say?",
+   "options": [
+    "“Being shy or clingy with strangers is common at this age.”",
+    "“This can be an early sign of a developmental delay.”",
+    "“She may be picking up on stress at home.”",
+    "“Let other people hold her more often until she stops crying.”"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Being shy, clingy or fearful around strangers is one of the social milestones of a 9-month-old.",
+   "sources": [
+    "CDC, Milestones by 9 Months"
+   ]
+  },
+  {
+   "id": "psi-01",
+   "question": "A client who lost their job last month says, “My family would be better off without me.” Which response by the nurse is best?",
+   "options": [
+    "“Are you thinking about suicide?”",
+    "“You have so much to live for.”",
+    "“Why would you say something like that?”",
+    "“Let’s talk about something more positive.”"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The statement is a warning sign, so the nurse asks directly. Asking does not plant the idea or increase the risk. The other answers dismiss, change the subject or sound like blame.",
+   "sources": [
+    "NIMH, 5 Action Steps to Help Someone Having Thoughts of Suicide"
+   ]
+  },
+  {
+   "id": "bcc-01",
+   "question": "A client’s blood pressure is 138/84 mm Hg lying down and 112/72 mm Hg after 2 minutes of standing, and the client feels dizzy. What should the nurse do first?",
+   "options": [
+    "Tell the client that this is normal with age",
+    "Walk the client to the bathroom quickly",
+    "Recheck the blood pressure at the next scheduled time",
+    "Help the client sit or lie back down"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A fall of 20 mm Hg or more systolic within three minutes of standing is orthostatic hypotension. A dizzy client who is standing can fall, so safety comes first.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 13, Mobility"
+   ]
+  },
+  {
+   "id": "moc-02",
+   "question": "A nurse is deciding what to delegate to a UAP. Which activities can the UAP be asked to do? Select all that apply.",
+   "options": [
+    "Feed a client who has dysphagia and is at risk of aspiration",
+    "Complete the admission assessment of a new client",
+    "Help a stable client walk to the bathroom",
+    "Take the vital signs of a stable client",
+    "Weigh a client before breakfast"
+   ],
+   "right": [
+    2,
+    3,
+    4
+   ],
+   "reason": "Vital signs on stable clients, ambulation and weights are routine tasks. A client with dysphagia needs a team member with specific training, and an admission assessment needs a nurse’s judgment.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision"
+   ]
+  },
+  {
+   "id": "ppt-02",
+   "question": "A client takes digoxin and furosemide. Which laboratory result worries the nurse most?",
+   "options": [
+    "Potassium 2.9 mEq/L",
+    "Glucose 104 mg/dL",
+    "Sodium 139 mEq/L",
+    "Hemoglobin 13.8 g/dL"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Furosemide can lower potassium. Low potassium makes the heart more sensitive to digoxin, so toxicity can occur even when the digoxin level is in the therapeutic range.",
+   "sources": [
+    "FDA drug label, digoxin",
+    "FDA drug label, furosemide"
+   ]
+  },
+  {
+   "id": "sic-02",
+   "question": "A client is admitted with a cough, night sweats and suspected pulmonary tuberculosis. Which precautions should the nurse start?",
+   "options": [
+    "Contact precautions",
+    "Standard precautions only, until the diagnosis is confirmed",
+    "Droplet precautions",
+    "Airborne precautions"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Pulmonary tuberculosis needs airborne plus standard precautions from the moment it is suspected, not only once it is confirmed.",
+   "sources": [
+    "CDC, Type and Duration of Precautions for Selected Infections (Appendix A)"
+   ]
+  },
+  {
+   "id": "pha-02",
+   "question": "A client with type 1 diabetes is found unconscious. The blood glucose is 34 mg/dL and there is no IV access. What should the nurse give?",
+   "options": [
+    "Glucose gel followed by water",
+    "Orange juice by mouth",
+    "Glucagon by injection",
+    "Rapid-acting insulin"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Sugar by mouth is only for a client who is awake and able to swallow. For an unconscious client with severe low blood glucose and no IV access, glucagon is given by injection.",
+   "sources": [
+    "CDC, Treatment of Low Blood Sugar (Hypoglycemia)"
+   ]
+  },
+  {
+   "id": "rrp-02",
+   "question": "A client with HIV has a tuberculin skin test with 7 mm of induration and 15 mm of redness. How should the nurse interpret the result?",
+   "options": [
+    "It cannot be read when there is redness",
+    "Positive, because the redness measures 15 mm",
+    "Positive, because 5 mm or more of induration is positive in a person with HIV",
+    "Negative, because the induration is under 15 mm"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Only the firm swelling is measured, never the redness. In a person with HIV, 5 mm or more is positive.",
+   "sources": [
+    "CDC, Tuberculin Skin Test"
+   ]
+  },
+  {
+   "id": "moc-03",
+   "question": "A UAP tells the nurse that a client’s blood pressure is 84/50 mm Hg and the client “seems confused,” which is new. What should the nurse do first?",
+   "options": [
+    "Document the reading the UAP reported",
+    "Ask the UAP to call the provider",
+    "Ask the UAP to repeat the blood pressure in 30 minutes",
+    "Go to the client and assess them"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "When a delegatee reports a change, the nurse has to reassess the client. Waiting, charting only, or passing the call to the UAP all skip the nurse’s own assessment of an unstable client.",
+   "sources": [
+    "NCSBN and ANA, National Guidelines for Nursing Delegation"
+   ]
+  },
+  {
+   "id": "ppt-03",
+   "question": "A client takes warfarin for atrial fibrillation. Today’s INR is 5.2. How should the nurse interpret this result?",
+   "options": [
+    "The INR is too low, and the client is at risk of a clot",
+    "The INR is in the target range",
+    "The INR is above the target range, and the client is at higher risk of bleeding",
+    "The INR does not apply to warfarin"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The usual target INR for atrial fibrillation is 2.5, with a range of 2 to 3. An INR above 4 carries a higher risk of bleeding, so the provider needs to know about a result of 5.2.",
+   "sources": [
+    "FDA drug label, warfarin"
+   ]
+  },
+  {
+   "id": "hpm-02",
+   "question": "At a well-child visit, which finding would the nurse expect in a child who is turning 1 year old?",
+   "options": [
+    "Waves “bye-bye”",
+    "Says two-word phrases",
+    "Kicks a ball",
+    "Eats with a spoon"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Waving “bye-bye” is a milestone at 1 year. Two-word phrases, kicking a ball and eating with a spoon are milestones at 2 years.",
+   "sources": [
+    "CDC, Milestones by 1 Year",
+    "CDC, Milestones by 2 Years"
+   ]
+  },
+  {
+   "id": "psi-02",
+   "question": "A client tells the nurse that they are thinking about suicide and have pills at home. After making sure that the client is not left alone, what should the nurse find out next?",
+   "options": [
+    "Whether the client would rather talk to someone else tomorrow",
+    "Whether the client has a plan and can get to the means to carry it out",
+    "Whether the client has health insurance",
+    "Which family member upset the client"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Asking about a plan, and putting distance between the client and lethal means, directly helps keep the client safe.",
+   "sources": [
+    "NIMH, 5 Action Steps to Help Someone Having Thoughts of Suicide"
+   ]
+  },
+  {
+   "id": "bcc-02",
+   "question": "A client cannot move in bed without help. Which plan best protects the client’s skin and lungs?",
+   "options": [
+    "Turn the client only when the skin looks red",
+    "Turn the client once each shift and keep the bed flat",
+    "Leave the client in the position they find most comfortable",
+    "Turn the client at least every two hours and keep the head of the bed at 30 degrees"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Turning at least every two hours takes pressure off the skin. Raising the head of the bed to 30 degrees, unless contraindicated, helps the lungs expand. For a client who cannot move, a higher angle makes sliding down more likely, and that damages the skin. Some clients, such as those being tube fed, may need the head higher. Waiting for redness means that damage has already begun.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 13, Mobility",
+    "Open RN, Nursing Fundamentals 2e, chapter 10, Integumentary"
+   ]
+  },
+  {
+   "id": "sic-03",
+   "question": "A college student is admitted with suspected meningococcal meningitis. When can droplet precautions be stopped?",
+   "options": [
+    "Only at discharge",
+    "24 hours after effective antibiotic therapy starts",
+    "As soon as the first antibiotic dose is given",
+    "When the fever has been gone for a week"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Meningococcal disease needs droplet plus standard precautions until 24 hours after effective therapy has started.",
+   "sources": [
+    "CDC, Type and Duration of Precautions for Selected Infections (Appendix A)"
+   ]
+  },
+  {
+   "id": "pha-03",
+   "question": "Which findings should make the nurse suspect diabetic ketoacidosis in a client with type 1 diabetes? Select all that apply.",
+   "options": [
+    "Fast, deep breathing",
+    "A blood glucose of 60 mg/dL",
+    "Fruity-smelling breath",
+    "Nausea and vomiting"
+   ],
+   "right": [
+    0,
+    2,
+    3
+   ],
+   "reason": "Deep, fast breathing, fruity breath and vomiting are signs of severe ketoacidosis, which usually comes with high blood glucose. A glucose of 60 mg/dL is low.",
+   "sources": [
+    "CDC, Diabetic Ketoacidosis"
+   ]
+  },
+  {
+   "id": "moc-04",
+   "question": "The RN is making assignments for a team that includes a licensed practical nurse (LPN). Which client is the best assignment for the LPN?",
+   "options": [
+    "A client with stable heart failure who takes routine oral medications",
+    "A client who has just arrived from the emergency department with chest pain",
+    "A client who is about to start a first unit of red blood cells",
+    "A client whose level of consciousness has dropped over the last hour"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A stable client with a predictable course and routine oral medications fits the LPN’s scope. The other three are new, changing or starting a high-risk therapy and need the RN’s assessment.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision"
+   ]
+  },
+  {
+   "id": "ppt-04",
+   "question": "A client has been receiving heparin for six days. The platelet count has dropped from 240,000/mm³ to 82,000/mm³. What should the nurse do?",
+   "options": [
+    "Increase the client’s fluids",
+    "Ask for an order for vitamin K",
+    "Hold the heparin and notify the provider at once",
+    "Give the next heparin dose and recheck in two days"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A platelet count below 100,000/mm³ during heparin therapy can mean heparin-induced thrombocytopenia, which can cause dangerous clots. Heparin is stopped promptly and the client is evaluated.",
+   "sources": [
+    "FDA drug label, heparin"
+   ]
+  },
+  {
+   "id": "rrp-03",
+   "question": "A nurse starts a unit of packed red blood cells. What should the nurse do during the first 15 minutes?",
+   "options": [
+    "Ask a UAP to check on the client",
+    "Start the next client’s transfusion",
+    "Set the pump to the fastest rate",
+    "Stay with the client and watch for a reaction"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Most life-threatening transfusion reactions begin within the first 15 minutes, so the nurse stays with the client.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 3, Administer Blood Products"
+   ]
+  },
+  {
+   "id": "moc-05",
+   "question": "A new nurse delegates a client’s bath to a UAP. Which statement shows that the new nurse understands delegation?",
+   "options": [
+    "“I do not need to check back unless the UAP calls me.”",
+    "“The UAP can pass the task on to another UAP if the unit is busy.”",
+    "“Once I hand a task over, the UAP is accountable for the client.”",
+    "“I am still accountable for this client’s care.”"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The delegatee is responsible for the task, but the nurse who delegates keeps overall accountability for the client and follows up afterward.",
+   "sources": [
+    "NCSBN and ANA, National Guidelines for Nursing Delegation"
+   ]
+  },
+  {
+   "id": "ppt-05",
+   "question": "A client receiving a heparin infusion has serious bleeding. Which medication should the nurse expect to give?",
+   "options": [
+    "Calcium gluconate",
+    "Vitamin K",
+    "Naloxone",
+    "Protamine sulfate"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Protamine sulfate neutralizes heparin. Vitamin K is used to reverse warfarin.",
+   "sources": [
+    "FDA drug label, heparin",
+    "FDA drug label, warfarin"
+   ]
+  },
+  {
+   "id": "sic-04",
+   "question": "A client with widespread chickenpox (varicella) is admitted. Which actions should the nurse take? Select all that apply.",
+   "options": [
+    "Stop precautions when the fever is gone",
+    "Place the client in a shared room with the curtain closed",
+    "Wear a gown and gloves for care",
+    "Place the client in an airborne infection isolation room",
+    "Assign a nurse who is immune to varicella"
+   ],
+   "right": [
+    2,
+    3,
+    4
+   ],
+   "reason": "Varicella needs airborne and contact precautions in addition to standard precautions, and staff who are not immune should stay out when immune staff are available. Precautions last until the lesions are dry and crusted, not until the fever ends.",
+   "sources": [
+    "CDC, Type and Duration of Precautions for Selected Infections (Appendix A)"
+   ]
+  },
+  {
+   "id": "pha-04",
+   "question": "A client was admitted with pneumonia. Which new findings should make the nurse suspect sepsis? Select all that apply.",
+   "options": [
+    "Confusion",
+    "Clammy, sweaty skin",
+    "Heart rate of 128 beats per minute",
+    "A cough that brings up sputum"
+   ],
+   "right": [
+    0,
+    1,
+    2
+   ],
+   "reason": "New confusion, a high heart rate and clammy skin are signs of sepsis, which is an emergency. A productive cough is expected with pneumonia.",
+   "sources": [
+    "CDC, About Sepsis"
+   ]
+  },
+  {
+   "id": "hpm-03",
+   "question": "A parent says that their child, who has just turned 2, says single words such as “ball” and “milk” but never puts two words together. What should the nurse do?",
+   "options": [
+    "Reassure the parent that two-word phrases start at 3 years",
+    "Tell the parent to correct the child’s speech more often",
+    "Suggest waiting until the child starts preschool",
+    "Tell the provider so the child’s development can be checked"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Saying at least two words together, such as “more milk,” is a milestone at 2 years. A missed milestone is a reason to check development now rather than to wait.",
+   "sources": [
+    "CDC, Milestones by 2 Years"
+   ]
+  },
+  {
+   "id": "psi-03",
+   "question": "Which behavior in a client with depression should the nurse treat as a warning sign of suicide?",
+   "options": [
+    "Asking when the antidepressant will start to work",
+    "Crying when talking about a recent loss",
+    "Saying that they feel tired most of the day",
+    "Giving away important possessions and saying goodbye to friends"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Withdrawing, saying goodbye and giving away important items are warning signs of suicide. The client needs help as soon as possible, especially when the behavior is new.",
+   "sources": [
+    "NIMH, Warning Signs of Suicide"
+   ]
+  },
+  {
+   "id": "bcc-03",
+   "question": "An older client asks the nurse how to prevent constipation. Which suggestions should the nurse make? Select all that apply.",
+   "options": [
+    "Be more physically active",
+    "Drink more fluids, unless the provider has set a limit",
+    "Take an over-the-counter stimulant laxative every day",
+    "Eat more fiber"
+   ],
+   "right": [
+    0,
+    1,
+    3
+   ],
+   "reason": "Fluids, fiber and activity, as appropriate for the client, are the first steps to prevent constipation. A stimulant laxative is part of treatment when the provider prescribes it, not of prevention.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 16, Elimination"
+   ]
+  },
+  {
+   "id": "moc-06",
+   "question": "A nurse delegates taking a blood pressure to a UAP for a client who has an arteriovenous fistula in the left arm. Which instruction is best?",
+   "options": [
+    "“Please get a set of vitals on her when you can.”",
+    "“Use her right arm only, and tell me right away if the top number is under 100.”",
+    "“Take her blood pressure and let me know if anything looks wrong.”",
+    "“You know her, so just do what you did yesterday.”"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Good direction gives the specifics for this client and says what must be reported back. Blood pressure is never taken in an arm with a fistula, so the UAP must be told which arm to use. The other instructions leave the UAP to guess.",
+   "sources": [
+    "NCSBN and ANA, National Guidelines for Nursing Delegation",
+    "National Library of Medicine, MedlinePlus, Taking Care of Your Vascular Access for Hemodialysis"
+   ]
+  },
+  {
+   "id": "ppt-06",
+   "question": "A client has orders for insulin glargine and insulin lispro before breakfast. How should the nurse give them?",
+   "options": [
+    "Mixed in one syringe with the glargine drawn up first",
+    "Both added to the same IV bag",
+    "As two separate injections",
+    "Mixed in one syringe with the lispro drawn up first"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Insulin glargine is never diluted or mixed with another insulin, so it needs its own syringe and its own injection.",
+   "sources": [
+    "FDA drug label, insulin glargine (Basaglar)"
+   ]
+  },
+  {
+   "id": "rrp-04",
+   "question": "Ten minutes after a transfusion starts, a client has chills, back pain and a falling blood pressure. What should the nurse do first?",
+   "options": [
+    "Slow the transfusion and recheck in 15 minutes",
+    "Call the blood bank",
+    "Stop the transfusion",
+    "Give acetaminophen"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "These signs suggest an acute transfusion reaction, so the blood is stopped first. The nurse then replaces the tubing, keeps the vein open with 0.9% normal saline and notifies the provider.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 3, Administer Blood Products"
+   ]
+  },
+  {
+   "id": "sic-05",
+   "question": "A client with pertussis started an effective antibiotic this morning. How long should droplet precautions continue?",
+   "options": [
+    "Until the cough is completely gone",
+    "Until 24 hours after the antibiotic was started",
+    "Until 5 days after the antibiotic was started",
+    "Until the first negative chest X-ray"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Droplet precautions for pertussis continue until 5 days after effective antibiotic therapy starts. The end point is days of treatment, not the end of the cough.",
+   "sources": [
+    "CDC, Type and Duration of Precautions for Selected Infections (Appendix A)"
+   ]
+  },
+  {
+   "id": "pha-05",
+   "question": "A client’s right arm suddenly becomes weak and their speech is slurred. Besides calling for emergency help, what should the nurse find out right away?",
+   "options": [
+    "What the client ate for breakfast",
+    "Whether the client is left-handed",
+    "Whether the client has had surgery before",
+    "When the symptoms first appeared"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Some stroke treatments can be used only within a short time after the first symptoms, so the time they began decides what can be done.",
+   "sources": [
+    "CDC, Signs and Symptoms of Stroke"
+   ]
+  },
+  {
+   "id": "moc-07",
+   "question": "The nurse has just received report on four clients. Whom should the nurse see first?",
+   "options": [
+    "A client who is waiting for discharge teaching",
+    "A client with a urinary tract infection who has burning when urinating",
+    "A client one day after thyroid surgery who now has noisy breathing and trouble swallowing",
+    "A client with chronic back pain who rates the pain as 6 out of 10"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Noisy breathing (stridor) and trouble swallowing after neck surgery point to a threatened airway, and airway comes first. The other needs are real but not immediately life-threatening.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 2, Prioritization",
+    "Open RN, Nursing Fundamentals 2e, chapter 8, Oxygenation"
+   ]
+  },
+  {
+   "id": "ppt-07",
+   "question": "Breakfast trays will arrive at 8:00 a.m. When should the nurse plan to give a dose of insulin lispro before the meal?",
+   "options": [
+    "Between 7:45 a.m. and 8:00 a.m.",
+    "7:00 a.m.",
+    "At bedtime the night before",
+    "6:30 a.m."
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Insulin lispro acts fast, so it is given within 15 minutes before a meal or right after it. Giving it earlier, with no food coming, risks low blood glucose.",
+   "sources": [
+    "FDA drug label, insulin lispro (Humalog)"
+   ]
+  },
+  {
+   "id": "hpm-04",
+   "question": "A nurse is teaching new parents about safe sleep. Which statements by the parents show that they understand? Select all that apply.",
+   "options": [
+    "“Bumper pads will keep him from getting hurt.”",
+    "“He can sleep on his side if we roll up a towel behind him.”",
+    "“His mattress should be firm and flat.”",
+    "“We will put him on his back for every nap and at night.”",
+    "“We will keep blankets and stuffed toys out of his crib.”"
+   ],
+   "right": [
+    2,
+    3,
+    4
+   ],
+   "reason": "Back to sleep every time, a firm flat surface and no soft bedding lower the risk of sleep-related death. Side sleeping and bumper pads are not safe.",
+   "sources": [
+    "CDC, Helping Babies Sleep Safely"
+   ]
+  },
+  {
+   "id": "psi-04",
+   "question": "An 82-year-old who was thinking clearly yesterday is suddenly confused, sees insects on the wall and drifts in and out of attention. A urine sample suggests infection. What does the nurse suspect?",
+   "options": [
+    "Alzheimer’s disease",
+    "Delirium",
+    "Depression",
+    "Normal aging"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Delirium comes on suddenly and has a physical cause such as infection, low oxygen, an electrolyte problem or a drug effect. Dementia is a chronic condition.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 6, Cognitive Impairments"
+   ]
+  },
+  {
+   "id": "bcc-04",
+   "question": "A client receives continuous feeding through a nasogastric tube. How should the nurse position the client?",
+   "options": [
+    "In any position the client likes",
+    "On the left side with the head down",
+    "With the head of the bed raised at least 30 degrees",
+    "Flat on the back"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Keeping the head of the bed at 30 degrees or higher lowers the risk of aspiration.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 5, Nasogastric Tubes"
+   ]
+  },
+  {
+   "id": "rrp-05",
+   "question": "A nurse has just inserted a nasogastric tube for feeding. What must happen before the first feeding is started?",
+   "options": [
+    "An X-ray confirms where the tube is",
+    "Air is heard over the stomach",
+    "The tube is flushed with 60 mL of water",
+    "The client says that the tube feels comfortable"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Placement is first verified by X-ray. A tube in the airway can cause severe lung injury or death if feeding is started.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 5, Nasogastric Tubes"
+   ]
+  },
+  {
+   "id": "moc-08",
+   "question": "Four clients call for the nurse at the same time. Which report needs attention first?",
+   "options": [
+    "A client with gastroenteritis who feels nauseated",
+    "A client with pneumonia who is coughing up yellow sputum",
+    "A client with a kidney stone who has flank pain",
+    "A client with a wrist fracture who has sudden shortness of breath"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Shortness of breath is unexpected with a wrist fracture and is a breathing problem. The other three findings are expected with the client’s diagnosis.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 2, Prioritization"
+   ]
+  },
+  {
+   "id": "ppt-08",
+   "question": "A client who takes lithium is newly drowsy and unsteady and has a level of 1.9 mEq/L. What should the nurse do?",
+   "options": [
+    "Hold the dose and notify the provider",
+    "Give the dose with extra water",
+    "Ask for an order to raise the dose",
+    "Give the dose, because the level is therapeutic"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Levels of 1.5 mEq/L and above are toxic, and they sit close to the therapeutic range of 0.8 to 1.2 mEq/L. This client also has symptoms, so another dose could do harm.",
+   "sources": [
+    "FDA drug label, lithium carbonate"
+   ]
+  },
+  {
+   "id": "sic-06",
+   "question": "A client with measles is admitted. Which staff member should the charge nurse assign?",
+   "options": [
+    "Any nurse, because measles spreads only by touch",
+    "A nurse who has never had measles or the vaccine but agrees to wear a mask",
+    "A nursing student whose immunity is unknown",
+    "A nurse with documented immunity to measles"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Measles needs airborne precautions. Staff who are not immune should not enter the room when immune staff are available. Everyone who goes in, immune or not, wears respiratory protection at least as protective as a fit-tested N95 respirator.",
+   "sources": [
+    "CDC, Type and Duration of Precautions for Selected Infections (Appendix A)"
+   ]
+  },
+  {
+   "id": "pha-06",
+   "question": "A client’s chest tube is accidentally pulled out of the chest. What should the nurse do immediately?",
+   "options": [
+    "Push the tube back into the chest",
+    "Leave the site open to the air",
+    "Clamp the tube that came out",
+    "Cover the site with a sterile dressing taped on three sides"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Covering the site keeps air from being drawn in, and leaving one side untaped lets air escape so that a tension pneumothorax is less likely. The nurse stays with the client while others call the provider.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 6, Chest Tubes"
+   ]
+  },
+  {
+   "id": "moc-09",
+   "question": "On the morning of surgery, a client who has already signed the consent form says, “I still don’t understand what they are going to take out.” What should the nurse do?",
+   "options": [
+    "Tell the client that the signed form means the surgery can go ahead",
+    "Explain the procedure and its risks to the client",
+    "Notify the surgeon so that they can explain the procedure to the client again",
+    "Give the preoperative medication and note the comment in the chart"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Giving the information and obtaining informed consent is the responsibility of the provider doing the procedure. The nurse checks that a valid consent is in place and brings unanswered questions back to the provider.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 5, Legal Implications"
+   ]
+  },
+  {
+   "id": "ppt-09",
+   "question": "A nurse is preparing to give 1 g of vancomycin intravenously. Over what time should it be infused?",
+   "options": [
+    "15 minutes",
+    "20 minutes",
+    "5 minutes, as an IV push",
+    "At least 60 minutes"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Each dose is diluted and given over 60 minutes or longer, because a faster infusion raises the risk of infusion reactions.",
+   "sources": [
+    "FDA drug label, vancomycin"
+   ]
+  },
+  {
+   "id": "sic-07",
+   "question": "In which situation should the nurse wash with soap and water instead of using an alcohol-based hand rub?",
+   "options": [
+    "After touching the client’s bedside table",
+    "When the hands are visibly soiled",
+    "Before touching a client",
+    "Before moving from a soiled to a clean body site on the same client"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Alcohol-based hand rub is preferred in most clinical situations, but visibly soiled hands need soap and water.",
+   "sources": [
+    "CDC, Hand Hygiene for Healthcare Workers"
+   ]
+  },
+  {
+   "id": "hpm-05",
+   "question": "A client who is 28 weeks pregnant had the Tdap vaccine during her last pregnancy two years ago. She asks whether she needs it again. What should the nurse say?",
+   "options": [
+    "“No. One dose of Tdap covers you for ten years.”",
+    "“Only if you will be traveling.”",
+    "“Yes. It is recommended in every pregnancy, best early in weeks 27 through 36.”",
+    "“Not until after the baby is born.”"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Tdap is recommended during each pregnancy, preferably in the early part of weeks 27 through 36, whatever the client had before.",
+   "sources": [
+    "CDC, Guidelines for Vaccinating Pregnant Women"
+   ]
+  },
+  {
+   "id": "psi-05",
+   "question": "A client whose husband died four months ago says, “I thought I had accepted it, and today I am angry all over again. Am I going backward?” What is the best response?",
+   "options": [
+    "“You should have reached acceptance by now.”",
+    "“People can move back and forth between these feelings. There is no one correct way to grieve.”",
+    "“Try to stay busy so that you do not think about it.”",
+    "“Anger means that something is wrong with how you are grieving.”"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Stages of grief are not a fixed sequence. People move between them, repeat them or skip them.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 17, Grief and Loss"
+   ]
+  },
+  {
+   "id": "bcc-05",
+   "question": "A client with chronic obstructive pulmonary disease feels short of breath after walking to the bathroom. Which position should the nurse help the client into?",
+   "options": [
+    "Sitting and leaning forward with the elbows on the knees or on a table",
+    "Face down with a pillow under the abdomen",
+    "On the right side with the bed flat",
+    "Flat on the back with the legs raised"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "This is the tripod position. Leaning forward while sitting makes it easier for the lungs to expand.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 13, Mobility"
+   ]
+  },
+  {
+   "id": "rrp-06",
+   "question": "A client has a nasogastric tube connected to suction and is draining a large volume of stomach contents. Which imbalance should the nurse watch for?",
+   "options": [
+    "High calcium and respiratory alkalosis",
+    "Low potassium and metabolic alkalosis",
+    "High potassium and metabolic acidosis",
+    "High potassium and respiratory acidosis"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Suction removes stomach acid and potassium, which can leave the client with hypokalemia and metabolic alkalosis.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 5, Nasogastric Tubes"
+   ]
+  },
+  {
+   "id": "pha-07",
+   "question": "A client’s chest tube becomes disconnected from the drainage system, but it is still in place in the chest. While waiting for a new system, what can the nurse do with the open end of the tube?",
+   "options": [
+    "Attach it to an oxygen source",
+    "Place it in a bottle of sterile water",
+    "Leave it open on the bed",
+    "Tape it to the client’s gown"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Putting the end of the tube in sterile water makes a temporary water seal, so air can leave the chest but cannot be drawn back in.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 6, Chest Tubes"
+   ]
+  },
+  {
+   "id": "moc-10",
+   "question": "A client who is alert and oriented has a visitor in the room. The visitor asks the nurse, “How did her tests turn out?” What should the nurse do?",
+   "options": [
+    "Give the results, because the client let the visitor into the room",
+    "Tell the visitor the results in the hallway",
+    "Refuse, because test results can never be shared with a visitor",
+    "Ask the client in private whether she agrees to share the results"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "When the client is present and able to decide, health information can be shared with someone involved in her care if she agrees, or if she has the chance to object and does not. Asking her in private is the surest way. Sharing is neither automatic nor forbidden.",
+   "sources": [
+    "45 CFR 164.510, HIPAA: sharing with people involved in care"
+   ]
+  },
+  {
+   "id": "ppt-10",
+   "question": "A client starts levothyroxine. Which statement shows that the client understands how to take it?",
+   "options": [
+    "“I will take it with my calcium tablet so I remember both.”",
+    "“I will take it with a big breakfast.”",
+    "“I will take it only on days when I feel tired.”",
+    "“I will take it on an empty stomach, 30 to 60 minutes before breakfast.”"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Levothyroxine is taken once a day on an empty stomach, one-half to one hour before breakfast. Drugs that interfere with its absorption need to be at least 4 hours apart from it.",
+   "sources": [
+    "FDA drug label, levothyroxine"
+   ]
+  },
+  {
+   "id": "sic-08",
+   "question": "A nurse is stuck by a used needle. What should the nurse do first?",
+   "options": [
+    "Have blood drawn for baseline testing",
+    "Finish giving care and report it at the end of the shift",
+    "Wash the site with soap and water",
+    "Look up the client’s hepatitis and HIV results"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Washing the site comes first, and then medical care right away to work out the risk. Checking records and drawing blood matter, but they come after the skin has been washed.",
+   "sources": [
+    "CDC NIOSH, Bloodborne Infectious Disease Risk Factors"
+   ]
+  },
+  {
+   "id": "pha-08",
+   "question": "A drowsy client has these arterial blood gas results: pH 7.26, PaCO2 58 mm Hg, HCO3 25 mEq/L. How should the nurse interpret them?",
+   "options": [
+    "Respiratory acidosis",
+    "Respiratory alkalosis",
+    "Metabolic acidosis",
+    "Metabolic alkalosis"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The pH is below 7.35, so this is acidosis. The PaCO2 is above 45 mm Hg while the bicarbonate is normal (22 to 26 mEq/L), so the cause is respiratory: the client is holding on to carbon dioxide.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 8, Oxygenation"
+   ]
+  },
+  {
+   "id": "moc-11",
+   "question": "A client is unconscious after a stroke. The client has a durable power of attorney for health care that names a sister. The client’s adult son insists on making the decisions. Whose decision should the team follow?",
+   "options": [
+    "The sister, because she is the named health care proxy",
+    "The provider, because the client cannot speak",
+    "The son, because he is the closest relative",
+    "Whichever family member arrived first"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A durable power of attorney for health care names the person who makes health care decisions when the client cannot communicate them.",
+   "sources": [
+    "National Institute on Aging, Advance Directives for Health Care"
+   ]
+  },
+  {
+   "id": "ppt-11",
+   "question": "A nurse teaches a client about alendronate. Which instruction is correct?",
+   "options": [
+    "Chew the tablet well before swallowing",
+    "Take it with plain water and stay upright for 30 minutes",
+    "Take it with milk at bedtime",
+    "Take it with breakfast to protect your stomach"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Alendronate can irritate the esophagus. A full glass of plain water and staying upright help it reach the stomach. It is taken at least 30 minutes before the first food, drink or other medicine of the day.",
+   "sources": [
+    "FDA drug label, alendronate"
+   ]
+  },
+  {
+   "id": "rrp-07",
+   "question": "A client has a chest tube to a water-seal drainage system. Which finding should the nurse investigate as a possible air leak?",
+   "options": [
+    "Drainage of 40 mL in the last 4 hours",
+    "Continuous bubbling in the water seal chamber",
+    "A drainage system that stands below the client’s chest",
+    "Water in the water seal chamber that rises and falls with breathing"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Continuous bubbling in the water seal chamber may mean an air leak. Water that rises and falls with breathing (tidaling) shows that the tube is patent.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 6, Chest Tubes"
+   ]
+  },
+  {
+   "id": "hpm-06",
+   "question": "A client is 12 weeks pregnant. Which vaccines are contraindicated during pregnancy? Select all that apply.",
+   "options": [
+    "Tdap",
+    "Varicella",
+    "Measles, mumps and rubella (MMR)",
+    "Live attenuated influenza vaccine (nasal spray)"
+   ],
+   "right": [
+    1,
+    2,
+    3
+   ],
+   "reason": "MMR, varicella and the nasal spray flu vaccine are live vaccines and are contraindicated in pregnancy. Tdap is recommended in each pregnancy.",
+   "sources": [
+    "CDC, Guidelines for Vaccinating Pregnant Women"
+   ]
+  },
+  {
+   "id": "psi-06",
+   "question": "A client who speaks little English needs teaching about a new medication. The client’s bilingual daughter offers to translate. What should the nurse do?",
+   "options": [
+    "Give the client a brochure in English",
+    "Use a trained medical interpreter",
+    "Speak louder and use simple gestures",
+    "Let the daughter translate because the client trusts her"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Family members should not be asked to interpret. A trained medical interpreter gives accurate wording and protects the client’s privacy.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 3, Diverse Patients"
+   ]
+  },
+  {
+   "id": "bcc-06",
+   "question": "A client who takes a potassium-wasting diuretic asks which foods are good sources of potassium. Which choices should the nurse suggest? Select all that apply.",
+   "options": [
+    "Bananas",
+    "Oranges",
+    "Tomatoes",
+    "White rice"
+   ],
+   "right": [
+    0,
+    1,
+    2
+   ],
+   "reason": "Bananas, oranges and tomatoes are good food sources of potassium, which a potassium-wasting diuretic can lower.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes"
+   ]
+  },
+  {
+   "id": "moc-12",
+   "question": "A client with a living will that declines mechanical ventilation is awake, alert and oriented. The client tells the nurse, “I have changed my mind. I want the breathing machine if I need it.” Which action is best?",
+   "options": [
+    "Explain that a living will cannot be changed after admission",
+    "Tell the provider about the client’s current wishes and document them",
+    "Ask the family which decision is right",
+    "Follow the living will, because it is a legal document"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A living will speaks for a client who cannot make their own decisions. This client can, so what the client says now is what counts, and the provider has to know it.",
+   "sources": [
+    "National Institute on Aging, Advance Directives for Health Care"
+   ]
+  },
+  {
+   "id": "ppt-12",
+   "question": "A client has a new prescription for sublingual nitroglycerin. Which medication in the client’s history should the nurse report before the first dose?",
+   "options": [
+    "Omeprazole",
+    "Sildenafil",
+    "Acetaminophen",
+    "Cetirizine"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Nitroglycerin is contraindicated with PDE-5 inhibitors such as sildenafil, because together they can cause a severe drop in blood pressure.",
+   "sources": [
+    "FDA drug label, nitroglycerin"
+   ]
+  },
+  {
+   "id": "sic-09",
+   "question": "A provider writes: “Soft wrist restraints PRN for agitation.” What should the nurse do?",
+   "options": [
+    "Apply the restraints the next time the client is agitated",
+    "Ask the family to sign for the restraints",
+    "Apply the restraints only at night",
+    "Question the order, because restraints cannot be ordered PRN"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Restraint orders can never be written as standing or as-needed orders. Each use needs its own order based on the client’s condition at that time.",
+   "sources": [
+    "42 CFR 482.13, Patient’s rights in hospitals"
+   ]
+  },
+  {
+   "id": "pha-09",
+   "question": "A client’s heart monitor shows an irregularly irregular rhythm with no visible P waves. Which rhythm does the nurse suspect?",
+   "options": [
+    "Sinus bradycardia",
+    "Normal sinus rhythm",
+    "Asystole",
+    "Atrial fibrillation"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Atrial fibrillation is irregularly irregular and has no P waves, because the atria quiver instead of contracting.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Basic ECG"
+   ]
+  },
+  {
+   "id": "rrp-08",
+   "question": "A client’s urine output through a catheter has averaged 20 mL per hour over the last 8 hours. The catheter is patent. What should the nurse do?",
+   "options": [
+    "Record the output and recheck at the end of the shift",
+    "Replace the catheter with a larger one",
+    "Limit the client’s fluids",
+    "Notify the provider"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Output of less than 30 mL per hour can be an early sign of dehydration or kidney dysfunction, and the provider needs to know promptly.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes"
+   ]
+  },
+  {
+   "id": "moc-13",
+   "question": "A nurse calls the provider using SBAR. Which statement belongs in the “Background” part?",
+   "options": [
+    "“I am calling because her breathing rate is 8 per minute.”",
+    "“I would like you to come and see her now.”",
+    "“I think she is oversedated.”",
+    "“She had a bowel resection two days ago and has been on morphine since.”"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Background is the clinical history behind the current problem. The breathing rate is the Situation, “oversedated” is the Assessment and the request is the Recommendation.",
+   "sources": [
+    "AHRQ TeamSTEPPS, SBAR"
+   ]
+  },
+  {
+   "id": "ppt-13",
+   "question": "A client who was given naloxone nasal spray for an opioid overdose wakes up and says, “I’m fine. I’m going home.” Why does the nurse keep the client under observation?",
+   "options": [
+    "Most opioids last longer than naloxone, so breathing can slow down again",
+    "Naloxone causes a high fever a few hours later",
+    "The client has to receive exactly three doses",
+    "Naloxone makes the opioid stronger after 30 minutes"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Naloxone can wear off before the opioid does, and the client can slip back into respiratory depression. More doses may be needed.",
+   "sources": [
+    "FDA drug label, naloxone nasal spray"
+   ]
+  },
+  {
+   "id": "hpm-07",
+   "question": "Which statement by a client who is 33 weeks pregnant needs follow-up right away?",
+   "options": [
+    "“I have to urinate more often than I used to.”",
+    "“My feet are a little swollen by the evening.”",
+    "“I have had a bad headache since last night and my vision is blurry.”",
+    "“The baby kicks me when I lie down.”"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Headache with blurred vision can be a sign of preeclampsia. Swollen feet are common in pregnancy and may not signal a problem.",
+   "sources": [
+    "NICHD, Symptoms of Preeclampsia, Eclampsia and HELLP Syndrome"
+   ]
+  },
+  {
+   "id": "psi-07",
+   "question": "A client who has just been told they have cancer says, “I’m so scared.” Which response is therapeutic?",
+   "options": [
+    "“You’ll be fine. The doctors here are excellent.”",
+    "“This is frightening news. Tell me what worries you most.”",
+    "“Why are you scared?”",
+    "“At least it was found now and not later.”"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Naming the feeling and inviting the client to say more keeps the conversation open. “You’ll be fine” is false reassurance, and “why” questions can sound like an accusation.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 2, Communication"
+   ]
+  },
+  {
+   "id": "bcc-07",
+   "question": "A client with darkly pigmented skin has been lying on their back for several hours. How should the nurse check the sacrum for an early pressure injury?",
+   "options": [
+    "Look only for skin that turns white when pressed",
+    "Compare it with nearby skin for pain, firmness, temperature and color",
+    "Ask the client whether the skin looks red",
+    "Wait until an open area appears"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Blanching can be hard to see in dark skin. Changes in how the area feels, its temperature, its color against nearby skin, and pain are the early signs.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 10, Integumentary"
+   ]
+  },
+  {
+   "id": "sic-10",
+   "question": "A client who is violent and hitting staff is placed in restraints. By when must the client be seen face-to-face for an evaluation?",
+   "options": [
+    "Within 4 hours after the restraints are started",
+    "Within 24 hours after the restraints are started",
+    "At the next routine provider visit",
+    "Within 1 hour after the restraints are started"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "When restraint is used for violent or self-destructive behavior, federal rules for hospitals require a face-to-face evaluation within 1 hour of starting it.",
+   "sources": [
+    "42 CFR 482.13, Patient’s rights in hospitals"
+   ]
+  },
+  {
+   "id": "pha-10",
+   "question": "A client in ventricular fibrillation has no pulse. CPR is under way. Which treatment should the nurse prepare for right away?",
+   "options": [
+    "Defibrillation",
+    "An oral antiarrhythmic",
+    "A scheduled cardioversion",
+    "A 12-lead ECG"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Ventricular fibrillation is a shockable rhythm. The shock is given as rapidly as possible, with high-quality compressions until the defibrillator is ready.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Basic ECG"
+   ]
+  },
+  {
+   "id": "moc-14",
+   "question": "A nurse finds that a client was given twice the ordered dose of a medication. The nurse has assessed the client and notified the provider. What should the nurse do next?",
+   "options": [
+    "Leave the event unreported because the client is stable",
+    "Ask the nurse on the last shift to write the report",
+    "Write in the client’s chart that an incident report was filed",
+    "Complete an incident report according to agency policy"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A medication error is reported through the agency’s incident reporting process even when no harm is seen. The report itself is an internal quality document, so the chart holds the facts and the care given, not a mention of the report.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 5, Legal Implications",
+    "Open RN, Nursing Fundamentals 2e, chapter 5, Safety"
+   ]
+  },
+  {
+   "id": "ppt-14",
+   "question": "A client receives a magnesium sulfate infusion for severe preeclampsia. Which finding should the nurse report immediately?",
+   "options": [
+    "Absent knee-jerk (patellar) reflexes",
+    "Urine output of 60 mL in the last hour",
+    "A feeling of warmth",
+    "A respiratory rate of 18 breaths per minute"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Reflexes disappear as the magnesium level becomes dangerous, and breathing can stop at the same level. A present knee jerk and about 16 breaths or more per minute are signs that the dose is safe.",
+   "sources": [
+    "FDA drug label, magnesium sulfate"
+   ]
+  },
+  {
+   "id": "rrp-09",
+   "question": "A client with heart failure weighs 176 lb (79.8 kg) this morning. Yesterday at the same time the weight was 172 lb (78 kg). What should the nurse do?",
+   "options": [
+    "Record the weight only, because the change is normal",
+    "Notify the provider, because the client gained more than 1 kg in 24 hours",
+    "Encourage the client to drink more",
+    "Weigh the client again in one week"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The client gained 1.8 kg in one day. A gain of more than 1 kg in 24 hours points to retained fluid.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes"
+   ]
+  },
+  {
+   "id": "moc-15",
+   "question": "A 4-year-old has bruises in several stages of healing, and the caregiver’s explanation keeps changing. What is the nurse’s responsibility?",
+   "options": [
+    "Tell only the nurse on the next shift",
+    "Ask the caregiver to sign a statement and send the child home",
+    "Report the suspected abuse to the authority the state requires",
+    "Wait until abuse has been proven"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Nurses are mandated to report suspected abuse of a child. The duty starts with suspicion: the nurse does not wait for proof.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 5, Legal Implications"
+   ]
+  },
+  {
+   "id": "ppt-15",
+   "question": "A client with rheumatoid arthritis has a new prescription for self-injected methotrexate. Which statement needs correction by the nurse?",
+   "options": [
+    "“I will tell my provider if I get mouth sores.”",
+    "“I will inject it every morning.”",
+    "“I will inject it on the same day each week.”",
+    "“I will keep my appointments for blood tests.”"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "For rheumatoid arthritis methotrexate is given once a week. People have been seriously harmed and have died after taking it every day by mistake.",
+   "sources": [
+    "FDA drug label, methotrexate injection"
+   ]
+  },
+  {
+   "id": "sic-11",
+   "question": "A nurse has drawn one dose from a vial labeled “single-dose.” Some medication is left. What should the nurse do with the rest?",
+   "options": [
+    "Discard it",
+    "Save it for the same drug order on another client",
+    "Label the vial with the date and keep it for 28 days",
+    "Put a new needle on the syringe and draw a dose for the next client"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Single-dose medication is never used for more than one client, even when some is left. Changing the needle does not make a used syringe or vial safe.",
+   "sources": [
+    "CDC, Preventing Unsafe Injection Practices"
+   ]
+  },
+  {
+   "id": "pha-11",
+   "question": "An hour into a blood transfusion, a client with heart failure has crackles in both lung bases, a rising blood pressure and bulging neck veins. What does the nurse suspect?",
+   "options": [
+    "Dehydration",
+    "Low blood glucose",
+    "A mild allergic reaction",
+    "Circulatory overload"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Crackles, high blood pressure and distended neck veins mean that the client is getting more volume than the heart can handle.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 3, Administer Blood Products"
+   ]
+  },
+  {
+   "id": "hpm-08",
+   "question": "A nurse is teaching a group of older adults about staying healthy in hot weather. Which point matters most for this age group?",
+   "options": [
+    "Limit fluids to avoid getting up at night",
+    "Drink fluids regularly, even when you do not feel thirsty",
+    "Drink only when you feel thirsty",
+    "Replace water with coffee in the afternoon"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Thirst becomes a weaker signal with age, so older adults can become dehydrated before they feel thirsty. A client whose provider has set a fluid limit should ask how much to drink in hot weather.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes",
+    "CDC, Heat and Older Adults"
+   ]
+  },
+  {
+   "id": "psi-08",
+   "question": "A client on a behavioral health unit is hitting other clients. Under federal rules for hospitals, which condition must be met before restraint is used?",
+   "options": [
+    "The unit is short of staff",
+    "The client has refused a meal",
+    "A family member has asked for restraint",
+    "Less restrictive measures have been judged ineffective"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Restraint is a last resort. It is only for an immediate threat to someone’s physical safety, and only when less restrictive measures do not protect the client or others. It is never used for staff convenience.",
+   "sources": [
+    "42 CFR 482.13, Patient’s rights in hospitals"
+   ]
+  },
+  {
+   "id": "bcc-08",
+   "question": "A client feels an urge to urinate but passes only small amounts, and the lower abdomen is distended. Which action should the nurse take first?",
+   "options": [
+    "Teach pelvic floor exercises",
+    "Scan the bladder after the client voids",
+    "Insert an indwelling catheter",
+    "Restrict the client’s fluids"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The signs suggest urinary retention. A bladder scan measures the residual urine without the infection risk of catheterization.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 16, Elimination"
+   ]
+  },
+  {
+   "id": "moc-16",
+   "question": "A person with no health insurance walks into a hospital emergency department with severe abdominal pain. What must the hospital do under federal law?",
+   "options": [
+    "Collect a deposit before anyone examines the person",
+    "Ask the person to come back with proof of insurance",
+    "Provide a medical screening examination",
+    "Send the person to a public hospital"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Under EMTALA, a hospital with an emergency department has to screen anyone who comes in asking for care, and stabilize an emergency condition, regardless of ability to pay.",
+   "sources": [
+    "42 CFR 489.24, Emergency cases (EMTALA)"
+   ]
+  },
+  {
+   "id": "ppt-16",
+   "question": "A client starting rifampin calls the clinic because their urine is orange. The client feels well. What should the nurse say?",
+   "options": [
+    "“You are bleeding, so do not take the next dose.”",
+    "“Stop the medicine and come to the emergency department.”",
+    "“This medicine can turn urine, sweat and tears that color. Keep taking it.”",
+    "“Drink less water until the color goes away.”"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Rifampin can color urine, sweat, sputum and tears, and it can permanently stain soft contact lenses. Clients should be told before they start.",
+   "sources": [
+    "FDA drug label, rifampin"
+   ]
+  },
+  {
+   "id": "rrp-10",
+   "question": "While a central line is being flushed, the client suddenly becomes short of breath and has chest pain. The nurse finds an open catheter hub, closes it and calls the rapid response team. How should the nurse position the client?",
+   "options": [
+    "On the left side with the head down",
+    "Flat on the back with the head raised on two pillows",
+    "On the right side with the head raised",
+    "Sitting upright with the legs hanging down"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Sudden shortness of breath with an open hub suggests an air embolism. The client is placed on the left side with the head down and given high-flow oxygen.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 4, Central Lines"
+   ]
+  },
+  {
+   "id": "sic-12",
+   "question": "A client who has had a hip repair asks for an indwelling urinary catheter “so I don’t have to get up.” The client can use a bedpan and has no trouble urinating. What is the nurse’s best response?",
+   "options": [
+    "Insert the catheter for the night shift only",
+    "Tell the client to drink less so they need to urinate less often",
+    "Insert the catheter, because the client asked for it",
+    "Explain the infection risk and offer help with toileting"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Catheters are placed only for appropriate indications and left in only as long as needed, because they can cause urinary tract infections. This client can urinate and use a bedpan, so there is no indication.",
+   "sources": [
+    "CDC, Prevention of Catheter-Associated Urinary Tract Infections"
+   ]
+  },
+  {
+   "id": "pha-12",
+   "question": "A nurse sees intact skin over a client’s heel with a red area that does not turn white when pressed. How should the nurse document this?",
+   "options": [
+    "Normal skin",
+    "Stage 3 pressure injury",
+    "Stage 2 pressure injury",
+    "Stage 1 pressure injury"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Intact skin with redness that does not blanch is a stage 1 pressure injury. Stage 2 has partial-thickness skin loss with exposed dermis.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 10, Integumentary"
+   ]
+  },
+  {
+   "id": "moc-17",
+   "question": "A client is receiving a unit of packed red blood cells. Which task can the nurse hand to a UAP?",
+   "options": [
+    "Starting the transfusion once the nurse has spiked the bag",
+    "Taking vital signs as instructed later in the transfusion, once the client is stable",
+    "Watching the client alone for a reaction during the first 15 minutes",
+    "Checking the unit against the client’s identification band before it is started"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The transfusion itself cannot be delegated to a UAP: checking the unit, starting it and watching for an early reaction are the licensed nurse’s work. If the client is stable, a UAP may take vital signs as instructed and report any concern to the nurse.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 3, Administer Blood Products"
+   ]
+  },
+  {
+   "id": "ppt-17",
+   "question": "A nurse is about to give enoxaparin from a prefilled syringe and sees an air bubble. The full syringe dose is ordered. What should the nurse do?",
+   "options": [
+    "Leave the air bubble in and give the injection",
+    "Shake the syringe until the bubble is gone",
+    "Push the bubble out before the injection",
+    "Rub the site after the injection to spread the medication"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Expelling the bubble can waste medication and change the dose. The site is not rubbed afterward, because rubbing increases bruising.",
+   "sources": [
+    "FDA drug label, enoxaparin"
+   ]
+  },
+  {
+   "id": "hpm-09",
+   "question": "A nurse is teaching a community group about heart attack. Which description should the nurse give of the most common discomfort?",
+   "options": [
+    "Pressure or squeezing in the center of the chest that lasts more than a few minutes",
+    "Pain in the chest that appears only when the skin is pressed",
+    "Burning in the throat that eases after an antacid",
+    "A sharp pain in the side that comes only with a deep breath"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Most heart attacks involve discomfort in the center or left side of the chest that lasts more than a few minutes or that goes away and comes back. It can feel like pressure, squeezing, fullness or pain.",
+   "sources": [
+    "CDC, About Heart Attack Symptoms, Risk, and Recovery"
+   ]
+  },
+  {
+   "id": "psi-09",
+   "question": "A client with Alzheimer’s disease becomes restless and more confused every day late in the afternoon. Which action helps prevent this?",
+   "options": [
+    "Schedule tests and visitors for the late afternoon",
+    "Limit caffeine and other stimulants that can disturb sleep",
+    "Encourage long naps before dinner",
+    "Keep the room dim from noon onward"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "This pattern is known as sundowning. Avoiding things that disturb sleep, such as caffeine, nicotine and alcohol, is one of the measures that helps.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 6, Cognitive Impairments"
+   ]
+  },
+  {
+   "id": "bcc-09",
+   "question": "A nurse is helping a client who is weak but able to bear weight stand up from the bed for the first time after knee surgery. What should the nurse use to keep the client steady?",
+   "options": [
+    "The IV pole",
+    "The client’s arm",
+    "A gait belt",
+    "The back of the client’s gown"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A gait belt goes around the client’s waist, on top of clothing, and gives the nurse a secure hold that keeps the client stable. The other choices are not made to support a person’s weight.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 13, Mobility"
+   ]
+  },
+  {
+   "id": "rrp-11",
+   "question": "A client’s potassium is 6.4 mEq/L. Which body system should the nurse assess first?",
+   "options": [
+    "Gastrointestinal",
+    "Skin",
+    "Cardiac",
+    "Respiratory"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Normal potassium is about 3.5 to 5.1 mEq/L. A high level acts mainly on the heart and can cause dangerous rhythm changes, so the client needs an ECG or cardiac monitoring.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes"
+   ]
+  },
+  {
+   "id": "sic-13",
+   "question": "A client with scabies started effective treatment at 9 a.m. on Monday. When can contact precautions stop?",
+   "options": [
+    "9 a.m. on Tuesday",
+    "When the itching has stopped",
+    "After 5 days",
+    "At noon on Monday"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Contact precautions for scabies last until 24 hours after effective therapy starts. Itching is not the guide for stopping precautions.",
+   "sources": [
+    "CDC, Type and Duration of Precautions for Selected Infections (Appendix A)"
+   ]
+  },
+  {
+   "id": "pha-13",
+   "question": "A client who was stung by a bee has swelling of the lips, wheezing and a falling blood pressure. The nurse has an epinephrine auto-injector. Where should it be given?",
+   "options": [
+    "In a vein in the arm",
+    "In the buttock",
+    "In the back of the hand",
+    "In the outer side of the thigh"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Epinephrine is the emergency treatment for anaphylaxis. It is injected into the anterolateral thigh, through clothing if needed, and never into a vein, the buttocks, the hands or the feet.",
+   "sources": [
+    "FDA drug label, epinephrine"
+   ]
+  },
+  {
+   "id": "moc-18",
+   "question": "Two clients have abdominal pain, nausea and a temperature of 101°F (38.3°C). One has acute appendicitis with surgery planned today. The other was admitted for chronic osteoarthritis pain. How should the nurse read the findings in the client with osteoarthritis?",
+   "options": [
+    "As expected findings for the diagnosis",
+    "As less important, because osteoarthritis is chronic",
+    "As unexpected findings that need prompt assessment",
+    "As a sign that the pain medication dose is too low"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Fever, nausea and abdominal pain fit appendicitis. They do not fit osteoarthritis, so they may mean a new problem and the nurse should assess promptly.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 2, Prioritization"
+   ]
+  },
+  {
+   "id": "ppt-18",
+   "question": "A client who takes phenelzine for depression asks about food. Which item should the nurse tell the client to avoid?",
+   "options": [
+    "Cottage cheese",
+    "Fresh chicken",
+    "Aged cheese",
+    "White bread"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Phenelzine is an MAO inhibitor. Foods high in tyramine, such as aged cheese, can trigger a hypertensive crisis. Cottage cheese is allowed.",
+   "sources": [
+    "FDA drug label, phenelzine"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,807 @@
+// 100 NCLEX-RN practice questions with answers
+// From https://nursingjobs.now/nclex-practice-questions, CC BY 4.0: free to use and change for your class with this line. NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your facility's policy, an order or a drug's current label. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: 100 NCLEX-RN practice questions with answers
+
+::moc-01::The nurse is planning care for four stable clients with the help of unlicensed assistive personnel (UAP). Which task is appropriate to delegate to the UAP?{
+=Measuring and recording the urine output of a client taking a diuretic
+~Teaching a client how to use a new inhaler
+~Deciding whether a client’s wound is healing as expected
+~Judging whether a client’s pain has improved after a new analgesic
+####Measuring intake and output is routine data collection that needs no clinical assessment. Teaching, judging a response to treatment and evaluating a wound all need nursing judgment, so they stay with the nurse. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision; NCSBN and ANA, National Guidelines for Nursing Delegation
+}
+
+::ppt-01::A client who takes digoxin reports several symptoms. Which could be signs of digoxin toxicity? Select all that apply.{
+~%33.33333%Loss of appetite
+~%33.33333%Blurred vision with yellow-green halos
+~%-100%Increased hunger
+~%33.33333%Nausea and vomiting
+####Loss of appetite, nausea and vomiting can be early signs of digoxin toxicity, and blurred vision, green-yellow color changes and halos are typical visual effects. Source\: FDA drug label, digoxin
+}
+
+::sic-01::During an outbreak of Clostridioides difficile on the unit, a nurse finishes caring for a client who has the infection. How should the nurse clean their hands after removing gloves?{
+~Hand cleaning is not needed because gloves were worn
+~Wipe with a chlorhexidine cloth
+~Use an alcohol-based hand rub
+=Wash with soap and water
+####Alcohol-based hand rub does not kill C. difficile spores, so hands are washed with soap and water. Washing may not remove every spore, which is why gloves are worn for all care. Gloves never replace hand hygiene. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A); CDC, C. diff\: Facts for Clinicians; CDC, Hand Hygiene for Healthcare Workers
+}
+
+::pha-01::A client with diabetes is shaky and sweating but awake and able to swallow. The blood glucose is 58 mg/dL. What should the nurse do first?{
+=Give 15 grams of a fast-acting carbohydrate, such as fruit juice
+~Give a high-protein snack and recheck in an hour
+~Inject glucagon
+~Give the scheduled dose of rapid-acting insulin
+####A client who is awake and can swallow gets 15 grams of carbohydrate, and the glucose is checked again after 15 minutes. Glucagon is for severe low blood glucose when the client cannot safely swallow. Source\: CDC, Treatment of Low Blood Sugar (Hypoglycemia)
+}
+
+::rrp-01::A nurse placed a tuberculin skin test on Monday at 10 a.m. When should the client come back to have it read?{
+~Monday at 4 p.m.
+=Between Wednesday 10 a.m. and Thursday 10 a.m.
+~Tuesday at 10 a.m.
+~The following Monday at 10 a.m.
+####The reaction is read between 48 and 72 hours after placement. Source\: CDC, Tuberculin Skin Test
+}
+
+::hpm-01::The parent of a 9-month-old says, “She used to go to anyone. Now she cries and clings to me when my friends hold her.” What should the nurse say?{
+=“Being shy or clingy with strangers is common at this age.”
+~“This can be an early sign of a developmental delay.”
+~“She may be picking up on stress at home.”
+~“Let other people hold her more often until she stops crying.”
+####Being shy, clingy or fearful around strangers is one of the social milestones of a 9-month-old. Source\: CDC, Milestones by 9 Months
+}
+
+::psi-01::A client who lost their job last month says, “My family would be better off without me.” Which response by the nurse is best?{
+=“Are you thinking about suicide?”
+~“You have so much to live for.”
+~“Why would you say something like that?”
+~“Let’s talk about something more positive.”
+####The statement is a warning sign, so the nurse asks directly. Asking does not plant the idea or increase the risk. The other answers dismiss, change the subject or sound like blame. Source\: NIMH, 5 Action Steps to Help Someone Having Thoughts of Suicide
+}
+
+::bcc-01::A client’s blood pressure is 138/84 mm Hg lying down and 112/72 mm Hg after 2 minutes of standing, and the client feels dizzy. What should the nurse do first?{
+~Tell the client that this is normal with age
+~Walk the client to the bathroom quickly
+~Recheck the blood pressure at the next scheduled time
+=Help the client sit or lie back down
+####A fall of 20 mm Hg or more systolic within three minutes of standing is orthostatic hypotension. A dizzy client who is standing can fall, so safety comes first. Source\: Open RN, Nursing Fundamentals 2e, chapter 13, Mobility
+}
+
+::moc-02::A nurse is deciding what to delegate to a UAP. Which activities can the UAP be asked to do? Select all that apply.{
+~%-50%Feed a client who has dysphagia and is at risk of aspiration
+~%-50%Complete the admission assessment of a new client
+~%33.33333%Help a stable client walk to the bathroom
+~%33.33333%Take the vital signs of a stable client
+~%33.33333%Weigh a client before breakfast
+####Vital signs on stable clients, ambulation and weights are routine tasks. A client with dysphagia needs a team member with specific training, and an admission assessment needs a nurse’s judgment. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision
+}
+
+::ppt-02::A client takes digoxin and furosemide. Which laboratory result worries the nurse most?{
+=Potassium 2.9 mEq/L
+~Glucose 104 mg/dL
+~Sodium 139 mEq/L
+~Hemoglobin 13.8 g/dL
+####Furosemide can lower potassium. Low potassium makes the heart more sensitive to digoxin, so toxicity can occur even when the digoxin level is in the therapeutic range. Source\: FDA drug label, digoxin; FDA drug label, furosemide
+}
+
+::sic-02::A client is admitted with a cough, night sweats and suspected pulmonary tuberculosis. Which precautions should the nurse start?{
+~Contact precautions
+~Standard precautions only, until the diagnosis is confirmed
+~Droplet precautions
+=Airborne precautions
+####Pulmonary tuberculosis needs airborne plus standard precautions from the moment it is suspected, not only once it is confirmed. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A)
+}
+
+::pha-02::A client with type 1 diabetes is found unconscious. The blood glucose is 34 mg/dL and there is no IV access. What should the nurse give?{
+~Glucose gel followed by water
+~Orange juice by mouth
+=Glucagon by injection
+~Rapid-acting insulin
+####Sugar by mouth is only for a client who is awake and able to swallow. For an unconscious client with severe low blood glucose and no IV access, glucagon is given by injection. Source\: CDC, Treatment of Low Blood Sugar (Hypoglycemia)
+}
+
+::rrp-02::A client with HIV has a tuberculin skin test with 7 mm of induration and 15 mm of redness. How should the nurse interpret the result?{
+~It cannot be read when there is redness
+~Positive, because the redness measures 15 mm
+=Positive, because 5 mm or more of induration is positive in a person with HIV
+~Negative, because the induration is under 15 mm
+####Only the firm swelling is measured, never the redness. In a person with HIV, 5 mm or more is positive. Source\: CDC, Tuberculin Skin Test
+}
+
+::moc-03::A UAP tells the nurse that a client’s blood pressure is 84/50 mm Hg and the client “seems confused,” which is new. What should the nurse do first?{
+~Document the reading the UAP reported
+~Ask the UAP to call the provider
+~Ask the UAP to repeat the blood pressure in 30 minutes
+=Go to the client and assess them
+####When a delegatee reports a change, the nurse has to reassess the client. Waiting, charting only, or passing the call to the UAP all skip the nurse’s own assessment of an unstable client. Source\: NCSBN and ANA, National Guidelines for Nursing Delegation
+}
+
+::ppt-03::A client takes warfarin for atrial fibrillation. Today’s INR is 5.2. How should the nurse interpret this result?{
+~The INR is too low, and the client is at risk of a clot
+~The INR is in the target range
+=The INR is above the target range, and the client is at higher risk of bleeding
+~The INR does not apply to warfarin
+####The usual target INR for atrial fibrillation is 2.5, with a range of 2 to 3. An INR above 4 carries a higher risk of bleeding, so the provider needs to know about a result of 5.2. Source\: FDA drug label, warfarin
+}
+
+::hpm-02::At a well-child visit, which finding would the nurse expect in a child who is turning 1 year old?{
+=Waves “bye-bye”
+~Says two-word phrases
+~Kicks a ball
+~Eats with a spoon
+####Waving “bye-bye” is a milestone at 1 year. Two-word phrases, kicking a ball and eating with a spoon are milestones at 2 years. Source\: CDC, Milestones by 1 Year; CDC, Milestones by 2 Years
+}
+
+::psi-02::A client tells the nurse that they are thinking about suicide and have pills at home. After making sure that the client is not left alone, what should the nurse find out next?{
+~Whether the client would rather talk to someone else tomorrow
+=Whether the client has a plan and can get to the means to carry it out
+~Whether the client has health insurance
+~Which family member upset the client
+####Asking about a plan, and putting distance between the client and lethal means, directly helps keep the client safe. Source\: NIMH, 5 Action Steps to Help Someone Having Thoughts of Suicide
+}
+
+::bcc-02::A client cannot move in bed without help. Which plan best protects the client’s skin and lungs?{
+~Turn the client only when the skin looks red
+~Turn the client once each shift and keep the bed flat
+~Leave the client in the position they find most comfortable
+=Turn the client at least every two hours and keep the head of the bed at 30 degrees
+####Turning at least every two hours takes pressure off the skin. Raising the head of the bed to 30 degrees, unless contraindicated, helps the lungs expand. For a client who cannot move, a higher angle makes sliding down more likely, and that damages the skin. Some clients, such as those being tube fed, may need the head higher. Waiting for redness means that damage has already begun. Source\: Open RN, Nursing Fundamentals 2e, chapter 13, Mobility; Open RN, Nursing Fundamentals 2e, chapter 10, Integumentary
+}
+
+::sic-03::A college student is admitted with suspected meningococcal meningitis. When can droplet precautions be stopped?{
+~Only at discharge
+=24 hours after effective antibiotic therapy starts
+~As soon as the first antibiotic dose is given
+~When the fever has been gone for a week
+####Meningococcal disease needs droplet plus standard precautions until 24 hours after effective therapy has started. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A)
+}
+
+::pha-03::Which findings should make the nurse suspect diabetic ketoacidosis in a client with type 1 diabetes? Select all that apply.{
+~%33.33333%Fast, deep breathing
+~%-100%A blood glucose of 60 mg/dL
+~%33.33333%Fruity-smelling breath
+~%33.33333%Nausea and vomiting
+####Deep, fast breathing, fruity breath and vomiting are signs of severe ketoacidosis, which usually comes with high blood glucose. A glucose of 60 mg/dL is low. Source\: CDC, Diabetic Ketoacidosis
+}
+
+::moc-04::The RN is making assignments for a team that includes a licensed practical nurse (LPN). Which client is the best assignment for the LPN?{
+=A client with stable heart failure who takes routine oral medications
+~A client who has just arrived from the emergency department with chest pain
+~A client who is about to start a first unit of red blood cells
+~A client whose level of consciousness has dropped over the last hour
+####A stable client with a predictable course and routine oral medications fits the LPN’s scope. The other three are new, changing or starting a high-risk therapy and need the RN’s assessment. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision
+}
+
+::ppt-04::A client has been receiving heparin for six days. The platelet count has dropped from 240,000/mm³ to 82,000/mm³. What should the nurse do?{
+~Increase the client’s fluids
+~Ask for an order for vitamin K
+=Hold the heparin and notify the provider at once
+~Give the next heparin dose and recheck in two days
+####A platelet count below 100,000/mm³ during heparin therapy can mean heparin-induced thrombocytopenia, which can cause dangerous clots. Heparin is stopped promptly and the client is evaluated. Source\: FDA drug label, heparin
+}
+
+::rrp-03::A nurse starts a unit of packed red blood cells. What should the nurse do during the first 15 minutes?{
+~Ask a UAP to check on the client
+~Start the next client’s transfusion
+~Set the pump to the fastest rate
+=Stay with the client and watch for a reaction
+####Most life-threatening transfusion reactions begin within the first 15 minutes, so the nurse stays with the client. Source\: Open RN, Nursing Advanced Skills, chapter 3, Administer Blood Products
+}
+
+::moc-05::A new nurse delegates a client’s bath to a UAP. Which statement shows that the new nurse understands delegation?{
+~“I do not need to check back unless the UAP calls me.”
+~“The UAP can pass the task on to another UAP if the unit is busy.”
+~“Once I hand a task over, the UAP is accountable for the client.”
+=“I am still accountable for this client’s care.”
+####The delegatee is responsible for the task, but the nurse who delegates keeps overall accountability for the client and follows up afterward. Source\: NCSBN and ANA, National Guidelines for Nursing Delegation
+}
+
+::ppt-05::A client receiving a heparin infusion has serious bleeding. Which medication should the nurse expect to give?{
+~Calcium gluconate
+~Vitamin K
+~Naloxone
+=Protamine sulfate
+####Protamine sulfate neutralizes heparin. Vitamin K is used to reverse warfarin. Source\: FDA drug label, heparin; FDA drug label, warfarin
+}
+
+::sic-04::A client with widespread chickenpox (varicella) is admitted. Which actions should the nurse take? Select all that apply.{
+~%-50%Stop precautions when the fever is gone
+~%-50%Place the client in a shared room with the curtain closed
+~%33.33333%Wear a gown and gloves for care
+~%33.33333%Place the client in an airborne infection isolation room
+~%33.33333%Assign a nurse who is immune to varicella
+####Varicella needs airborne and contact precautions in addition to standard precautions, and staff who are not immune should stay out when immune staff are available. Precautions last until the lesions are dry and crusted, not until the fever ends. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A)
+}
+
+::pha-04::A client was admitted with pneumonia. Which new findings should make the nurse suspect sepsis? Select all that apply.{
+~%33.33333%Confusion
+~%33.33333%Clammy, sweaty skin
+~%33.33333%Heart rate of 128 beats per minute
+~%-100%A cough that brings up sputum
+####New confusion, a high heart rate and clammy skin are signs of sepsis, which is an emergency. A productive cough is expected with pneumonia. Source\: CDC, About Sepsis
+}
+
+::hpm-03::A parent says that their child, who has just turned 2, says single words such as “ball” and “milk” but never puts two words together. What should the nurse do?{
+~Reassure the parent that two-word phrases start at 3 years
+~Tell the parent to correct the child’s speech more often
+~Suggest waiting until the child starts preschool
+=Tell the provider so the child’s development can be checked
+####Saying at least two words together, such as “more milk,” is a milestone at 2 years. A missed milestone is a reason to check development now rather than to wait. Source\: CDC, Milestones by 2 Years
+}
+
+::psi-03::Which behavior in a client with depression should the nurse treat as a warning sign of suicide?{
+~Asking when the antidepressant will start to work
+~Crying when talking about a recent loss
+~Saying that they feel tired most of the day
+=Giving away important possessions and saying goodbye to friends
+####Withdrawing, saying goodbye and giving away important items are warning signs of suicide. The client needs help as soon as possible, especially when the behavior is new. Source\: NIMH, Warning Signs of Suicide
+}
+
+::bcc-03::An older client asks the nurse how to prevent constipation. Which suggestions should the nurse make? Select all that apply.{
+~%33.33333%Be more physically active
+~%33.33333%Drink more fluids, unless the provider has set a limit
+~%-100%Take an over-the-counter stimulant laxative every day
+~%33.33333%Eat more fiber
+####Fluids, fiber and activity, as appropriate for the client, are the first steps to prevent constipation. A stimulant laxative is part of treatment when the provider prescribes it, not of prevention. Source\: Open RN, Nursing Fundamentals 2e, chapter 16, Elimination
+}
+
+::moc-06::A nurse delegates taking a blood pressure to a UAP for a client who has an arteriovenous fistula in the left arm. Which instruction is best?{
+~“Please get a set of vitals on her when you can.”
+=“Use her right arm only, and tell me right away if the top number is under 100.”
+~“Take her blood pressure and let me know if anything looks wrong.”
+~“You know her, so just do what you did yesterday.”
+####Good direction gives the specifics for this client and says what must be reported back. Blood pressure is never taken in an arm with a fistula, so the UAP must be told which arm to use. The other instructions leave the UAP to guess. Source\: NCSBN and ANA, National Guidelines for Nursing Delegation; National Library of Medicine, MedlinePlus, Taking Care of Your Vascular Access for Hemodialysis
+}
+
+::ppt-06::A client has orders for insulin glargine and insulin lispro before breakfast. How should the nurse give them?{
+~Mixed in one syringe with the glargine drawn up first
+~Both added to the same IV bag
+=As two separate injections
+~Mixed in one syringe with the lispro drawn up first
+####Insulin glargine is never diluted or mixed with another insulin, so it needs its own syringe and its own injection. Source\: FDA drug label, insulin glargine (Basaglar)
+}
+
+::rrp-04::Ten minutes after a transfusion starts, a client has chills, back pain and a falling blood pressure. What should the nurse do first?{
+~Slow the transfusion and recheck in 15 minutes
+~Call the blood bank
+=Stop the transfusion
+~Give acetaminophen
+####These signs suggest an acute transfusion reaction, so the blood is stopped first. The nurse then replaces the tubing, keeps the vein open with 0.9% normal saline and notifies the provider. Source\: Open RN, Nursing Advanced Skills, chapter 3, Administer Blood Products
+}
+
+::sic-05::A client with pertussis started an effective antibiotic this morning. How long should droplet precautions continue?{
+~Until the cough is completely gone
+~Until 24 hours after the antibiotic was started
+=Until 5 days after the antibiotic was started
+~Until the first negative chest X-ray
+####Droplet precautions for pertussis continue until 5 days after effective antibiotic therapy starts. The end point is days of treatment, not the end of the cough. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A)
+}
+
+::pha-05::A client’s right arm suddenly becomes weak and their speech is slurred. Besides calling for emergency help, what should the nurse find out right away?{
+~What the client ate for breakfast
+~Whether the client is left-handed
+~Whether the client has had surgery before
+=When the symptoms first appeared
+####Some stroke treatments can be used only within a short time after the first symptoms, so the time they began decides what can be done. Source\: CDC, Signs and Symptoms of Stroke
+}
+
+::moc-07::The nurse has just received report on four clients. Whom should the nurse see first?{
+~A client who is waiting for discharge teaching
+~A client with a urinary tract infection who has burning when urinating
+=A client one day after thyroid surgery who now has noisy breathing and trouble swallowing
+~A client with chronic back pain who rates the pain as 6 out of 10
+####Noisy breathing (stridor) and trouble swallowing after neck surgery point to a threatened airway, and airway comes first. The other needs are real but not immediately life-threatening. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 2, Prioritization; Open RN, Nursing Fundamentals 2e, chapter 8, Oxygenation
+}
+
+::ppt-07::Breakfast trays will arrive at 8\:00 a.m. When should the nurse plan to give a dose of insulin lispro before the meal?{
+=Between 7\:45 a.m. and 8\:00 a.m.
+~7\:00 a.m.
+~At bedtime the night before
+~6\:30 a.m.
+####Insulin lispro acts fast, so it is given within 15 minutes before a meal or right after it. Giving it earlier, with no food coming, risks low blood glucose. Source\: FDA drug label, insulin lispro (Humalog)
+}
+
+::hpm-04::A nurse is teaching new parents about safe sleep. Which statements by the parents show that they understand? Select all that apply.{
+~%-50%“Bumper pads will keep him from getting hurt.”
+~%-50%“He can sleep on his side if we roll up a towel behind him.”
+~%33.33333%“His mattress should be firm and flat.”
+~%33.33333%“We will put him on his back for every nap and at night.”
+~%33.33333%“We will keep blankets and stuffed toys out of his crib.”
+####Back to sleep every time, a firm flat surface and no soft bedding lower the risk of sleep-related death. Side sleeping and bumper pads are not safe. Source\: CDC, Helping Babies Sleep Safely
+}
+
+::psi-04::An 82-year-old who was thinking clearly yesterday is suddenly confused, sees insects on the wall and drifts in and out of attention. A urine sample suggests infection. What does the nurse suspect?{
+~Alzheimer’s disease
+=Delirium
+~Depression
+~Normal aging
+####Delirium comes on suddenly and has a physical cause such as infection, low oxygen, an electrolyte problem or a drug effect. Dementia is a chronic condition. Source\: Open RN, Nursing Fundamentals 2e, chapter 6, Cognitive Impairments
+}
+
+::bcc-04::A client receives continuous feeding through a nasogastric tube. How should the nurse position the client?{
+~In any position the client likes
+~On the left side with the head down
+=With the head of the bed raised at least 30 degrees
+~Flat on the back
+####Keeping the head of the bed at 30 degrees or higher lowers the risk of aspiration. Source\: Open RN, Nursing Advanced Skills, chapter 5, Nasogastric Tubes
+}
+
+::rrp-05::A nurse has just inserted a nasogastric tube for feeding. What must happen before the first feeding is started?{
+=An X-ray confirms where the tube is
+~Air is heard over the stomach
+~The tube is flushed with 60 mL of water
+~The client says that the tube feels comfortable
+####Placement is first verified by X-ray. A tube in the airway can cause severe lung injury or death if feeding is started. Source\: Open RN, Nursing Advanced Skills, chapter 5, Nasogastric Tubes
+}
+
+::moc-08::Four clients call for the nurse at the same time. Which report needs attention first?{
+~A client with gastroenteritis who feels nauseated
+~A client with pneumonia who is coughing up yellow sputum
+~A client with a kidney stone who has flank pain
+=A client with a wrist fracture who has sudden shortness of breath
+####Shortness of breath is unexpected with a wrist fracture and is a breathing problem. The other three findings are expected with the client’s diagnosis. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 2, Prioritization
+}
+
+::ppt-08::A client who takes lithium is newly drowsy and unsteady and has a level of 1.9 mEq/L. What should the nurse do?{
+=Hold the dose and notify the provider
+~Give the dose with extra water
+~Ask for an order to raise the dose
+~Give the dose, because the level is therapeutic
+####Levels of 1.5 mEq/L and above are toxic, and they sit close to the therapeutic range of 0.8 to 1.2 mEq/L. This client also has symptoms, so another dose could do harm. Source\: FDA drug label, lithium carbonate
+}
+
+::sic-06::A client with measles is admitted. Which staff member should the charge nurse assign?{
+~Any nurse, because measles spreads only by touch
+~A nurse who has never had measles or the vaccine but agrees to wear a mask
+~A nursing student whose immunity is unknown
+=A nurse with documented immunity to measles
+####Measles needs airborne precautions. Staff who are not immune should not enter the room when immune staff are available. Everyone who goes in, immune or not, wears respiratory protection at least as protective as a fit-tested N95 respirator. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A)
+}
+
+::pha-06::A client’s chest tube is accidentally pulled out of the chest. What should the nurse do immediately?{
+~Push the tube back into the chest
+~Leave the site open to the air
+~Clamp the tube that came out
+=Cover the site with a sterile dressing taped on three sides
+####Covering the site keeps air from being drawn in, and leaving one side untaped lets air escape so that a tension pneumothorax is less likely. The nurse stays with the client while others call the provider. Source\: Open RN, Nursing Advanced Skills, chapter 6, Chest Tubes
+}
+
+::moc-09::On the morning of surgery, a client who has already signed the consent form says, “I still don’t understand what they are going to take out.” What should the nurse do?{
+~Tell the client that the signed form means the surgery can go ahead
+~Explain the procedure and its risks to the client
+=Notify the surgeon so that they can explain the procedure to the client again
+~Give the preoperative medication and note the comment in the chart
+####Giving the information and obtaining informed consent is the responsibility of the provider doing the procedure. The nurse checks that a valid consent is in place and brings unanswered questions back to the provider. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 5, Legal Implications
+}
+
+::ppt-09::A nurse is preparing to give 1 g of vancomycin intravenously. Over what time should it be infused?{
+~15 minutes
+~20 minutes
+~5 minutes, as an IV push
+=At least 60 minutes
+####Each dose is diluted and given over 60 minutes or longer, because a faster infusion raises the risk of infusion reactions. Source\: FDA drug label, vancomycin
+}
+
+::sic-07::In which situation should the nurse wash with soap and water instead of using an alcohol-based hand rub?{
+~After touching the client’s bedside table
+=When the hands are visibly soiled
+~Before touching a client
+~Before moving from a soiled to a clean body site on the same client
+####Alcohol-based hand rub is preferred in most clinical situations, but visibly soiled hands need soap and water. Source\: CDC, Hand Hygiene for Healthcare Workers
+}
+
+::hpm-05::A client who is 28 weeks pregnant had the Tdap vaccine during her last pregnancy two years ago. She asks whether she needs it again. What should the nurse say?{
+~“No. One dose of Tdap covers you for ten years.”
+~“Only if you will be traveling.”
+=“Yes. It is recommended in every pregnancy, best early in weeks 27 through 36.”
+~“Not until after the baby is born.”
+####Tdap is recommended during each pregnancy, preferably in the early part of weeks 27 through 36, whatever the client had before. Source\: CDC, Guidelines for Vaccinating Pregnant Women
+}
+
+::psi-05::A client whose husband died four months ago says, “I thought I had accepted it, and today I am angry all over again. Am I going backward?” What is the best response?{
+~“You should have reached acceptance by now.”
+=“People can move back and forth between these feelings. There is no one correct way to grieve.”
+~“Try to stay busy so that you do not think about it.”
+~“Anger means that something is wrong with how you are grieving.”
+####Stages of grief are not a fixed sequence. People move between them, repeat them or skip them. Source\: Open RN, Nursing Fundamentals 2e, chapter 17, Grief and Loss
+}
+
+::bcc-05::A client with chronic obstructive pulmonary disease feels short of breath after walking to the bathroom. Which position should the nurse help the client into?{
+=Sitting and leaning forward with the elbows on the knees or on a table
+~Face down with a pillow under the abdomen
+~On the right side with the bed flat
+~Flat on the back with the legs raised
+####This is the tripod position. Leaning forward while sitting makes it easier for the lungs to expand. Source\: Open RN, Nursing Fundamentals 2e, chapter 13, Mobility
+}
+
+::rrp-06::A client has a nasogastric tube connected to suction and is draining a large volume of stomach contents. Which imbalance should the nurse watch for?{
+~High calcium and respiratory alkalosis
+=Low potassium and metabolic alkalosis
+~High potassium and metabolic acidosis
+~High potassium and respiratory acidosis
+####Suction removes stomach acid and potassium, which can leave the client with hypokalemia and metabolic alkalosis. Source\: Open RN, Nursing Advanced Skills, chapter 5, Nasogastric Tubes
+}
+
+::pha-07::A client’s chest tube becomes disconnected from the drainage system, but it is still in place in the chest. While waiting for a new system, what can the nurse do with the open end of the tube?{
+~Attach it to an oxygen source
+=Place it in a bottle of sterile water
+~Leave it open on the bed
+~Tape it to the client’s gown
+####Putting the end of the tube in sterile water makes a temporary water seal, so air can leave the chest but cannot be drawn back in. Source\: Open RN, Nursing Advanced Skills, chapter 6, Chest Tubes
+}
+
+::moc-10::A client who is alert and oriented has a visitor in the room. The visitor asks the nurse, “How did her tests turn out?” What should the nurse do?{
+~Give the results, because the client let the visitor into the room
+~Tell the visitor the results in the hallway
+~Refuse, because test results can never be shared with a visitor
+=Ask the client in private whether she agrees to share the results
+####When the client is present and able to decide, health information can be shared with someone involved in her care if she agrees, or if she has the chance to object and does not. Asking her in private is the surest way. Sharing is neither automatic nor forbidden. Source\: 45 CFR 164.510, HIPAA\: sharing with people involved in care
+}
+
+::ppt-10::A client starts levothyroxine. Which statement shows that the client understands how to take it?{
+~“I will take it with my calcium tablet so I remember both.”
+~“I will take it with a big breakfast.”
+~“I will take it only on days when I feel tired.”
+=“I will take it on an empty stomach, 30 to 60 minutes before breakfast.”
+####Levothyroxine is taken once a day on an empty stomach, one-half to one hour before breakfast. Drugs that interfere with its absorption need to be at least 4 hours apart from it. Source\: FDA drug label, levothyroxine
+}
+
+::sic-08::A nurse is stuck by a used needle. What should the nurse do first?{
+~Have blood drawn for baseline testing
+~Finish giving care and report it at the end of the shift
+=Wash the site with soap and water
+~Look up the client’s hepatitis and HIV results
+####Washing the site comes first, and then medical care right away to work out the risk. Checking records and drawing blood matter, but they come after the skin has been washed. Source\: CDC NIOSH, Bloodborne Infectious Disease Risk Factors
+}
+
+::pha-08::A drowsy client has these arterial blood gas results\: pH 7.26, PaCO2 58 mm Hg, HCO3 25 mEq/L. How should the nurse interpret them?{
+=Respiratory acidosis
+~Respiratory alkalosis
+~Metabolic acidosis
+~Metabolic alkalosis
+####The pH is below 7.35, so this is acidosis. The PaCO2 is above 45 mm Hg while the bicarbonate is normal (22 to 26 mEq/L), so the cause is respiratory\: the client is holding on to carbon dioxide. Source\: Open RN, Nursing Fundamentals 2e, chapter 8, Oxygenation
+}
+
+::moc-11::A client is unconscious after a stroke. The client has a durable power of attorney for health care that names a sister. The client’s adult son insists on making the decisions. Whose decision should the team follow?{
+=The sister, because she is the named health care proxy
+~The provider, because the client cannot speak
+~The son, because he is the closest relative
+~Whichever family member arrived first
+####A durable power of attorney for health care names the person who makes health care decisions when the client cannot communicate them. Source\: National Institute on Aging, Advance Directives for Health Care
+}
+
+::ppt-11::A nurse teaches a client about alendronate. Which instruction is correct?{
+~Chew the tablet well before swallowing
+=Take it with plain water and stay upright for 30 minutes
+~Take it with milk at bedtime
+~Take it with breakfast to protect your stomach
+####Alendronate can irritate the esophagus. A full glass of plain water and staying upright help it reach the stomach. It is taken at least 30 minutes before the first food, drink or other medicine of the day. Source\: FDA drug label, alendronate
+}
+
+::rrp-07::A client has a chest tube to a water-seal drainage system. Which finding should the nurse investigate as a possible air leak?{
+~Drainage of 40 mL in the last 4 hours
+=Continuous bubbling in the water seal chamber
+~A drainage system that stands below the client’s chest
+~Water in the water seal chamber that rises and falls with breathing
+####Continuous bubbling in the water seal chamber may mean an air leak. Water that rises and falls with breathing (tidaling) shows that the tube is patent. Source\: Open RN, Nursing Advanced Skills, chapter 6, Chest Tubes
+}
+
+::hpm-06::A client is 12 weeks pregnant. Which vaccines are contraindicated during pregnancy? Select all that apply.{
+~%-100%Tdap
+~%33.33333%Varicella
+~%33.33333%Measles, mumps and rubella (MMR)
+~%33.33333%Live attenuated influenza vaccine (nasal spray)
+####MMR, varicella and the nasal spray flu vaccine are live vaccines and are contraindicated in pregnancy. Tdap is recommended in each pregnancy. Source\: CDC, Guidelines for Vaccinating Pregnant Women
+}
+
+::psi-06::A client who speaks little English needs teaching about a new medication. The client’s bilingual daughter offers to translate. What should the nurse do?{
+~Give the client a brochure in English
+=Use a trained medical interpreter
+~Speak louder and use simple gestures
+~Let the daughter translate because the client trusts her
+####Family members should not be asked to interpret. A trained medical interpreter gives accurate wording and protects the client’s privacy. Source\: Open RN, Nursing Fundamentals 2e, chapter 3, Diverse Patients
+}
+
+::bcc-06::A client who takes a potassium-wasting diuretic asks which foods are good sources of potassium. Which choices should the nurse suggest? Select all that apply.{
+~%33.33333%Bananas
+~%33.33333%Oranges
+~%33.33333%Tomatoes
+~%-100%White rice
+####Bananas, oranges and tomatoes are good food sources of potassium, which a potassium-wasting diuretic can lower. Source\: Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes
+}
+
+::moc-12::A client with a living will that declines mechanical ventilation is awake, alert and oriented. The client tells the nurse, “I have changed my mind. I want the breathing machine if I need it.” Which action is best?{
+~Explain that a living will cannot be changed after admission
+=Tell the provider about the client’s current wishes and document them
+~Ask the family which decision is right
+~Follow the living will, because it is a legal document
+####A living will speaks for a client who cannot make their own decisions. This client can, so what the client says now is what counts, and the provider has to know it. Source\: National Institute on Aging, Advance Directives for Health Care
+}
+
+::ppt-12::A client has a new prescription for sublingual nitroglycerin. Which medication in the client’s history should the nurse report before the first dose?{
+~Omeprazole
+=Sildenafil
+~Acetaminophen
+~Cetirizine
+####Nitroglycerin is contraindicated with PDE-5 inhibitors such as sildenafil, because together they can cause a severe drop in blood pressure. Source\: FDA drug label, nitroglycerin
+}
+
+::sic-09::A provider writes\: “Soft wrist restraints PRN for agitation.” What should the nurse do?{
+~Apply the restraints the next time the client is agitated
+~Ask the family to sign for the restraints
+~Apply the restraints only at night
+=Question the order, because restraints cannot be ordered PRN
+####Restraint orders can never be written as standing or as-needed orders. Each use needs its own order based on the client’s condition at that time. Source\: 42 CFR 482.13, Patient’s rights in hospitals
+}
+
+::pha-09::A client’s heart monitor shows an irregularly irregular rhythm with no visible P waves. Which rhythm does the nurse suspect?{
+~Sinus bradycardia
+~Normal sinus rhythm
+~Asystole
+=Atrial fibrillation
+####Atrial fibrillation is irregularly irregular and has no P waves, because the atria quiver instead of contracting. Source\: Open RN, Nursing Advanced Skills, chapter 7, Basic ECG
+}
+
+::rrp-08::A client’s urine output through a catheter has averaged 20 mL per hour over the last 8 hours. The catheter is patent. What should the nurse do?{
+~Record the output and recheck at the end of the shift
+~Replace the catheter with a larger one
+~Limit the client’s fluids
+=Notify the provider
+####Output of less than 30 mL per hour can be an early sign of dehydration or kidney dysfunction, and the provider needs to know promptly. Source\: Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes
+}
+
+::moc-13::A nurse calls the provider using SBAR. Which statement belongs in the “Background” part?{
+~“I am calling because her breathing rate is 8 per minute.”
+~“I would like you to come and see her now.”
+~“I think she is oversedated.”
+=“She had a bowel resection two days ago and has been on morphine since.”
+####Background is the clinical history behind the current problem. The breathing rate is the Situation, “oversedated” is the Assessment and the request is the Recommendation. Source\: AHRQ TeamSTEPPS, SBAR
+}
+
+::ppt-13::A client who was given naloxone nasal spray for an opioid overdose wakes up and says, “I’m fine. I’m going home.” Why does the nurse keep the client under observation?{
+=Most opioids last longer than naloxone, so breathing can slow down again
+~Naloxone causes a high fever a few hours later
+~The client has to receive exactly three doses
+~Naloxone makes the opioid stronger after 30 minutes
+####Naloxone can wear off before the opioid does, and the client can slip back into respiratory depression. More doses may be needed. Source\: FDA drug label, naloxone nasal spray
+}
+
+::hpm-07::Which statement by a client who is 33 weeks pregnant needs follow-up right away?{
+~“I have to urinate more often than I used to.”
+~“My feet are a little swollen by the evening.”
+=“I have had a bad headache since last night and my vision is blurry.”
+~“The baby kicks me when I lie down.”
+####Headache with blurred vision can be a sign of preeclampsia. Swollen feet are common in pregnancy and may not signal a problem. Source\: NICHD, Symptoms of Preeclampsia, Eclampsia and HELLP Syndrome
+}
+
+::psi-07::A client who has just been told they have cancer says, “I’m so scared.” Which response is therapeutic?{
+~“You’ll be fine. The doctors here are excellent.”
+=“This is frightening news. Tell me what worries you most.”
+~“Why are you scared?”
+~“At least it was found now and not later.”
+####Naming the feeling and inviting the client to say more keeps the conversation open. “You’ll be fine” is false reassurance, and “why” questions can sound like an accusation. Source\: Open RN, Nursing Fundamentals 2e, chapter 2, Communication
+}
+
+::bcc-07::A client with darkly pigmented skin has been lying on their back for several hours. How should the nurse check the sacrum for an early pressure injury?{
+~Look only for skin that turns white when pressed
+=Compare it with nearby skin for pain, firmness, temperature and color
+~Ask the client whether the skin looks red
+~Wait until an open area appears
+####Blanching can be hard to see in dark skin. Changes in how the area feels, its temperature, its color against nearby skin, and pain are the early signs. Source\: Open RN, Nursing Fundamentals 2e, chapter 10, Integumentary
+}
+
+::sic-10::A client who is violent and hitting staff is placed in restraints. By when must the client be seen face-to-face for an evaluation?{
+~Within 4 hours after the restraints are started
+~Within 24 hours after the restraints are started
+~At the next routine provider visit
+=Within 1 hour after the restraints are started
+####When restraint is used for violent or self-destructive behavior, federal rules for hospitals require a face-to-face evaluation within 1 hour of starting it. Source\: 42 CFR 482.13, Patient’s rights in hospitals
+}
+
+::pha-10::A client in ventricular fibrillation has no pulse. CPR is under way. Which treatment should the nurse prepare for right away?{
+=Defibrillation
+~An oral antiarrhythmic
+~A scheduled cardioversion
+~A 12-lead ECG
+####Ventricular fibrillation is a shockable rhythm. The shock is given as rapidly as possible, with high-quality compressions until the defibrillator is ready. Source\: Open RN, Nursing Advanced Skills, chapter 7, Basic ECG
+}
+
+::moc-14::A nurse finds that a client was given twice the ordered dose of a medication. The nurse has assessed the client and notified the provider. What should the nurse do next?{
+~Leave the event unreported because the client is stable
+~Ask the nurse on the last shift to write the report
+~Write in the client’s chart that an incident report was filed
+=Complete an incident report according to agency policy
+####A medication error is reported through the agency’s incident reporting process even when no harm is seen. The report itself is an internal quality document, so the chart holds the facts and the care given, not a mention of the report. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 5, Legal Implications; Open RN, Nursing Fundamentals 2e, chapter 5, Safety
+}
+
+::ppt-14::A client receives a magnesium sulfate infusion for severe preeclampsia. Which finding should the nurse report immediately?{
+=Absent knee-jerk (patellar) reflexes
+~Urine output of 60 mL in the last hour
+~A feeling of warmth
+~A respiratory rate of 18 breaths per minute
+####Reflexes disappear as the magnesium level becomes dangerous, and breathing can stop at the same level. A present knee jerk and about 16 breaths or more per minute are signs that the dose is safe. Source\: FDA drug label, magnesium sulfate
+}
+
+::rrp-09::A client with heart failure weighs 176 lb (79.8 kg) this morning. Yesterday at the same time the weight was 172 lb (78 kg). What should the nurse do?{
+~Record the weight only, because the change is normal
+=Notify the provider, because the client gained more than 1 kg in 24 hours
+~Encourage the client to drink more
+~Weigh the client again in one week
+####The client gained 1.8 kg in one day. A gain of more than 1 kg in 24 hours points to retained fluid. Source\: Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes
+}
+
+::moc-15::A 4-year-old has bruises in several stages of healing, and the caregiver’s explanation keeps changing. What is the nurse’s responsibility?{
+~Tell only the nurse on the next shift
+~Ask the caregiver to sign a statement and send the child home
+=Report the suspected abuse to the authority the state requires
+~Wait until abuse has been proven
+####Nurses are mandated to report suspected abuse of a child. The duty starts with suspicion\: the nurse does not wait for proof. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 5, Legal Implications
+}
+
+::ppt-15::A client with rheumatoid arthritis has a new prescription for self-injected methotrexate. Which statement needs correction by the nurse?{
+~“I will tell my provider if I get mouth sores.”
+=“I will inject it every morning.”
+~“I will inject it on the same day each week.”
+~“I will keep my appointments for blood tests.”
+####For rheumatoid arthritis methotrexate is given once a week. People have been seriously harmed and have died after taking it every day by mistake. Source\: FDA drug label, methotrexate injection
+}
+
+::sic-11::A nurse has drawn one dose from a vial labeled “single-dose.” Some medication is left. What should the nurse do with the rest?{
+=Discard it
+~Save it for the same drug order on another client
+~Label the vial with the date and keep it for 28 days
+~Put a new needle on the syringe and draw a dose for the next client
+####Single-dose medication is never used for more than one client, even when some is left. Changing the needle does not make a used syringe or vial safe. Source\: CDC, Preventing Unsafe Injection Practices
+}
+
+::pha-11::An hour into a blood transfusion, a client with heart failure has crackles in both lung bases, a rising blood pressure and bulging neck veins. What does the nurse suspect?{
+~Dehydration
+~Low blood glucose
+~A mild allergic reaction
+=Circulatory overload
+####Crackles, high blood pressure and distended neck veins mean that the client is getting more volume than the heart can handle. Source\: Open RN, Nursing Advanced Skills, chapter 3, Administer Blood Products
+}
+
+::hpm-08::A nurse is teaching a group of older adults about staying healthy in hot weather. Which point matters most for this age group?{
+~Limit fluids to avoid getting up at night
+=Drink fluids regularly, even when you do not feel thirsty
+~Drink only when you feel thirsty
+~Replace water with coffee in the afternoon
+####Thirst becomes a weaker signal with age, so older adults can become dehydrated before they feel thirsty. A client whose provider has set a fluid limit should ask how much to drink in hot weather. Source\: Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes; CDC, Heat and Older Adults
+}
+
+::psi-08::A client on a behavioral health unit is hitting other clients. Under federal rules for hospitals, which condition must be met before restraint is used?{
+~The unit is short of staff
+~The client has refused a meal
+~A family member has asked for restraint
+=Less restrictive measures have been judged ineffective
+####Restraint is a last resort. It is only for an immediate threat to someone’s physical safety, and only when less restrictive measures do not protect the client or others. It is never used for staff convenience. Source\: 42 CFR 482.13, Patient’s rights in hospitals
+}
+
+::bcc-08::A client feels an urge to urinate but passes only small amounts, and the lower abdomen is distended. Which action should the nurse take first?{
+~Teach pelvic floor exercises
+=Scan the bladder after the client voids
+~Insert an indwelling catheter
+~Restrict the client’s fluids
+####The signs suggest urinary retention. A bladder scan measures the residual urine without the infection risk of catheterization. Source\: Open RN, Nursing Fundamentals 2e, chapter 16, Elimination
+}
+
+::moc-16::A person with no health insurance walks into a hospital emergency department with severe abdominal pain. What must the hospital do under federal law?{
+~Collect a deposit before anyone examines the person
+~Ask the person to come back with proof of insurance
+=Provide a medical screening examination
+~Send the person to a public hospital
+####Under EMTALA, a hospital with an emergency department has to screen anyone who comes in asking for care, and stabilize an emergency condition, regardless of ability to pay. Source\: 42 CFR 489.24, Emergency cases (EMTALA)
+}
+
+::ppt-16::A client starting rifampin calls the clinic because their urine is orange. The client feels well. What should the nurse say?{
+~“You are bleeding, so do not take the next dose.”
+~“Stop the medicine and come to the emergency department.”
+=“This medicine can turn urine, sweat and tears that color. Keep taking it.”
+~“Drink less water until the color goes away.”
+####Rifampin can color urine, sweat, sputum and tears, and it can permanently stain soft contact lenses. Clients should be told before they start. Source\: FDA drug label, rifampin
+}
+
+::rrp-10::While a central line is being flushed, the client suddenly becomes short of breath and has chest pain. The nurse finds an open catheter hub, closes it and calls the rapid response team. How should the nurse position the client?{
+=On the left side with the head down
+~Flat on the back with the head raised on two pillows
+~On the right side with the head raised
+~Sitting upright with the legs hanging down
+####Sudden shortness of breath with an open hub suggests an air embolism. The client is placed on the left side with the head down and given high-flow oxygen. Source\: Open RN, Nursing Advanced Skills, chapter 4, Central Lines
+}
+
+::sic-12::A client who has had a hip repair asks for an indwelling urinary catheter “so I don’t have to get up.” The client can use a bedpan and has no trouble urinating. What is the nurse’s best response?{
+~Insert the catheter for the night shift only
+~Tell the client to drink less so they need to urinate less often
+~Insert the catheter, because the client asked for it
+=Explain the infection risk and offer help with toileting
+####Catheters are placed only for appropriate indications and left in only as long as needed, because they can cause urinary tract infections. This client can urinate and use a bedpan, so there is no indication. Source\: CDC, Prevention of Catheter-Associated Urinary Tract Infections
+}
+
+::pha-12::A nurse sees intact skin over a client’s heel with a red area that does not turn white when pressed. How should the nurse document this?{
+~Normal skin
+~Stage 3 pressure injury
+~Stage 2 pressure injury
+=Stage 1 pressure injury
+####Intact skin with redness that does not blanch is a stage 1 pressure injury. Stage 2 has partial-thickness skin loss with exposed dermis. Source\: Open RN, Nursing Fundamentals 2e, chapter 10, Integumentary
+}
+
+::moc-17::A client is receiving a unit of packed red blood cells. Which task can the nurse hand to a UAP?{
+~Starting the transfusion once the nurse has spiked the bag
+=Taking vital signs as instructed later in the transfusion, once the client is stable
+~Watching the client alone for a reaction during the first 15 minutes
+~Checking the unit against the client’s identification band before it is started
+####The transfusion itself cannot be delegated to a UAP\: checking the unit, starting it and watching for an early reaction are the licensed nurse’s work. If the client is stable, a UAP may take vital signs as instructed and report any concern to the nurse. Source\: Open RN, Nursing Advanced Skills, chapter 3, Administer Blood Products
+}
+
+::ppt-17::A nurse is about to give enoxaparin from a prefilled syringe and sees an air bubble. The full syringe dose is ordered. What should the nurse do?{
+=Leave the air bubble in and give the injection
+~Shake the syringe until the bubble is gone
+~Push the bubble out before the injection
+~Rub the site after the injection to spread the medication
+####Expelling the bubble can waste medication and change the dose. The site is not rubbed afterward, because rubbing increases bruising. Source\: FDA drug label, enoxaparin
+}
+
+::hpm-09::A nurse is teaching a community group about heart attack. Which description should the nurse give of the most common discomfort?{
+=Pressure or squeezing in the center of the chest that lasts more than a few minutes
+~Pain in the chest that appears only when the skin is pressed
+~Burning in the throat that eases after an antacid
+~A sharp pain in the side that comes only with a deep breath
+####Most heart attacks involve discomfort in the center or left side of the chest that lasts more than a few minutes or that goes away and comes back. It can feel like pressure, squeezing, fullness or pain. Source\: CDC, About Heart Attack Symptoms, Risk, and Recovery
+}
+
+::psi-09::A client with Alzheimer’s disease becomes restless and more confused every day late in the afternoon. Which action helps prevent this?{
+~Schedule tests and visitors for the late afternoon
+=Limit caffeine and other stimulants that can disturb sleep
+~Encourage long naps before dinner
+~Keep the room dim from noon onward
+####This pattern is known as sundowning. Avoiding things that disturb sleep, such as caffeine, nicotine and alcohol, is one of the measures that helps. Source\: Open RN, Nursing Fundamentals 2e, chapter 6, Cognitive Impairments
+}
+
+::bcc-09::A nurse is helping a client who is weak but able to bear weight stand up from the bed for the first time after knee surgery. What should the nurse use to keep the client steady?{
+~The IV pole
+~The client’s arm
+=A gait belt
+~The back of the client’s gown
+####A gait belt goes around the client’s waist, on top of clothing, and gives the nurse a secure hold that keeps the client stable. The other choices are not made to support a person’s weight. Source\: Open RN, Nursing Fundamentals 2e, chapter 13, Mobility
+}
+
+::rrp-11::A client’s potassium is 6.4 mEq/L. Which body system should the nurse assess first?{
+~Gastrointestinal
+~Skin
+=Cardiac
+~Respiratory
+####Normal potassium is about 3.5 to 5.1 mEq/L. A high level acts mainly on the heart and can cause dangerous rhythm changes, so the client needs an ECG or cardiac monitoring. Source\: Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes
+}
+
+::sic-13::A client with scabies started effective treatment at 9 a.m. on Monday. When can contact precautions stop?{
+=9 a.m. on Tuesday
+~When the itching has stopped
+~After 5 days
+~At noon on Monday
+####Contact precautions for scabies last until 24 hours after effective therapy starts. Itching is not the guide for stopping precautions. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A)
+}
+
+::pha-13::A client who was stung by a bee has swelling of the lips, wheezing and a falling blood pressure. The nurse has an epinephrine auto-injector. Where should it be given?{
+~In a vein in the arm
+~In the buttock
+~In the back of the hand
+=In the outer side of the thigh
+####Epinephrine is the emergency treatment for anaphylaxis. It is injected into the anterolateral thigh, through clothing if needed, and never into a vein, the buttocks, the hands or the feet. Source\: FDA drug label, epinephrine
+}
+
+::moc-18::Two clients have abdominal pain, nausea and a temperature of 101°F (38.3°C). One has acute appendicitis with surgery planned today. The other was admitted for chronic osteoarthritis pain. How should the nurse read the findings in the client with osteoarthritis?{
+~As expected findings for the diagnosis
+~As less important, because osteoarthritis is chronic
+=As unexpected findings that need prompt assessment
+~As a sign that the pain medication dose is too low
+####Fever, nausea and abdominal pain fit appendicitis. They do not fit osteoarthritis, so they may mean a new problem and the nurse should assess promptly. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 2, Prioritization
+}
+
+::ppt-18::A client who takes phenelzine for depression asks about food. Which item should the nurse tell the client to avoid?{
+~Cottage cheese
+~Fresh chicken
+=Aged cheese
+~White bread
+####Phenelzine is an MAO inhibitor. Foods high in tyramine, such as aged cheese, can trigger a hypertensive crisis. Cottage cheese is allowed. Source\: FDA drug label, phenelzine
+}

@@ -1,0 +1,92 @@
+// NCLEX-RN Reduction of Risk Potential: 11 practice questions with answers
+// From https://nursingjobs.now/nclex-practice-questions/reduction-of-risk, CC BY 4.0: free to use and change for your class with this line. NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your facility's policy, an order or a drug's current label. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: NCLEX-RN Reduction of Risk Potential: 11 practice questions with answers
+
+::rrp-01::A nurse placed a tuberculin skin test on Monday at 10 a.m. When should the client come back to have it read?{
+~Monday at 4 p.m.
+=Between Wednesday 10 a.m. and Thursday 10 a.m.
+~Tuesday at 10 a.m.
+~The following Monday at 10 a.m.
+####The reaction is read between 48 and 72 hours after placement. Source\: CDC, Tuberculin Skin Test
+}
+
+::rrp-02::A client with HIV has a tuberculin skin test with 7 mm of induration and 15 mm of redness. How should the nurse interpret the result?{
+~It cannot be read when there is redness
+~Positive, because the redness measures 15 mm
+=Positive, because 5 mm or more of induration is positive in a person with HIV
+~Negative, because the induration is under 15 mm
+####Only the firm swelling is measured, never the redness. In a person with HIV, 5 mm or more is positive. Source\: CDC, Tuberculin Skin Test
+}
+
+::rrp-03::A nurse starts a unit of packed red blood cells. What should the nurse do during the first 15 minutes?{
+~Ask a UAP to check on the client
+~Start the next client’s transfusion
+~Set the pump to the fastest rate
+=Stay with the client and watch for a reaction
+####Most life-threatening transfusion reactions begin within the first 15 minutes, so the nurse stays with the client. Source\: Open RN, Nursing Advanced Skills, chapter 3, Administer Blood Products
+}
+
+::rrp-04::Ten minutes after a transfusion starts, a client has chills, back pain and a falling blood pressure. What should the nurse do first?{
+~Slow the transfusion and recheck in 15 minutes
+~Call the blood bank
+=Stop the transfusion
+~Give acetaminophen
+####These signs suggest an acute transfusion reaction, so the blood is stopped first. The nurse then replaces the tubing, keeps the vein open with 0.9% normal saline and notifies the provider. Source\: Open RN, Nursing Advanced Skills, chapter 3, Administer Blood Products
+}
+
+::rrp-05::A nurse has just inserted a nasogastric tube for feeding. What must happen before the first feeding is started?{
+=An X-ray confirms where the tube is
+~Air is heard over the stomach
+~The tube is flushed with 60 mL of water
+~The client says that the tube feels comfortable
+####Placement is first verified by X-ray. A tube in the airway can cause severe lung injury or death if feeding is started. Source\: Open RN, Nursing Advanced Skills, chapter 5, Nasogastric Tubes
+}
+
+::rrp-06::A client has a nasogastric tube connected to suction and is draining a large volume of stomach contents. Which imbalance should the nurse watch for?{
+~High calcium and respiratory alkalosis
+=Low potassium and metabolic alkalosis
+~High potassium and metabolic acidosis
+~High potassium and respiratory acidosis
+####Suction removes stomach acid and potassium, which can leave the client with hypokalemia and metabolic alkalosis. Source\: Open RN, Nursing Advanced Skills, chapter 5, Nasogastric Tubes
+}
+
+::rrp-07::A client has a chest tube to a water-seal drainage system. Which finding should the nurse investigate as a possible air leak?{
+~Drainage of 40 mL in the last 4 hours
+=Continuous bubbling in the water seal chamber
+~A drainage system that stands below the client’s chest
+~Water in the water seal chamber that rises and falls with breathing
+####Continuous bubbling in the water seal chamber may mean an air leak. Water that rises and falls with breathing (tidaling) shows that the tube is patent. Source\: Open RN, Nursing Advanced Skills, chapter 6, Chest Tubes
+}
+
+::rrp-08::A client’s urine output through a catheter has averaged 20 mL per hour over the last 8 hours. The catheter is patent. What should the nurse do?{
+~Record the output and recheck at the end of the shift
+~Replace the catheter with a larger one
+~Limit the client’s fluids
+=Notify the provider
+####Output of less than 30 mL per hour can be an early sign of dehydration or kidney dysfunction, and the provider needs to know promptly. Source\: Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes
+}
+
+::rrp-09::A client with heart failure weighs 176 lb (79.8 kg) this morning. Yesterday at the same time the weight was 172 lb (78 kg). What should the nurse do?{
+~Record the weight only, because the change is normal
+=Notify the provider, because the client gained more than 1 kg in 24 hours
+~Encourage the client to drink more
+~Weigh the client again in one week
+####The client gained 1.8 kg in one day. A gain of more than 1 kg in 24 hours points to retained fluid. Source\: Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes
+}
+
+::rrp-10::While a central line is being flushed, the client suddenly becomes short of breath and has chest pain. The nurse finds an open catheter hub, closes it and calls the rapid response team. How should the nurse position the client?{
+=On the left side with the head down
+~Flat on the back with the head raised on two pillows
+~On the right side with the head raised
+~Sitting upright with the legs hanging down
+####Sudden shortness of breath with an open hub suggests an air embolism. The client is placed on the left side with the head down and given high-flow oxygen. Source\: Open RN, Nursing Advanced Skills, chapter 4, Central Lines
+}
+
+::rrp-11::A client’s potassium is 6.4 mEq/L. Which body system should the nurse assess first?{
+~Gastrointestinal
+~Skin
+=Cardiac
+~Respiratory
+####Normal potassium is about 3.5 to 5.1 mEq/L. A high level acts mainly on the heart and can cause dangerous rhythm changes, so the client needs an ECG or cardiac monitoring. Source\: Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes
+}

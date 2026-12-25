@@ -1,0 +1,124 @@
+// IV Drip Rate and Drop Factor: 24 practice problems with answers
+// From https://nursingjobs.now/dosage-calculation-practice/iv-drip-rates, CC BY 4.0: free to use and change for your class with this line. For practice only. For a real patient, follow the order, the drug's current label and your facility's policy. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: IV Drip Rate and Drop Factor: 24 practice problems with answers
+
+::iv-drip-rates-1::Ordered\: 1,000 mL of 0.9% sodium chloride IV over 8 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#31:0.5
+####31 gtt/min. 8 h × 60 \= 480 min; 1,000 mL × 15 gtt/mL ÷ 480 min \= 31.25, which rounds to 31 gtt/min
+}
+
+::iv-drip-rates-2::Ordered\: 500 mL of lactated Ringer's IV over 4 hours by gravity. The tubing gives 20 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#42:0.5
+####42 gtt/min. 4 h × 60 \= 240 min; 500 mL × 20 gtt/mL ÷ 240 min \= 41.6667, which rounds to 42 gtt/min
+}
+
+::iv-drip-rates-3::Ordered\: 0.9% sodium chloride IV at 125 mL/h. There is no pump, and the tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#21:0.5
+####21 gtt/min. 125 mL/h × 10 gtt/mL ÷ 60 min/h \= 20.8333, which rounds to 21 gtt/min
+}
+
+::iv-drip-rates-4::Ordered\: cefazolin 1 g in 50 mL IV over 30 minutes by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#25:0
+####25 gtt/min. 50 mL × 15 gtt/mL ÷ 30 min \= 25 gtt/min
+}
+
+::iv-drip-rates-5::Ordered\: 5% dextrose in water IV at 50 mL/h. There is no pump, and the tubing gives 60 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#50:0
+####50 gtt/min. 50 mL/h × 60 gtt/mL ÷ 60 min/h \= 50 gtt/min
+}
+
+::iv-drip-rates-6::Ordered\: 1,000 mL of 0.9% sodium chloride IV over 12 hours by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#14:0.5
+####14 gtt/min. 12 h × 60 \= 720 min; 1,000 mL × 10 gtt/mL ÷ 720 min \= 13.8889, which rounds to 14 gtt/min
+}
+
+::iv-drip-rates-7::Ordered\: 250 mL of 0.9% sodium chloride IV over 90 minutes by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#28:0.5
+####28 gtt/min. 250 mL × 10 gtt/mL ÷ 90 min \= 27.7778, which rounds to 28 gtt/min
+}
+
+::iv-drip-rates-8::Ordered\: lactated Ringer's IV at 80 mL/h. There is no pump, and the tubing gives 15 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#20:0
+####20 gtt/min. 80 mL/h × 15 gtt/mL ÷ 60 min/h \= 20 gtt/min
+}
+
+::iv-drip-rates-9::Ordered\: 1,000 mL of lactated Ringer's IV over 10 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#25:0
+####25 gtt/min. 10 h × 60 \= 600 min; 1,000 mL × 15 gtt/mL ÷ 600 min \= 25 gtt/min
+}
+
+::iv-drip-rates-10::Ordered\: 0.9% sodium chloride IV at 100 mL/h. There is no pump, and the tubing gives 20 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#33:0.5
+####33 gtt/min. 100 mL/h × 20 gtt/mL ÷ 60 min/h \= 33.3333, which rounds to 33 gtt/min
+}
+
+::iv-drip-rates-11::Ordered\: vancomycin 1 g in 250 mL IV over 90 minutes by gravity. The tubing gives 20 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#56:0.5
+####56 gtt/min. 250 mL × 20 gtt/mL ÷ 90 min \= 55.5556, which rounds to 56 gtt/min
+}
+
+::iv-drip-rates-12::Ordered\: 500 mL of 0.9% sodium chloride IV over 6 hours by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#14:0.5
+####14 gtt/min. 6 h × 60 \= 360 min; 500 mL × 10 gtt/mL ÷ 360 min \= 13.8889, which rounds to 14 gtt/min
+}
+
+::iv-drip-rates-13::Ordered\: 5% dextrose in 0.45% sodium chloride IV at 35 mL/h. There is no pump, and the tubing gives 60 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#35:0
+####35 gtt/min. 35 mL/h × 60 gtt/mL ÷ 60 min/h \= 35 gtt/min
+}
+
+::iv-drip-rates-14::Ordered\: 1,000 mL of lactated Ringer's IV over 6 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#42:0.5
+####42 gtt/min. 6 h × 60 \= 360 min; 1,000 mL × 15 gtt/mL ÷ 360 min \= 41.6667, which rounds to 42 gtt/min
+}
+
+::iv-drip-rates-15::Ordered\: one unit of red blood cells (300 mL) IV over 3 hours by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#17:0.5
+####17 gtt/min. 3 h × 60 \= 180 min; 300 mL × 10 gtt/mL ÷ 180 min \= 16.6667, which rounds to 17 gtt/min
+}
+
+::iv-drip-rates-16::Ordered\: 750 mL of 0.9% sodium chloride IV over 8 hours by gravity. The tubing gives 20 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#31:0.5
+####31 gtt/min. 8 h × 60 \= 480 min; 750 mL × 20 gtt/mL ÷ 480 min \= 31.25, which rounds to 31 gtt/min
+}
+
+::iv-drip-rates-17::Ordered\: 1,000 mL of 0.9% sodium chloride IV over 24 hours by gravity. The tubing gives 60 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#42:0.5
+####42 gtt/min. 24 h × 60 \= 1,440 min; 1,000 mL × 60 gtt/mL ÷ 1,440 min \= 41.6667, which rounds to 42 gtt/min
+}
+
+::iv-drip-rates-18::Ordered\: 1,500 mL of lactated Ringer's IV over 12 hours by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#21:0.5
+####21 gtt/min. 12 h × 60 \= 720 min; 1,500 mL × 10 gtt/mL ÷ 720 min \= 20.8333, which rounds to 21 gtt/min
+}
+
+::iv-drip-rates-19::Ordered\: cefazolin 2 g in 100 mL IV over 30 minutes by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#33:0.5
+####33 gtt/min. 100 mL × 10 gtt/mL ÷ 30 min \= 33.3333, which rounds to 33 gtt/min
+}
+
+::iv-drip-rates-20::Ordered\: lactated Ringer's IV at 150 mL/h. There is no pump, and the tubing gives 20 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#50:0
+####50 gtt/min. 150 mL/h × 20 gtt/mL ÷ 60 min/h \= 50 gtt/min
+}
+
+::iv-drip-rates-21::Ordered\: 500 mL of 0.9% sodium chloride IV over 8 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#16:0.5
+####16 gtt/min. 8 h × 60 \= 480 min; 500 mL × 15 gtt/mL ÷ 480 min \= 15.625, which rounds to 16 gtt/min
+}
+
+::iv-drip-rates-22::Ordered\: levofloxacin 750 mg in 150 mL IV over 90 minutes by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#25:0
+####25 gtt/min. 150 mL × 15 gtt/mL ÷ 90 min \= 25 gtt/min
+}
+
+::iv-drip-rates-23::Ordered\: 2,000 mL of lactated Ringer's IV over 24 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#21:0.5
+####21 gtt/min. 24 h × 60 \= 1,440 min; 2,000 mL × 15 gtt/mL ÷ 1,440 min \= 20.8333, which rounds to 21 gtt/min
+}
+
+::iv-drip-rates-24::Ordered\: 0.9% sodium chloride IV at 60 mL/h. There is no pump, and the tubing gives 20 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#20:0
+####20 gtt/min. 60 mL/h × 20 gtt/mL ÷ 60 min/h \= 20 gtt/min
+}

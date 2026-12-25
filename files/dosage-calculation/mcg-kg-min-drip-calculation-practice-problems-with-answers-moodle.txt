@@ -1,0 +1,124 @@
+// mcg/kg/min Drip Calculation: 24 practice problems with answers
+// From https://nursingjobs.now/dosage-calculation-practice/titrated-drips, CC BY 4.0: free to use and change for your class with this line. For practice only. For a real patient, follow the order, the drug's current label and your facility's policy. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: mcg//kg//min Drip Calculation: 24 practice problems with answers
+
+::titrated-drips-1::Ordered\: norepinephrine 8 mcg/min IV. The bag holds 4 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#30:0
+####30 mL/h. 8 mcg/min × 60 \= 480 mcg/h; 1 mg \= 1,000 mcg, so 4 × 1,000 \= 4,000 mcg; 4,000 mcg ÷ 250 mL \= 16 mcg/mL; 480 mcg/h ÷ 16 mcg/mL \= 30 mL/h
+}
+
+::titrated-drips-2::Ordered\: dopamine 5 mcg/kg/min IV for an adult who weighs 80 kg. The bag holds 400 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#15:0
+####15 mL/h. 5 mcg/kg/min × 80 kg \= 400 mcg/min; 400 mcg/min × 60 \= 24,000 mcg/h; 1 mg \= 1,000 mcg, so 400 × 1,000 \= 400,000 mcg; 400,000 mcg ÷ 250 mL \= 1,600 mcg/mL; 24,000 mcg/h ÷ 1,600 mcg/mL \= 15 mL/h
+}
+
+::titrated-drips-3::Ordered\: nitroglycerin 10 mcg/min IV. The bag holds 50 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#3:0
+####3 mL/h. 10 mcg/min × 60 \= 600 mcg/h; 1 mg \= 1,000 mcg, so 50 × 1,000 \= 50,000 mcg; 50,000 mcg ÷ 250 mL \= 200 mcg/mL; 600 mcg/h ÷ 200 mcg/mL \= 3 mL/h
+}
+
+::titrated-drips-4::Ordered\: diltiazem 10 mg/h IV. The bag holds 125 mg in 125 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#10:0
+####10 mL/h. 125 mg ÷ 125 mL \= 1 mg/mL; 10 mg/h ÷ 1 mg/mL \= 10 mL/h
+}
+
+::titrated-drips-5::Ordered\: amiodarone 1 mg/min IV. The bag holds 900 mg in 500 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#33.3:0.05
+####33.3 mL/h. 1 mg/min × 60 \= 60 mg/h; 900 mg ÷ 500 mL \= 1.8 mg/mL; 60 mg/h ÷ 1.8 mg/mL \= 33.3333, which rounds to 33.3 mL/h
+}
+
+::titrated-drips-6::Ordered\: dobutamine 5 mcg/kg/min IV for an adult who weighs 70 kg. The bag holds 500 mg in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#10.5:0
+####10.5 mL/h. 5 mcg/kg/min × 70 kg \= 350 mcg/min; 350 mcg/min × 60 \= 21,000 mcg/h; 1 mg \= 1,000 mcg, so 500 × 1,000 \= 500,000 mcg; 500,000 mcg ÷ 250 mL \= 2,000 mcg/mL; 21,000 mcg/h ÷ 2,000 mcg/mL \= 10.5 mL/h
+}
+
+::titrated-drips-7::Ordered\: oxytocin 2 milliunits/min IV. The bag holds 10 units in 1,000 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#12:0
+####12 mL/h. 2 milliunits/min × 60 \= 120 milliunits/h; 1 unit \= 1,000 milliunits, so 10 × 1,000 \= 10,000 milliunits; 10,000 milliunits ÷ 1,000 mL \= 10 milliunits/mL; 120 milliunits/h ÷ 10 milliunits/mL \= 12 mL/h
+}
+
+::titrated-drips-8::A dopamine drip runs at 12 mL/h in an adult who weighs 64 kg. The bag holds 400 mg in 250 mL. How many mcg/kg/min does the patient get? Write the number only (mcg/kg/min).{
+#5:0
+####5 mcg/kg/min. 1 mg \= 1,000 mcg, so 400 × 1,000 \= 400,000 mcg; 400,000 mcg ÷ 250 mL \= 1,600 mcg/mL; 12 mL/h × 1,600 mcg/mL \= 19,200 mcg/h; 19,200 mcg/h ÷ 60 \= 320 mcg/min; 320 mcg/min ÷ 64 kg \= 5 mcg/kg/min
+}
+
+::titrated-drips-9::Ordered\: norepinephrine 4 mcg/min IV. The bag holds 4 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#15:0
+####15 mL/h. 4 mcg/min × 60 \= 240 mcg/h; 1 mg \= 1,000 mcg, so 4 × 1,000 \= 4,000 mcg; 4,000 mcg ÷ 250 mL \= 16 mcg/mL; 240 mcg/h ÷ 16 mcg/mL \= 15 mL/h
+}
+
+::titrated-drips-10::Ordered\: nitroglycerin 20 mcg/min IV. The bag holds 50 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#6:0
+####6 mL/h. 20 mcg/min × 60 \= 1,200 mcg/h; 1 mg \= 1,000 mcg, so 50 × 1,000 \= 50,000 mcg; 50,000 mcg ÷ 250 mL \= 200 mcg/mL; 1,200 mcg/h ÷ 200 mcg/mL \= 6 mL/h
+}
+
+::titrated-drips-11::Ordered\: dopamine 4 mcg/kg/min IV for an adult who weighs 154 lb. The bag holds 400 mg in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#10.5:0
+####10.5 mL/h. 2.2 lb \= 1 kg, so 154 ÷ 2.2 \= 70 kg; 4 mcg/kg/min × 70 kg \= 280 mcg/min; 280 mcg/min × 60 \= 16,800 mcg/h; 1 mg \= 1,000 mcg, so 400 × 1,000 \= 400,000 mcg; 400,000 mcg ÷ 250 mL \= 1,600 mcg/mL; 16,800 mcg/h ÷ 1,600 mcg/mL \= 10.5 mL/h
+}
+
+::titrated-drips-12::Ordered\: nicardipine 5 mg/h IV. The bag holds 25 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#50:0
+####50 mL/h. 25 mg ÷ 250 mL \= 0.1 mg/mL; 5 mg/h ÷ 0.1 mg/mL \= 50 mL/h
+}
+
+::titrated-drips-13::Ordered\: amiodarone 0.5 mg/min IV. The bag holds 900 mg in 500 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#16.7:0.05
+####16.7 mL/h. 0.5 mg/min × 60 \= 30 mg/h; 900 mg ÷ 500 mL \= 1.8 mg/mL; 30 mg/h ÷ 1.8 mg/mL \= 16.6667, which rounds to 16.7 mL/h
+}
+
+::titrated-drips-14::Ordered\: propofol 25 mcg/kg/min IV for an adult who weighs 80 kg. The vial holds 1,000 mg in 100 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#12:0
+####12 mL/h. 25 mcg/kg/min × 80 kg \= 2,000 mcg/min; 2,000 mcg/min × 60 \= 120,000 mcg/h; 1 mg \= 1,000 mcg, so 1,000 × 1,000 \= 1,000,000 mcg; 1,000,000 mcg ÷ 100 mL \= 10,000 mcg/mL; 120,000 mcg/h ÷ 10,000 mcg/mL \= 12 mL/h
+}
+
+::titrated-drips-15::Ordered\: esmolol 50 mcg/kg/min IV for an adult who weighs 80 kg. The bag holds 2,500 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#24:0
+####24 mL/h. 50 mcg/kg/min × 80 kg \= 4,000 mcg/min; 4,000 mcg/min × 60 \= 240,000 mcg/h; 1 mg \= 1,000 mcg, so 2,500 × 1,000 \= 2,500,000 mcg; 2,500,000 mcg ÷ 250 mL \= 10,000 mcg/mL; 240,000 mcg/h ÷ 10,000 mcg/mL \= 24 mL/h
+}
+
+::titrated-drips-16::A norepinephrine drip runs at 22.5 mL/h. The bag holds 4 mg in 250 mL. How many mcg/min does the patient get? Write the number only (mcg/min).{
+#6:0
+####6 mcg/min. 1 mg \= 1,000 mcg, so 4 × 1,000 \= 4,000 mcg; 4,000 mcg ÷ 250 mL \= 16 mcg/mL; 22.5 mL/h × 16 mcg/mL \= 360 mcg/h; 360 mcg/h ÷ 60 \= 6 mcg/min
+}
+
+::titrated-drips-17::Ordered\: dobutamine 10 mcg/kg/min IV for an adult who weighs 66 kg. The bag holds 500 mg in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#19.8:0
+####19.8 mL/h. 10 mcg/kg/min × 66 kg \= 660 mcg/min; 660 mcg/min × 60 \= 39,600 mcg/h; 1 mg \= 1,000 mcg, so 500 × 1,000 \= 500,000 mcg; 500,000 mcg ÷ 250 mL \= 2,000 mcg/mL; 39,600 mcg/h ÷ 2,000 mcg/mL \= 19.8 mL/h
+}
+
+::titrated-drips-18::Ordered\: norepinephrine 12 mcg/min IV. The bag holds 4 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#45:0
+####45 mL/h. 12 mcg/min × 60 \= 720 mcg/h; 1 mg \= 1,000 mcg, so 4 × 1,000 \= 4,000 mcg; 4,000 mcg ÷ 250 mL \= 16 mcg/mL; 720 mcg/h ÷ 16 mcg/mL \= 45 mL/h
+}
+
+::titrated-drips-19::Ordered\: diltiazem 15 mg/h IV. The bag holds 125 mg in 125 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#15:0
+####15 mL/h. 125 mg ÷ 125 mL \= 1 mg/mL; 15 mg/h ÷ 1 mg/mL \= 15 mL/h
+}
+
+::titrated-drips-20::A nitroglycerin drip runs at 6 mL/h. The bag holds 50 mg in 250 mL. How many mcg/min does the patient get? Write the number only (mcg/min).{
+#20:0
+####20 mcg/min. 1 mg \= 1,000 mcg, so 50 × 1,000 \= 50,000 mcg; 50,000 mcg ÷ 250 mL \= 200 mcg/mL; 6 mL/h × 200 mcg/mL \= 1,200 mcg/h; 1,200 mcg/h ÷ 60 \= 20 mcg/min
+}
+
+::titrated-drips-21::Ordered\: oxytocin 6 milliunits/min IV. The bag holds 10 units in 1,000 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#36:0
+####36 mL/h. 6 milliunits/min × 60 \= 360 milliunits/h; 1 unit \= 1,000 milliunits, so 10 × 1,000 \= 10,000 milliunits; 10,000 milliunits ÷ 1,000 mL \= 10 milliunits/mL; 360 milliunits/h ÷ 10 milliunits/mL \= 36 mL/h
+}
+
+::titrated-drips-22::Ordered\: esmolol 100 mcg/kg/min IV for an adult who weighs 165 lb. The bag holds 2,500 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#45:0
+####45 mL/h. 2.2 lb \= 1 kg, so 165 ÷ 2.2 \= 75 kg; 100 mcg/kg/min × 75 kg \= 7,500 mcg/min; 7,500 mcg/min × 60 \= 450,000 mcg/h; 1 mg \= 1,000 mcg, so 2,500 × 1,000 \= 2,500,000 mcg; 2,500,000 mcg ÷ 250 mL \= 10,000 mcg/mL; 450,000 mcg/h ÷ 10,000 mcg/mL \= 45 mL/h
+}
+
+::titrated-drips-23::Ordered\: nicardipine 7.5 mg/h IV. The bag holds 25 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#75:0
+####75 mL/h. 25 mg ÷ 250 mL \= 0.1 mg/mL; 7.5 mg/h ÷ 0.1 mg/mL \= 75 mL/h
+}
+
+::titrated-drips-24::A dobutamine drip runs at 9 mL/h in an adult who weighs 60 kg. The bag holds 500 mg in 250 mL. How many mcg/kg/min does the patient get? Write the number only (mcg/kg/min).{
+#5:0
+####5 mcg/kg/min. 1 mg \= 1,000 mcg, so 500 × 1,000 \= 500,000 mcg; 500,000 mcg ÷ 250 mL \= 2,000 mcg/mL; 9 mL/h × 2,000 mcg/mL \= 18,000 mcg/h; 18,000 mcg/h ÷ 60 \= 300 mcg/min; 300 mcg/min ÷ 60 kg \= 5 mcg/kg/min
+}

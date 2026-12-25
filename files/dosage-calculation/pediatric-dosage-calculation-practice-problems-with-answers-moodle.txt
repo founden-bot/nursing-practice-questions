@@ -1,0 +1,124 @@
+// Pediatric Dosage Calculation: 24 practice problems with answers
+// From https://nursingjobs.now/dosage-calculation-practice/weight-based, CC BY 4.0: free to use and change for your class with this line. For practice only. For a real patient, follow the order, the drug's current label and your facility's policy. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: Pediatric Dosage Calculation: 24 practice problems with answers
+
+::weight-based-1::Ordered\: ondansetron 0.1 mg/kg IV for a child who weighs 22 kg. How many mg do you give? Write the number only (mg).{
+#2.2:0
+####2.2 mg. 0.1 mg/kg × 22 kg \= 2.2 mg
+}
+
+::weight-based-2::Ordered\: acetaminophen 15 mg/kg IV for a child who weighs 44 lb. How many mg do you give? Write the number only (mg).{
+#300:0
+####300 mg. 2.2 lb \= 1 kg, so 44 ÷ 2.2 \= 20 kg; 15 mg/kg × 20 kg \= 300 mg
+}
+
+::weight-based-3::Ordered\: enoxaparin 1 mg/kg under the skin for an adult who weighs 75 kg. On hand\: a syringe labeled 100 mg/mL. How many mL do you give? Write the number only (mL).{
+#0.75:0
+####0.75 mL. 1 mg/kg × 75 kg \= 75 mg; 75 mg ÷ 100 mg × 1 mL \= 0.75 mL
+}
+
+::weight-based-4::Ordered\: amoxicillin suspension 25 mg/kg/day by mouth in 2 equal doses for a child who weighs 16 kg. On hand\: a bottle labeled 200 mg/5 mL. How many mL do you give for each dose? Write the number only (mL).{
+#5:0
+####5 mL. 25 mg/kg × 16 kg \= 400 mg a day; 400 mg ÷ 2 doses \= 200 mg; 200 mg ÷ 200 mg × 5 mL \= 5 mL
+}
+
+::weight-based-5::Ordered\: gentamicin 3 mg/kg/day IV in 3 equal doses for an adult who weighs 60 kg. How many mg do you give for each dose? Write the number only (mg).{
+#60:0
+####60 mg. 3 mg/kg × 60 kg \= 180 mg a day; 180 mg ÷ 3 doses \= 60 mg
+}
+
+::weight-based-6::Ordered\: morphine 0.1 mg/kg IV for an adult who weighs 154 lb. How many mg do you give? Write the number only (mg).{
+#7:0
+####7 mg. 2.2 lb \= 1 kg, so 154 ÷ 2.2 \= 70 kg; 0.1 mg/kg × 70 kg \= 7 mg
+}
+
+::weight-based-7::Ordered\: vancomycin 10 mg/kg IV every 6 hours for a child who weighs 18 kg. How many mg do you give? Write the number only (mg).{
+#180:0
+####180 mg. 10 mg/kg × 18 kg \= 180 mg
+}
+
+::weight-based-8::Ordered\: ibuprofen suspension 10 mg/kg by mouth for a child who weighs 33 lb. On hand\: a bottle labeled 100 mg/5 mL. How many mL do you give? Write the number only (mL).{
+#7.5:0
+####7.5 mL. 2.2 lb \= 1 kg, so 33 ÷ 2.2 \= 15 kg; 10 mg/kg × 15 kg \= 150 mg; 150 mg ÷ 100 mg × 5 mL \= 7.5 mL
+}
+
+::weight-based-9::Ordered\: ceftriaxone 50 mg/kg IV once a day for a child who weighs 24 kg. How many mg do you give? Write the number only (mg).{
+#1200:0
+####1,200 mg. 50 mg/kg × 24 kg \= 1,200 mg
+}
+
+::weight-based-10::Ordered\: furosemide 1 mg/kg IV for a child who weighs 12 kg. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#1.2:0
+####1.2 mL. 1 mg/kg × 12 kg \= 12 mg; 12 mg ÷ 10 mg × 1 mL \= 1.2 mL
+}
+
+::weight-based-11::Ordered\: amoxicillin suspension 45 mg/kg/day by mouth in 2 equal doses for a child who weighs 16 kg. On hand\: a bottle labeled 400 mg/5 mL. How many mL do you give for each dose? Write the number only (mL).{
+#4.5:0
+####4.5 mL. 45 mg/kg × 16 kg \= 720 mg a day; 720 mg ÷ 2 doses \= 360 mg; 360 mg ÷ 400 mg × 5 mL \= 4.5 mL
+}
+
+::weight-based-12::Ordered\: enoxaparin 1 mg/kg under the skin for an adult who weighs 187 lb. On hand\: a syringe labeled 100 mg/mL. How many mL do you give? Write the number only (mL).{
+#0.85:0
+####0.85 mL. 2.2 lb \= 1 kg, so 187 ÷ 2.2 \= 85 kg; 1 mg/kg × 85 kg \= 85 mg; 85 mg ÷ 100 mg × 1 mL \= 0.85 mL
+}
+
+::weight-based-13::Ordered\: acetaminophen 15 mg/kg IV for a child who weighs 12 kg. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#18:0
+####18 mL. 15 mg/kg × 12 kg \= 180 mg; 180 mg ÷ 10 mg × 1 mL \= 18 mL
+}
+
+::weight-based-14::Ordered\: gentamicin 2.5 mg/kg IV every 8 hours for a child who weighs 14 kg. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#3.5:0
+####3.5 mL. 2.5 mg/kg × 14 kg \= 35 mg; 35 mg ÷ 10 mg × 1 mL \= 3.5 mL
+}
+
+::weight-based-15::Ordered\: famotidine 0.25 mg/kg IV every 12 hours for a child who weighs 30 kg. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.75:0
+####0.75 mL. 0.25 mg/kg × 30 kg \= 7.5 mg; 7.5 mg ÷ 10 mg × 1 mL \= 0.75 mL
+}
+
+::weight-based-16::Ordered\: ondansetron 0.15 mg/kg IV for a child who weighs 44 lb. On hand\: a vial labeled 2 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#1.5:0
+####1.5 mL. 2.2 lb \= 1 kg, so 44 ÷ 2.2 \= 20 kg; 0.15 mg/kg × 20 kg \= 3 mg; 3 mg ÷ 2 mg × 1 mL \= 1.5 mL
+}
+
+::weight-based-17::Ordered\: vancomycin 10 mg/kg IV every 6 hours for a child who weighs 55 lb. How many mg do you give? Write the number only (mg).{
+#250:0
+####250 mg. 2.2 lb \= 1 kg, so 55 ÷ 2.2 \= 25 kg; 10 mg/kg × 25 kg \= 250 mg
+}
+
+::weight-based-18::Ordered\: ceftriaxone 75 mg/kg/day IV in 2 equal doses for a child who weighs 16 kg. How many mg do you give for each dose? Write the number only (mg).{
+#600:0
+####600 mg. 75 mg/kg × 16 kg \= 1,200 mg a day; 1,200 mg ÷ 2 doses \= 600 mg
+}
+
+::weight-based-19::Ordered\: ibuprofen suspension 5 mg/kg by mouth for a child who weighs 18 kg. On hand\: a bottle labeled 100 mg/5 mL. How many mL do you give? Write the number only (mL).{
+#4.5:0
+####4.5 mL. 5 mg/kg × 18 kg \= 90 mg; 90 mg ÷ 100 mg × 5 mL \= 4.5 mL
+}
+
+::weight-based-20::Ordered\: morphine 0.1 mg/kg IV for an adult who weighs 80 kg. On hand\: a vial labeled 4 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#2:0
+####2 mL. 0.1 mg/kg × 80 kg \= 8 mg; 8 mg ÷ 4 mg × 1 mL \= 2 mL
+}
+
+::weight-based-21::Ordered\: amoxicillin suspension 40 mg/kg/day by mouth in 3 equal doses for a child who weighs 18 kg. On hand\: a bottle labeled 200 mg/5 mL. How many mL do you give for each dose? Write the number only (mL).{
+#6:0
+####6 mL. 40 mg/kg × 18 kg \= 720 mg a day; 720 mg ÷ 3 doses \= 240 mg; 240 mg ÷ 200 mg × 5 mL \= 6 mL
+}
+
+::weight-based-22::Ordered\: gentamicin 3 mg/kg/day IV in 3 equal doses for an adult who weighs 176 lb. On hand\: a vial labeled 40 mg/mL. How many mL do you draw up for each dose? Write the number only (mL).{
+#2:0
+####2 mL. 2.2 lb \= 1 kg, so 176 ÷ 2.2 \= 80 kg; 3 mg/kg × 80 kg \= 240 mg a day; 240 mg ÷ 3 doses \= 80 mg; 80 mg ÷ 40 mg × 1 mL \= 2 mL
+}
+
+::weight-based-23::Ordered\: acetaminophen 12.5 mg/kg IV for a child who weighs 26 kg. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#32.5:0
+####32.5 mL. 12.5 mg/kg × 26 kg \= 325 mg; 325 mg ÷ 10 mg × 1 mL \= 32.5 mL
+}
+
+::weight-based-24::Ordered\: diphenhydramine 5 mg/kg/day IV in 4 equal doses for a child who weighs 20 kg. On hand\: a vial labeled 50 mg/mL. How many mL do you draw up for each dose? Write the number only (mL).{
+#0.5:0
+####0.5 mL. 5 mg/kg × 20 kg \= 100 mg a day; 100 mg ÷ 4 doses \= 25 mg; 25 mg ÷ 50 mg × 1 mL \= 0.5 mL
+}

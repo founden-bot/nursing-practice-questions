@@ -1,0 +1,1898 @@
+{
+ "title": "216 dosage calculation practice problems with answers",
+ "source": "https://nursingjobs.now/dosage-calculation-practice",
+ "license": "CC BY 4.0",
+ "notes": "For practice only. For a real patient, follow the order, the drug's current label and your facility's policy.",
+ "questions": [
+  {
+   "id": "conversions-1",
+   "problem": "Change 0.125 mg to micrograms (mcg).",
+   "answer": "125 mcg",
+   "steps": [
+    "1 mg = 1,000 mcg, so 0.125 × 1,000 = 125 mcg"
+   ]
+  },
+  {
+   "id": "conversions-2",
+   "problem": "Change 2.5 g to milligrams (mg).",
+   "answer": "2,500 mg",
+   "steps": [
+    "1 g = 1,000 mg, so 2.5 × 1,000 = 2,500 mg"
+   ]
+  },
+  {
+   "id": "conversions-3",
+   "problem": "A patient weighs 88 lb. What is that in kilograms (kg)?",
+   "answer": "40 kg",
+   "steps": [
+    "2.2 lb = 1 kg, so 88 ÷ 2.2 = 40 kg"
+   ]
+  },
+  {
+   "id": "conversions-4",
+   "problem": "Change 3 tsp to milliliters (mL).",
+   "answer": "15 mL",
+   "steps": [
+    "1 tsp = 5 mL, so 3 × 5 = 15 mL"
+   ]
+  },
+  {
+   "id": "conversions-5",
+   "problem": "Change 1,500 mcg to milligrams (mg).",
+   "answer": "1.5 mg",
+   "steps": [
+    "1,000 mcg = 1 mg, so 1,500 ÷ 1,000 = 1.5 mg"
+   ]
+  },
+  {
+   "id": "conversions-6",
+   "problem": "A patient drinks 2 oz of juice. How many mL do you record?",
+   "answer": "60 mL",
+   "steps": [
+    "1 oz = 30 mL, so 2 × 30 = 60 mL"
+   ]
+  },
+  {
+   "id": "conversions-7",
+   "problem": "Change 1.2 L to milliliters (mL).",
+   "answer": "1,200 mL",
+   "steps": [
+    "1 L = 1,000 mL, so 1.2 × 1,000 = 1,200 mL"
+   ]
+  },
+  {
+   "id": "conversions-8",
+   "problem": "Change 750 mg to grams (g).",
+   "answer": "0.75 g",
+   "steps": [
+    "1,000 mg = 1 g, so 750 ÷ 1,000 = 0.75 g"
+   ]
+  },
+  {
+   "id": "conversions-9",
+   "problem": "Change 0.05 mg to micrograms (mcg).",
+   "answer": "50 mcg",
+   "steps": [
+    "1 mg = 1,000 mcg, so 0.05 × 1,000 = 50 mcg"
+   ]
+  },
+  {
+   "id": "conversions-10",
+   "problem": "Change 2 tbsp to milliliters (mL).",
+   "answer": "30 mL",
+   "steps": [
+    "1 tbsp = 15 mL, so 2 × 15 = 30 mL"
+   ]
+  },
+  {
+   "id": "conversions-11",
+   "problem": "A patient weighs 143 lb. What is that in kilograms (kg)?",
+   "answer": "65 kg",
+   "steps": [
+    "2.2 lb = 1 kg, so 143 ÷ 2.2 = 65 kg"
+   ]
+  },
+  {
+   "id": "conversions-12",
+   "problem": "Change 250 mL to liters (L).",
+   "answer": "0.25 L",
+   "steps": [
+    "1,000 mL = 1 L, so 250 ÷ 1,000 = 0.25 L"
+   ]
+  },
+  {
+   "id": "conversions-13",
+   "problem": "Change 0.4 g to milligrams (mg).",
+   "answer": "400 mg",
+   "steps": [
+    "1 g = 1,000 mg, so 0.4 × 1,000 = 400 mg"
+   ]
+  },
+  {
+   "id": "conversions-14",
+   "problem": "A patient drinks 8 oz of water. How many mL do you record?",
+   "answer": "240 mL",
+   "steps": [
+    "1 oz = 30 mL, so 8 × 30 = 240 mL"
+   ]
+  },
+  {
+   "id": "conversions-15",
+   "problem": "Change 88 mcg to milligrams (mg).",
+   "answer": "0.088 mg",
+   "steps": [
+    "1,000 mcg = 1 mg, so 88 ÷ 1,000 = 0.088 mg"
+   ]
+  },
+  {
+   "id": "conversions-16",
+   "problem": "A newborn weighs 3.4 kg. What is that in grams (g)?",
+   "answer": "3,400 g",
+   "steps": [
+    "1 kg = 1,000 g, so 3.4 × 1,000 = 3,400 g"
+   ]
+  },
+  {
+   "id": "conversions-17",
+   "problem": "A child weighs 12 kg. The parents ask for the weight in pounds (lb). What do you tell them?",
+   "answer": "26.4 lb",
+   "steps": [
+    "1 kg = 2.2 lb, so 12 × 2.2 = 26.4 lb"
+   ]
+  },
+  {
+   "id": "conversions-18",
+   "problem": "Change 112 mcg to milligrams (mg).",
+   "answer": "0.112 mg",
+   "steps": [
+    "1,000 mcg = 1 mg, so 112 ÷ 1,000 = 0.112 mg"
+   ]
+  },
+  {
+   "id": "conversions-19",
+   "problem": "Change 1.5 tsp to milliliters (mL).",
+   "answer": "7.5 mL",
+   "steps": [
+    "1 tsp = 5 mL, so 1.5 × 5 = 7.5 mL"
+   ]
+  },
+  {
+   "id": "conversions-20",
+   "problem": "Change 4,500 mL to liters (L).",
+   "answer": "4.5 L",
+   "steps": [
+    "1,000 mL = 1 L, so 4,500 ÷ 1,000 = 4.5 L"
+   ]
+  },
+  {
+   "id": "conversions-21",
+   "problem": "Change 0.6 mg to micrograms (mcg).",
+   "answer": "600 mcg",
+   "steps": [
+    "1 mg = 1,000 mcg, so 0.6 × 1,000 = 600 mcg"
+   ]
+  },
+  {
+   "id": "conversions-22",
+   "problem": "A patient weighs 165 lb. What is that in kilograms (kg)?",
+   "answer": "75 kg",
+   "steps": [
+    "2.2 lb = 1 kg, so 165 ÷ 2.2 = 75 kg"
+   ]
+  },
+  {
+   "id": "conversions-23",
+   "problem": "Change 45 mL to tablespoons (tbsp).",
+   "answer": "3 tbsp",
+   "steps": [
+    "15 mL = 1 tbsp, so 45 ÷ 15 = 3 tbsp"
+   ]
+  },
+  {
+   "id": "conversions-24",
+   "problem": "An infusion runs for 90 minutes. How many hours is that?",
+   "answer": "1.5 h",
+   "steps": [
+    "60 min = 1 h, so 90 ÷ 60 = 1.5 h"
+   ]
+  },
+  {
+   "id": "tablets-1",
+   "problem": "Ordered: furosemide 40 mg by mouth once a day. On hand: 20 mg tablets. How many tablets do you give for each dose?",
+   "answer": "2 tablets",
+   "steps": [
+    "40 mg ÷ 20 mg per tablet = 2 tablets"
+   ]
+  },
+  {
+   "id": "tablets-2",
+   "problem": "Ordered: metoprolol tartrate 50 mg by mouth twice a day. On hand: 25 mg tablets. How many tablets do you give for each dose?",
+   "answer": "2 tablets",
+   "steps": [
+    "50 mg ÷ 25 mg per tablet = 2 tablets"
+   ]
+  },
+  {
+   "id": "tablets-3",
+   "problem": "Ordered: levothyroxine 0.1 mg by mouth once a day. On hand: 50 mcg tablets. How many tablets do you give for each dose?",
+   "answer": "2 tablets",
+   "steps": [
+    "1 mg = 1,000 mcg, so 0.1 × 1,000 = 100 mcg",
+    "100 mcg ÷ 50 mcg per tablet = 2 tablets"
+   ]
+  },
+  {
+   "id": "tablets-4",
+   "problem": "Ordered: warfarin 7.5 mg by mouth once a day. On hand: 5 mg scored tablets. How many tablets do you give for each dose?",
+   "answer": "1.5 tablets",
+   "steps": [
+    "7.5 mg ÷ 5 mg per tablet = 1.5 tablets"
+   ]
+  },
+  {
+   "id": "tablets-5",
+   "problem": "Ordered: gabapentin 600 mg by mouth three times a day. On hand: 300 mg capsules. How many capsules do you give for each dose?",
+   "answer": "2 capsules",
+   "steps": [
+    "600 mg ÷ 300 mg per capsule = 2 capsules"
+   ]
+  },
+  {
+   "id": "tablets-6",
+   "problem": "Ordered: prednisone 30 mg by mouth once a day. On hand: 10 mg tablets. How many tablets do you give for each dose?",
+   "answer": "3 tablets",
+   "steps": [
+    "30 mg ÷ 10 mg per tablet = 3 tablets"
+   ]
+  },
+  {
+   "id": "tablets-7",
+   "problem": "Ordered: digoxin 0.125 mg by mouth once a day. On hand: 250 mcg scored tablets. How many tablets do you give for each dose?",
+   "answer": "0.5 tablet",
+   "steps": [
+    "1 mg = 1,000 mcg, so 0.125 × 1,000 = 125 mcg",
+    "125 mcg ÷ 250 mcg per tablet = 0.5 tablets"
+   ]
+  },
+  {
+   "id": "tablets-8",
+   "problem": "Ordered: lisinopril 20 mg by mouth once a day. On hand: 10 mg tablets. How many tablets do you give for each dose?",
+   "answer": "2 tablets",
+   "steps": [
+    "20 mg ÷ 10 mg per tablet = 2 tablets"
+   ]
+  },
+  {
+   "id": "tablets-9",
+   "problem": "Ordered: furosemide 80 mg by mouth once a day. On hand: 40 mg tablets. How many tablets do you give for each dose?",
+   "answer": "2 tablets",
+   "steps": [
+    "80 mg ÷ 40 mg per tablet = 2 tablets"
+   ]
+  },
+  {
+   "id": "tablets-10",
+   "problem": "Ordered: levothyroxine 0.075 mg by mouth once a day. On hand: 25 mcg tablets. How many tablets do you give for each dose?",
+   "answer": "3 tablets",
+   "steps": [
+    "1 mg = 1,000 mcg, so 0.075 × 1,000 = 75 mcg",
+    "75 mcg ÷ 25 mcg per tablet = 3 tablets"
+   ]
+  },
+  {
+   "id": "tablets-11",
+   "problem": "Ordered: warfarin 2.5 mg by mouth once a day. On hand: 5 mg scored tablets. How many tablets do you give for each dose?",
+   "answer": "0.5 tablet",
+   "steps": [
+    "2.5 mg ÷ 5 mg per tablet = 0.5 tablets"
+   ]
+  },
+  {
+   "id": "tablets-12",
+   "problem": "Ordered: prednisone 15 mg by mouth once a day. On hand: 5 mg tablets. How many tablets do you give for each dose?",
+   "answer": "3 tablets",
+   "steps": [
+    "15 mg ÷ 5 mg per tablet = 3 tablets"
+   ]
+  },
+  {
+   "id": "tablets-13",
+   "problem": "Ordered: potassium chloride extended-release 20 mEq by mouth once a day. On hand: 10 mEq tablets. How many tablets do you give for each dose?",
+   "answer": "2 tablets",
+   "steps": [
+    "20 mEq ÷ 10 mEq per tablet = 2 tablets"
+   ]
+  },
+  {
+   "id": "tablets-14",
+   "problem": "Ordered: metoprolol tartrate 100 mg by mouth twice a day. On hand: 50 mg tablets. How many tablets do you give in a whole day?",
+   "answer": "4 tablets",
+   "steps": [
+    "100 mg ÷ 50 mg per tablet = 2 tablets",
+    "2 × 2 doses = 4 tablets"
+   ]
+  },
+  {
+   "id": "tablets-15",
+   "problem": "Ordered: digoxin 0.25 mg by mouth once a day. On hand: 125 mcg tablets. How many tablets do you give for each dose?",
+   "answer": "2 tablets",
+   "steps": [
+    "1 mg = 1,000 mcg, so 0.25 × 1,000 = 250 mcg",
+    "250 mcg ÷ 125 mcg per tablet = 2 tablets"
+   ]
+  },
+  {
+   "id": "tablets-16",
+   "problem": "Ordered: gabapentin 300 mg by mouth three times a day. On hand: 100 mg capsules. How many capsules do you give for each dose?",
+   "answer": "3 capsules",
+   "steps": [
+    "300 mg ÷ 100 mg per capsule = 3 capsules"
+   ]
+  },
+  {
+   "id": "tablets-17",
+   "problem": "Ordered: lisinopril 40 mg by mouth once a day. On hand: 20 mg tablets. How many tablets do you give for each dose?",
+   "answer": "2 tablets",
+   "steps": [
+    "40 mg ÷ 20 mg per tablet = 2 tablets"
+   ]
+  },
+  {
+   "id": "tablets-18",
+   "problem": "Ordered: levothyroxine 0.15 mg by mouth once a day. On hand: 75 mcg tablets. How many tablets do you give for each dose?",
+   "answer": "2 tablets",
+   "steps": [
+    "1 mg = 1,000 mcg, so 0.15 × 1,000 = 150 mcg",
+    "150 mcg ÷ 75 mcg per tablet = 2 tablets"
+   ]
+  },
+  {
+   "id": "tablets-19",
+   "problem": "Ordered: warfarin 3 mg by mouth once a day. On hand: 2 mg scored tablets. How many tablets do you give for each dose?",
+   "answer": "1.5 tablets",
+   "steps": [
+    "3 mg ÷ 2 mg per tablet = 1.5 tablets"
+   ]
+  },
+  {
+   "id": "tablets-20",
+   "problem": "Ordered: furosemide 20 mg by mouth once a day. On hand: 40 mg scored tablets. How many tablets do you give for each dose?",
+   "answer": "0.5 tablet",
+   "steps": [
+    "20 mg ÷ 40 mg per tablet = 0.5 tablets"
+   ]
+  },
+  {
+   "id": "tablets-21",
+   "problem": "Ordered: prednisone 60 mg by mouth once a day. On hand: 20 mg tablets. How many tablets do you give for each dose?",
+   "answer": "3 tablets",
+   "steps": [
+    "60 mg ÷ 20 mg per tablet = 3 tablets"
+   ]
+  },
+  {
+   "id": "tablets-22",
+   "problem": "Ordered: metoprolol tartrate 75 mg by mouth twice a day. On hand: 50 mg scored tablets. How many tablets do you give for each dose?",
+   "answer": "1.5 tablets",
+   "steps": [
+    "75 mg ÷ 50 mg per tablet = 1.5 tablets"
+   ]
+  },
+  {
+   "id": "tablets-23",
+   "problem": "Ordered: gabapentin 600 mg by mouth three times a day. On hand: 300 mg capsules. How many capsules do you give in a whole day?",
+   "answer": "6 capsules",
+   "steps": [
+    "600 mg ÷ 300 mg per capsule = 2 capsules",
+    "2 × 3 doses = 6 capsules"
+   ]
+  },
+  {
+   "id": "tablets-24",
+   "problem": "Ordered: levothyroxine 0.2 mg by mouth once a day. On hand: 100 mcg tablets. How many tablets do you give for each dose?",
+   "answer": "2 tablets",
+   "steps": [
+    "1 mg = 1,000 mcg, so 0.2 × 1,000 = 200 mcg",
+    "200 mcg ÷ 100 mcg per tablet = 2 tablets"
+   ]
+  },
+  {
+   "id": "liquids-1",
+   "problem": "Ordered: furosemide 40 mg IV. On hand: a vial labeled 10 mg/mL. How many mL do you draw up?",
+   "answer": "4 mL",
+   "steps": [
+    "40 mg ÷ 10 mg × 1 mL = 4 mL"
+   ]
+  },
+  {
+   "id": "liquids-2",
+   "problem": "Ordered: heparin 5,000 units under the skin. On hand: a vial labeled 10,000 units/mL. How many mL do you draw up?",
+   "answer": "0.5 mL",
+   "steps": [
+    "5,000 units ÷ 10,000 units × 1 mL = 0.5 mL"
+   ]
+  },
+  {
+   "id": "liquids-3",
+   "problem": "Ordered: amoxicillin suspension 500 mg by mouth. On hand: a bottle labeled 200 mg/5 mL. How many mL do you give?",
+   "answer": "12.5 mL",
+   "steps": [
+    "500 mg ÷ 200 mg × 5 mL = 12.5 mL"
+   ]
+  },
+  {
+   "id": "liquids-4",
+   "problem": "Ordered: ondansetron 4 mg IV. On hand: a vial labeled 2 mg/mL. How many mL do you draw up?",
+   "answer": "2 mL",
+   "steps": [
+    "4 mg ÷ 2 mg × 1 mL = 2 mL"
+   ]
+  },
+  {
+   "id": "liquids-5",
+   "problem": "Ordered: morphine 6 mg IV. On hand: a vial labeled 10 mg/mL. How many mL do you draw up?",
+   "answer": "0.6 mL",
+   "steps": [
+    "6 mg ÷ 10 mg × 1 mL = 0.6 mL"
+   ]
+  },
+  {
+   "id": "liquids-6",
+   "problem": "Ordered: potassium chloride oral solution 30 mEq by mouth. On hand: a bottle labeled 20 mEq/15 mL. How many mL do you give?",
+   "answer": "22.5 mL",
+   "steps": [
+    "30 mEq ÷ 20 mEq × 15 mL = 22.5 mL"
+   ]
+  },
+  {
+   "id": "liquids-7",
+   "problem": "Ordered: diphenhydramine 25 mg IV. On hand: a vial labeled 50 mg/mL. How many mL do you draw up?",
+   "answer": "0.5 mL",
+   "steps": [
+    "25 mg ÷ 50 mg × 1 mL = 0.5 mL"
+   ]
+  },
+  {
+   "id": "liquids-8",
+   "problem": "Ordered: digoxin 0.125 mg IV. On hand: a vial labeled 250 mcg/mL. How many mL do you draw up?",
+   "answer": "0.5 mL",
+   "steps": [
+    "1 mg = 1,000 mcg, so 0.125 × 1,000 = 125 mcg",
+    "125 mcg ÷ 250 mcg × 1 mL = 0.5 mL"
+   ]
+  },
+  {
+   "id": "liquids-9",
+   "problem": "Ordered: famotidine 20 mg IV. On hand: a vial labeled 10 mg/mL. How many mL do you draw up?",
+   "answer": "2 mL",
+   "steps": [
+    "20 mg ÷ 10 mg × 1 mL = 2 mL"
+   ]
+  },
+  {
+   "id": "liquids-10",
+   "problem": "Ordered: naloxone 0.8 mg IV. On hand: a vial labeled 0.4 mg/mL. How many mL do you draw up?",
+   "answer": "2 mL",
+   "steps": [
+    "0.8 mg ÷ 0.4 mg × 1 mL = 2 mL"
+   ]
+  },
+  {
+   "id": "liquids-11",
+   "problem": "Ordered: furosemide 25 mg IV. On hand: a vial labeled 10 mg/mL. How many mL do you draw up?",
+   "answer": "2.5 mL",
+   "steps": [
+    "25 mg ÷ 10 mg × 1 mL = 2.5 mL"
+   ]
+  },
+  {
+   "id": "liquids-12",
+   "problem": "Ordered: lorazepam 3 mg IM. On hand: a vial labeled 4 mg/mL. How many mL do you draw up?",
+   "answer": "0.75 mL",
+   "steps": [
+    "3 mg ÷ 4 mg × 1 mL = 0.75 mL"
+   ]
+  },
+  {
+   "id": "liquids-13",
+   "problem": "Ordered: amoxicillin suspension 875 mg by mouth. On hand: a bottle labeled 400 mg/5 mL. How many mL do you give? Round to the nearest tenth.",
+   "answer": "10.9 mL",
+   "steps": [
+    "875 mg ÷ 400 mg × 5 mL = 10.9375, which rounds to 10.9 mL"
+   ]
+  },
+  {
+   "id": "liquids-14",
+   "problem": "Ordered: ketorolac 15 mg IV. On hand: a vial labeled 30 mg/mL. How many mL do you draw up?",
+   "answer": "0.5 mL",
+   "steps": [
+    "15 mg ÷ 30 mg × 1 mL = 0.5 mL"
+   ]
+  },
+  {
+   "id": "liquids-15",
+   "problem": "Ordered: morphine 3 mg IV. On hand: a vial labeled 4 mg/mL. How many mL do you draw up?",
+   "answer": "0.75 mL",
+   "steps": [
+    "3 mg ÷ 4 mg × 1 mL = 0.75 mL"
+   ]
+  },
+  {
+   "id": "liquids-16",
+   "problem": "Ordered: potassium chloride oral solution 10 mEq by mouth. On hand: a bottle labeled 20 mEq/15 mL. How many mL do you give?",
+   "answer": "7.5 mL",
+   "steps": [
+    "10 mEq ÷ 20 mEq × 15 mL = 7.5 mL"
+   ]
+  },
+  {
+   "id": "liquids-17",
+   "problem": "Ordered: furosemide 20 mg IV. On hand: a vial labeled 10 mg/mL. How many mL do you draw up?",
+   "answer": "2 mL",
+   "steps": [
+    "20 mg ÷ 10 mg × 1 mL = 2 mL"
+   ]
+  },
+  {
+   "id": "liquids-18",
+   "problem": "Ordered: naloxone 2 mg IV. On hand: a vial labeled 0.4 mg/mL. How many mL do you draw up?",
+   "answer": "5 mL",
+   "steps": [
+    "2 mg ÷ 0.4 mg × 1 mL = 5 mL"
+   ]
+  },
+  {
+   "id": "liquids-19",
+   "problem": "Ordered: diphenhydramine 10 mg IV. On hand: a vial labeled 50 mg/mL. How many mL do you draw up?",
+   "answer": "0.2 mL",
+   "steps": [
+    "10 mg ÷ 50 mg × 1 mL = 0.2 mL"
+   ]
+  },
+  {
+   "id": "liquids-20",
+   "problem": "Ordered: amoxicillin suspension 250 mg by mouth. On hand: a bottle labeled 400 mg/5 mL. How many mL do you give? Round to the nearest tenth.",
+   "answer": "3.1 mL",
+   "steps": [
+    "250 mg ÷ 400 mg × 5 mL = 3.125, which rounds to 3.1 mL"
+   ]
+  },
+  {
+   "id": "liquids-21",
+   "problem": "Ordered: morphine 5 mg IV. On hand: a vial labeled 8 mg/mL. How many mL do you draw up? Round to the nearest hundredth.",
+   "answer": "0.63 mL",
+   "steps": [
+    "5 mg ÷ 8 mg × 1 mL = 0.625, which rounds to 0.63 mL"
+   ]
+  },
+  {
+   "id": "liquids-22",
+   "problem": "Ordered: digoxin 0.2 mg IV. On hand: a vial labeled 250 mcg/mL. How many mL do you draw up?",
+   "answer": "0.8 mL",
+   "steps": [
+    "1 mg = 1,000 mcg, so 0.2 × 1,000 = 200 mcg",
+    "200 mcg ÷ 250 mcg × 1 mL = 0.8 mL"
+   ]
+  },
+  {
+   "id": "liquids-23",
+   "problem": "Ordered: lorazepam 2 mg IV. On hand: a vial labeled 4 mg/mL. How many mL do you draw up?",
+   "answer": "0.5 mL",
+   "steps": [
+    "2 mg ÷ 4 mg × 1 mL = 0.5 mL"
+   ]
+  },
+  {
+   "id": "liquids-24",
+   "problem": "Ordered: acetaminophen 650 mg IV. On hand: a vial labeled 10 mg/mL. How many mL do you draw up?",
+   "answer": "65 mL",
+   "steps": [
+    "650 mg ÷ 10 mg × 1 mL = 65 mL"
+   ]
+  },
+  {
+   "id": "weight-based-1",
+   "problem": "Ordered: ondansetron 0.1 mg/kg IV for a child who weighs 22 kg. How many mg do you give?",
+   "answer": "2.2 mg",
+   "steps": [
+    "0.1 mg/kg × 22 kg = 2.2 mg"
+   ]
+  },
+  {
+   "id": "weight-based-2",
+   "problem": "Ordered: acetaminophen 15 mg/kg IV for a child who weighs 44 lb. How many mg do you give?",
+   "answer": "300 mg",
+   "steps": [
+    "2.2 lb = 1 kg, so 44 ÷ 2.2 = 20 kg",
+    "15 mg/kg × 20 kg = 300 mg"
+   ]
+  },
+  {
+   "id": "weight-based-3",
+   "problem": "Ordered: enoxaparin 1 mg/kg under the skin for an adult who weighs 75 kg. On hand: a syringe labeled 100 mg/mL. How many mL do you give?",
+   "answer": "0.75 mL",
+   "steps": [
+    "1 mg/kg × 75 kg = 75 mg",
+    "75 mg ÷ 100 mg × 1 mL = 0.75 mL"
+   ]
+  },
+  {
+   "id": "weight-based-4",
+   "problem": "Ordered: amoxicillin suspension 25 mg/kg/day by mouth in 2 equal doses for a child who weighs 16 kg. On hand: a bottle labeled 200 mg/5 mL. How many mL do you give for each dose?",
+   "answer": "5 mL",
+   "steps": [
+    "25 mg/kg × 16 kg = 400 mg a day",
+    "400 mg ÷ 2 doses = 200 mg",
+    "200 mg ÷ 200 mg × 5 mL = 5 mL"
+   ]
+  },
+  {
+   "id": "weight-based-5",
+   "problem": "Ordered: gentamicin 3 mg/kg/day IV in 3 equal doses for an adult who weighs 60 kg. How many mg do you give for each dose?",
+   "answer": "60 mg",
+   "steps": [
+    "3 mg/kg × 60 kg = 180 mg a day",
+    "180 mg ÷ 3 doses = 60 mg"
+   ]
+  },
+  {
+   "id": "weight-based-6",
+   "problem": "Ordered: morphine 0.1 mg/kg IV for an adult who weighs 154 lb. How many mg do you give?",
+   "answer": "7 mg",
+   "steps": [
+    "2.2 lb = 1 kg, so 154 ÷ 2.2 = 70 kg",
+    "0.1 mg/kg × 70 kg = 7 mg"
+   ]
+  },
+  {
+   "id": "weight-based-7",
+   "problem": "Ordered: vancomycin 10 mg/kg IV every 6 hours for a child who weighs 18 kg. How many mg do you give?",
+   "answer": "180 mg",
+   "steps": [
+    "10 mg/kg × 18 kg = 180 mg"
+   ]
+  },
+  {
+   "id": "weight-based-8",
+   "problem": "Ordered: ibuprofen suspension 10 mg/kg by mouth for a child who weighs 33 lb. On hand: a bottle labeled 100 mg/5 mL. How many mL do you give?",
+   "answer": "7.5 mL",
+   "steps": [
+    "2.2 lb = 1 kg, so 33 ÷ 2.2 = 15 kg",
+    "10 mg/kg × 15 kg = 150 mg",
+    "150 mg ÷ 100 mg × 5 mL = 7.5 mL"
+   ]
+  },
+  {
+   "id": "weight-based-9",
+   "problem": "Ordered: ceftriaxone 50 mg/kg IV once a day for a child who weighs 24 kg. How many mg do you give?",
+   "answer": "1,200 mg",
+   "steps": [
+    "50 mg/kg × 24 kg = 1,200 mg"
+   ]
+  },
+  {
+   "id": "weight-based-10",
+   "problem": "Ordered: furosemide 1 mg/kg IV for a child who weighs 12 kg. On hand: a vial labeled 10 mg/mL. How many mL do you draw up?",
+   "answer": "1.2 mL",
+   "steps": [
+    "1 mg/kg × 12 kg = 12 mg",
+    "12 mg ÷ 10 mg × 1 mL = 1.2 mL"
+   ]
+  },
+  {
+   "id": "weight-based-11",
+   "problem": "Ordered: amoxicillin suspension 45 mg/kg/day by mouth in 2 equal doses for a child who weighs 16 kg. On hand: a bottle labeled 400 mg/5 mL. How many mL do you give for each dose?",
+   "answer": "4.5 mL",
+   "steps": [
+    "45 mg/kg × 16 kg = 720 mg a day",
+    "720 mg ÷ 2 doses = 360 mg",
+    "360 mg ÷ 400 mg × 5 mL = 4.5 mL"
+   ]
+  },
+  {
+   "id": "weight-based-12",
+   "problem": "Ordered: enoxaparin 1 mg/kg under the skin for an adult who weighs 187 lb. On hand: a syringe labeled 100 mg/mL. How many mL do you give?",
+   "answer": "0.85 mL",
+   "steps": [
+    "2.2 lb = 1 kg, so 187 ÷ 2.2 = 85 kg",
+    "1 mg/kg × 85 kg = 85 mg",
+    "85 mg ÷ 100 mg × 1 mL = 0.85 mL"
+   ]
+  },
+  {
+   "id": "weight-based-13",
+   "problem": "Ordered: acetaminophen 15 mg/kg IV for a child who weighs 12 kg. On hand: a vial labeled 10 mg/mL. How many mL do you draw up?",
+   "answer": "18 mL",
+   "steps": [
+    "15 mg/kg × 12 kg = 180 mg",
+    "180 mg ÷ 10 mg × 1 mL = 18 mL"
+   ]
+  },
+  {
+   "id": "weight-based-14",
+   "problem": "Ordered: gentamicin 2.5 mg/kg IV every 8 hours for a child who weighs 14 kg. On hand: a vial labeled 10 mg/mL. How many mL do you draw up?",
+   "answer": "3.5 mL",
+   "steps": [
+    "2.5 mg/kg × 14 kg = 35 mg",
+    "35 mg ÷ 10 mg × 1 mL = 3.5 mL"
+   ]
+  },
+  {
+   "id": "weight-based-15",
+   "problem": "Ordered: famotidine 0.25 mg/kg IV every 12 hours for a child who weighs 30 kg. On hand: a vial labeled 10 mg/mL. How many mL do you draw up?",
+   "answer": "0.75 mL",
+   "steps": [
+    "0.25 mg/kg × 30 kg = 7.5 mg",
+    "7.5 mg ÷ 10 mg × 1 mL = 0.75 mL"
+   ]
+  },
+  {
+   "id": "weight-based-16",
+   "problem": "Ordered: ondansetron 0.15 mg/kg IV for a child who weighs 44 lb. On hand: a vial labeled 2 mg/mL. How many mL do you draw up?",
+   "answer": "1.5 mL",
+   "steps": [
+    "2.2 lb = 1 kg, so 44 ÷ 2.2 = 20 kg",
+    "0.15 mg/kg × 20 kg = 3 mg",
+    "3 mg ÷ 2 mg × 1 mL = 1.5 mL"
+   ]
+  },
+  {
+   "id": "weight-based-17",
+   "problem": "Ordered: vancomycin 10 mg/kg IV every 6 hours for a child who weighs 55 lb. How many mg do you give?",
+   "answer": "250 mg",
+   "steps": [
+    "2.2 lb = 1 kg, so 55 ÷ 2.2 = 25 kg",
+    "10 mg/kg × 25 kg = 250 mg"
+   ]
+  },
+  {
+   "id": "weight-based-18",
+   "problem": "Ordered: ceftriaxone 75 mg/kg/day IV in 2 equal doses for a child who weighs 16 kg. How many mg do you give for each dose?",
+   "answer": "600 mg",
+   "steps": [
+    "75 mg/kg × 16 kg = 1,200 mg a day",
+    "1,200 mg ÷ 2 doses = 600 mg"
+   ]
+  },
+  {
+   "id": "weight-based-19",
+   "problem": "Ordered: ibuprofen suspension 5 mg/kg by mouth for a child who weighs 18 kg. On hand: a bottle labeled 100 mg/5 mL. How many mL do you give?",
+   "answer": "4.5 mL",
+   "steps": [
+    "5 mg/kg × 18 kg = 90 mg",
+    "90 mg ÷ 100 mg × 5 mL = 4.5 mL"
+   ]
+  },
+  {
+   "id": "weight-based-20",
+   "problem": "Ordered: morphine 0.1 mg/kg IV for an adult who weighs 80 kg. On hand: a vial labeled 4 mg/mL. How many mL do you draw up?",
+   "answer": "2 mL",
+   "steps": [
+    "0.1 mg/kg × 80 kg = 8 mg",
+    "8 mg ÷ 4 mg × 1 mL = 2 mL"
+   ]
+  },
+  {
+   "id": "weight-based-21",
+   "problem": "Ordered: amoxicillin suspension 40 mg/kg/day by mouth in 3 equal doses for a child who weighs 18 kg. On hand: a bottle labeled 200 mg/5 mL. How many mL do you give for each dose?",
+   "answer": "6 mL",
+   "steps": [
+    "40 mg/kg × 18 kg = 720 mg a day",
+    "720 mg ÷ 3 doses = 240 mg",
+    "240 mg ÷ 200 mg × 5 mL = 6 mL"
+   ]
+  },
+  {
+   "id": "weight-based-22",
+   "problem": "Ordered: gentamicin 3 mg/kg/day IV in 3 equal doses for an adult who weighs 176 lb. On hand: a vial labeled 40 mg/mL. How many mL do you draw up for each dose?",
+   "answer": "2 mL",
+   "steps": [
+    "2.2 lb = 1 kg, so 176 ÷ 2.2 = 80 kg",
+    "3 mg/kg × 80 kg = 240 mg a day",
+    "240 mg ÷ 3 doses = 80 mg",
+    "80 mg ÷ 40 mg × 1 mL = 2 mL"
+   ]
+  },
+  {
+   "id": "weight-based-23",
+   "problem": "Ordered: acetaminophen 12.5 mg/kg IV for a child who weighs 26 kg. On hand: a vial labeled 10 mg/mL. How many mL do you draw up?",
+   "answer": "32.5 mL",
+   "steps": [
+    "12.5 mg/kg × 26 kg = 325 mg",
+    "325 mg ÷ 10 mg × 1 mL = 32.5 mL"
+   ]
+  },
+  {
+   "id": "weight-based-24",
+   "problem": "Ordered: diphenhydramine 5 mg/kg/day IV in 4 equal doses for a child who weighs 20 kg. On hand: a vial labeled 50 mg/mL. How many mL do you draw up for each dose?",
+   "answer": "0.5 mL",
+   "steps": [
+    "5 mg/kg × 20 kg = 100 mg a day",
+    "100 mg ÷ 4 doses = 25 mg",
+    "25 mg ÷ 50 mg × 1 mL = 0.5 mL"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-1",
+   "problem": "Ordered: 1,000 mL of 0.9% sodium chloride IV over 8 hours by pump. What rate do you set, in mL/h?",
+   "answer": "125 mL/h",
+   "steps": [
+    "1,000 mL ÷ 8 h = 125 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-2",
+   "problem": "Ordered: cefazolin 1 g in 50 mL IV over 30 minutes by pump. What rate do you set, in mL/h?",
+   "answer": "100 mL/h",
+   "steps": [
+    "50 mL ÷ 30 min × 60 min/h = 100 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-3",
+   "problem": "Ordered: 1,000 mL of lactated Ringer's IV over 12 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "83.3 mL/h",
+   "steps": [
+    "1,000 mL ÷ 12 h = 83.3333, which rounds to 83.3 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-4",
+   "problem": "Ordered: vancomycin 1 g in 250 mL IV over 90 minutes by pump. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "166.7 mL/h",
+   "steps": [
+    "250 mL ÷ 90 min × 60 min/h = 166.6667, which rounds to 166.7 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-5",
+   "problem": "Ordered: acetaminophen 1,000 mg in 100 mL IV over 15 minutes by pump. What rate do you set, in mL/h?",
+   "answer": "400 mL/h",
+   "steps": [
+    "100 mL ÷ 15 min × 60 min/h = 400 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-6",
+   "problem": "Ordered: 500 mL of 0.9% sodium chloride IV over 2.5 hours by pump. What rate do you set, in mL/h?",
+   "answer": "200 mL/h",
+   "steps": [
+    "500 mL ÷ 2.5 h = 200 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-7",
+   "problem": "Ordered: 1,000 mL of 5% dextrose in 0.45% sodium chloride IV over 16 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "62.5 mL/h",
+   "steps": [
+    "1,000 mL ÷ 16 h = 62.5 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-8",
+   "problem": "Ordered: a bolus of 250 mL of 0.9% sodium chloride IV over 30 minutes by pump. What rate do you set, in mL/h?",
+   "answer": "500 mL/h",
+   "steps": [
+    "250 mL ÷ 30 min × 60 min/h = 500 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-9",
+   "problem": "Ordered: 1,000 mL of lactated Ringer's IV over 10 hours by pump. What rate do you set, in mL/h?",
+   "answer": "100 mL/h",
+   "steps": [
+    "1,000 mL ÷ 10 h = 100 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-10",
+   "problem": "Ordered: cefazolin 2 g in 100 mL IV over 30 minutes by pump. What rate do you set, in mL/h?",
+   "answer": "200 mL/h",
+   "steps": [
+    "100 mL ÷ 30 min × 60 min/h = 200 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-11",
+   "problem": "Ordered: 750 mL of 0.9% sodium chloride IV over 6 hours by pump. What rate do you set, in mL/h?",
+   "answer": "125 mL/h",
+   "steps": [
+    "750 mL ÷ 6 h = 125 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-12",
+   "problem": "Ordered: levofloxacin 750 mg in 150 mL IV over 90 minutes by pump. What rate do you set, in mL/h?",
+   "answer": "100 mL/h",
+   "steps": [
+    "150 mL ÷ 90 min × 60 min/h = 100 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-13",
+   "problem": "Ordered: 1,000 mL of 0.9% sodium chloride IV over 24 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "41.7 mL/h",
+   "steps": [
+    "1,000 mL ÷ 24 h = 41.6667, which rounds to 41.7 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-14",
+   "problem": "Ordered: a bolus of 250 mL of lactated Ringer's IV over 20 minutes by pump. What rate do you set, in mL/h?",
+   "answer": "750 mL/h",
+   "steps": [
+    "250 mL ÷ 20 min × 60 min/h = 750 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-15",
+   "problem": "Ordered: one unit of red blood cells (350 mL) IV over 3 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "116.7 mL/h",
+   "steps": [
+    "350 mL ÷ 3 h = 116.6667, which rounds to 116.7 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-16",
+   "problem": "Ordered: 1,200 mL of lactated Ringer's IV over 16 hours by pump. What rate do you set, in mL/h?",
+   "answer": "75 mL/h",
+   "steps": [
+    "1,200 mL ÷ 16 h = 75 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-17",
+   "problem": "Ordered: 1,000 mL of 0.9% sodium chloride IV over 6 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "166.7 mL/h",
+   "steps": [
+    "1,000 mL ÷ 6 h = 166.6667, which rounds to 166.7 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-18",
+   "problem": "Ordered: cefazolin 3 g in 150 mL IV over 30 minutes by pump. What rate do you set, in mL/h?",
+   "answer": "300 mL/h",
+   "steps": [
+    "150 mL ÷ 30 min × 60 min/h = 300 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-19",
+   "problem": "Ordered: 2,000 mL of lactated Ringer's IV over 24 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "83.3 mL/h",
+   "steps": [
+    "2,000 mL ÷ 24 h = 83.3333, which rounds to 83.3 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-20",
+   "problem": "Ordered: vancomycin 1 g in 200 mL IV over 60 minutes by pump. What rate do you set, in mL/h?",
+   "answer": "200 mL/h",
+   "steps": [
+    "200 mL ÷ 60 min × 60 min/h = 200 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-21",
+   "problem": "Ordered: one unit of red blood cells (300 mL) IV over 4 hours by pump. What rate do you set, in mL/h?",
+   "answer": "75 mL/h",
+   "steps": [
+    "300 mL ÷ 4 h = 75 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-22",
+   "problem": "Ordered: metronidazole 500 mg in 100 mL IV over 1 hour by pump. What rate do you set, in mL/h?",
+   "answer": "100 mL/h",
+   "steps": [
+    "100 mL ÷ 1 h = 100 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-23",
+   "problem": "Ordered: 500 mL of 5% dextrose in water IV over 8 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "62.5 mL/h",
+   "steps": [
+    "500 mL ÷ 8 h = 62.5 mL/h"
+   ]
+  },
+  {
+   "id": "iv-flow-rates-24",
+   "problem": "Ordered: a bolus of 100 mL of 0.9% sodium chloride IV over 20 minutes by pump. What rate do you set, in mL/h?",
+   "answer": "300 mL/h",
+   "steps": [
+    "100 mL ÷ 20 min × 60 min/h = 300 mL/h"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-1",
+   "problem": "Ordered: 1,000 mL of 0.9% sodium chloride IV over 8 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "31 gtt/min",
+   "steps": [
+    "8 h × 60 = 480 min",
+    "1,000 mL × 15 gtt/mL ÷ 480 min = 31.25, which rounds to 31 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-2",
+   "problem": "Ordered: 500 mL of lactated Ringer's IV over 4 hours by gravity. The tubing gives 20 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "42 gtt/min",
+   "steps": [
+    "4 h × 60 = 240 min",
+    "500 mL × 20 gtt/mL ÷ 240 min = 41.6667, which rounds to 42 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-3",
+   "problem": "Ordered: 0.9% sodium chloride IV at 125 mL/h. There is no pump, and the tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "21 gtt/min",
+   "steps": [
+    "125 mL/h × 10 gtt/mL ÷ 60 min/h = 20.8333, which rounds to 21 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-4",
+   "problem": "Ordered: cefazolin 1 g in 50 mL IV over 30 minutes by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute?",
+   "answer": "25 gtt/min",
+   "steps": [
+    "50 mL × 15 gtt/mL ÷ 30 min = 25 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-5",
+   "problem": "Ordered: 5% dextrose in water IV at 50 mL/h. There is no pump, and the tubing gives 60 gtt/mL. How many drops do you count in a minute?",
+   "answer": "50 gtt/min",
+   "steps": [
+    "50 mL/h × 60 gtt/mL ÷ 60 min/h = 50 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-6",
+   "problem": "Ordered: 1,000 mL of 0.9% sodium chloride IV over 12 hours by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "14 gtt/min",
+   "steps": [
+    "12 h × 60 = 720 min",
+    "1,000 mL × 10 gtt/mL ÷ 720 min = 13.8889, which rounds to 14 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-7",
+   "problem": "Ordered: 250 mL of 0.9% sodium chloride IV over 90 minutes by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "28 gtt/min",
+   "steps": [
+    "250 mL × 10 gtt/mL ÷ 90 min = 27.7778, which rounds to 28 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-8",
+   "problem": "Ordered: lactated Ringer's IV at 80 mL/h. There is no pump, and the tubing gives 15 gtt/mL. How many drops do you count in a minute?",
+   "answer": "20 gtt/min",
+   "steps": [
+    "80 mL/h × 15 gtt/mL ÷ 60 min/h = 20 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-9",
+   "problem": "Ordered: 1,000 mL of lactated Ringer's IV over 10 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute?",
+   "answer": "25 gtt/min",
+   "steps": [
+    "10 h × 60 = 600 min",
+    "1,000 mL × 15 gtt/mL ÷ 600 min = 25 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-10",
+   "problem": "Ordered: 0.9% sodium chloride IV at 100 mL/h. There is no pump, and the tubing gives 20 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "33 gtt/min",
+   "steps": [
+    "100 mL/h × 20 gtt/mL ÷ 60 min/h = 33.3333, which rounds to 33 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-11",
+   "problem": "Ordered: vancomycin 1 g in 250 mL IV over 90 minutes by gravity. The tubing gives 20 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "56 gtt/min",
+   "steps": [
+    "250 mL × 20 gtt/mL ÷ 90 min = 55.5556, which rounds to 56 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-12",
+   "problem": "Ordered: 500 mL of 0.9% sodium chloride IV over 6 hours by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "14 gtt/min",
+   "steps": [
+    "6 h × 60 = 360 min",
+    "500 mL × 10 gtt/mL ÷ 360 min = 13.8889, which rounds to 14 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-13",
+   "problem": "Ordered: 5% dextrose in 0.45% sodium chloride IV at 35 mL/h. There is no pump, and the tubing gives 60 gtt/mL. How many drops do you count in a minute?",
+   "answer": "35 gtt/min",
+   "steps": [
+    "35 mL/h × 60 gtt/mL ÷ 60 min/h = 35 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-14",
+   "problem": "Ordered: 1,000 mL of lactated Ringer's IV over 6 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "42 gtt/min",
+   "steps": [
+    "6 h × 60 = 360 min",
+    "1,000 mL × 15 gtt/mL ÷ 360 min = 41.6667, which rounds to 42 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-15",
+   "problem": "Ordered: one unit of red blood cells (300 mL) IV over 3 hours by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "17 gtt/min",
+   "steps": [
+    "3 h × 60 = 180 min",
+    "300 mL × 10 gtt/mL ÷ 180 min = 16.6667, which rounds to 17 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-16",
+   "problem": "Ordered: 750 mL of 0.9% sodium chloride IV over 8 hours by gravity. The tubing gives 20 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "31 gtt/min",
+   "steps": [
+    "8 h × 60 = 480 min",
+    "750 mL × 20 gtt/mL ÷ 480 min = 31.25, which rounds to 31 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-17",
+   "problem": "Ordered: 1,000 mL of 0.9% sodium chloride IV over 24 hours by gravity. The tubing gives 60 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "42 gtt/min",
+   "steps": [
+    "24 h × 60 = 1,440 min",
+    "1,000 mL × 60 gtt/mL ÷ 1,440 min = 41.6667, which rounds to 42 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-18",
+   "problem": "Ordered: 1,500 mL of lactated Ringer's IV over 12 hours by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "21 gtt/min",
+   "steps": [
+    "12 h × 60 = 720 min",
+    "1,500 mL × 10 gtt/mL ÷ 720 min = 20.8333, which rounds to 21 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-19",
+   "problem": "Ordered: cefazolin 2 g in 100 mL IV over 30 minutes by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "33 gtt/min",
+   "steps": [
+    "100 mL × 10 gtt/mL ÷ 30 min = 33.3333, which rounds to 33 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-20",
+   "problem": "Ordered: lactated Ringer's IV at 150 mL/h. There is no pump, and the tubing gives 20 gtt/mL. How many drops do you count in a minute?",
+   "answer": "50 gtt/min",
+   "steps": [
+    "150 mL/h × 20 gtt/mL ÷ 60 min/h = 50 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-21",
+   "problem": "Ordered: 500 mL of 0.9% sodium chloride IV over 8 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "16 gtt/min",
+   "steps": [
+    "8 h × 60 = 480 min",
+    "500 mL × 15 gtt/mL ÷ 480 min = 15.625, which rounds to 16 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-22",
+   "problem": "Ordered: levofloxacin 750 mg in 150 mL IV over 90 minutes by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute?",
+   "answer": "25 gtt/min",
+   "steps": [
+    "150 mL × 15 gtt/mL ÷ 90 min = 25 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-23",
+   "problem": "Ordered: 2,000 mL of lactated Ringer's IV over 24 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number.",
+   "answer": "21 gtt/min",
+   "steps": [
+    "24 h × 60 = 1,440 min",
+    "2,000 mL × 15 gtt/mL ÷ 1,440 min = 20.8333, which rounds to 21 gtt/min"
+   ]
+  },
+  {
+   "id": "iv-drip-rates-24",
+   "problem": "Ordered: 0.9% sodium chloride IV at 60 mL/h. There is no pump, and the tubing gives 20 gtt/mL. How many drops do you count in a minute?",
+   "answer": "20 gtt/min",
+   "steps": [
+    "60 mL/h × 20 gtt/mL ÷ 60 min/h = 20 gtt/min"
+   ]
+  },
+  {
+   "id": "infusion-times-1",
+   "problem": "A full 1,000 mL bag runs at 125 mL/h. How many hours until it is empty?",
+   "answer": "8 hours",
+   "steps": [
+    "1,000 mL ÷ 125 mL/h = 8 hours"
+   ]
+  },
+  {
+   "id": "infusion-times-2",
+   "problem": "A full 500 mL bag runs at 75 mL/h. How many hours until it is empty? Round to the nearest tenth.",
+   "answer": "6.7 hours",
+   "steps": [
+    "500 mL ÷ 75 mL/h = 6.6667, which rounds to 6.7 hours"
+   ]
+  },
+  {
+   "id": "infusion-times-3",
+   "problem": "A 1,000 mL bag was hung at 0700 and runs at 100 mL/h. How many mL are left at 1400?",
+   "answer": "300 mL",
+   "steps": [
+    "0700 to 1400 is 7 hours",
+    "100 mL/h × 7 h = 700 mL gone in",
+    "1,000 - 700 = 300 mL"
+   ]
+  },
+  {
+   "id": "infusion-times-4",
+   "problem": "A 250 mL bag runs at 50 mL/h. How many hours until it is empty?",
+   "answer": "5 hours",
+   "steps": [
+    "250 mL ÷ 50 mL/h = 5 hours"
+   ]
+  },
+  {
+   "id": "infusion-times-5",
+   "problem": "A maintenance IV runs at 83 mL/h. How many mL go in over a 12-hour shift?",
+   "answer": "996 mL",
+   "steps": [
+    "83 mL/h × 12 h = 996 mL"
+   ]
+  },
+  {
+   "id": "infusion-times-6",
+   "problem": "1,000 mL runs by gravity at 25 gtt/min through tubing that gives 15 gtt/mL. How many hours will it take?",
+   "answer": "10 hours",
+   "steps": [
+    "25 gtt/min ÷ 15 gtt/mL × 60 min/h = 100 mL/h",
+    "1,000 mL ÷ 100 mL/h = 10 hours"
+   ]
+  },
+  {
+   "id": "infusion-times-7",
+   "problem": "A 150 mL antibiotic runs at 100 mL/h. How many minutes until it is empty?",
+   "answer": "90 minutes",
+   "steps": [
+    "150 mL ÷ 100 mL/h × 60 min/h = 90 minutes"
+   ]
+  },
+  {
+   "id": "infusion-times-8",
+   "problem": "A 1,000 mL bag was hung at 0800 and runs at 80 mL/h. How many mL are left at 1300?",
+   "answer": "600 mL",
+   "steps": [
+    "0800 to 1300 is 5 hours",
+    "80 mL/h × 5 h = 400 mL gone in",
+    "1,000 - 400 = 600 mL"
+   ]
+  },
+  {
+   "id": "infusion-times-9",
+   "problem": "A full 1,000 mL bag runs at 150 mL/h. How many hours until it is empty? Round to the nearest tenth.",
+   "answer": "6.7 hours",
+   "steps": [
+    "1,000 mL ÷ 150 mL/h = 6.6667, which rounds to 6.7 hours"
+   ]
+  },
+  {
+   "id": "infusion-times-10",
+   "problem": "A bag with 750 mL left in it runs at 60 mL/h. How many hours until it is empty?",
+   "answer": "12.5 hours",
+   "steps": [
+    "750 mL ÷ 60 mL/h = 12.5 hours"
+   ]
+  },
+  {
+   "id": "infusion-times-11",
+   "problem": "A 1,000 mL bag was hung at 2200 and runs at 125 mL/h. How many mL are left at 0500?",
+   "answer": "125 mL",
+   "steps": [
+    "2200 to 0500 is 7 hours",
+    "125 mL/h × 7 h = 875 mL gone in",
+    "1,000 - 875 = 125 mL"
+   ]
+  },
+  {
+   "id": "infusion-times-12",
+   "problem": "A 100 mL antibiotic runs at 200 mL/h. How many minutes until it is empty?",
+   "answer": "30 minutes",
+   "steps": [
+    "100 mL ÷ 200 mL/h × 60 min/h = 30 minutes"
+   ]
+  },
+  {
+   "id": "infusion-times-13",
+   "problem": "A tube feeding runs at 42 mL/h around the clock. How many mL go in over 24 hours?",
+   "answer": "1,008 mL",
+   "steps": [
+    "42 mL/h × 24 h = 1,008 mL"
+   ]
+  },
+  {
+   "id": "infusion-times-14",
+   "problem": "500 mL runs by gravity at 20 gtt/min through tubing that gives 10 gtt/mL. How many hours will it take? Round to the nearest tenth.",
+   "answer": "4.2 hours",
+   "steps": [
+    "20 gtt/min ÷ 10 gtt/mL × 60 min/h = 120 mL/h",
+    "500 mL ÷ 120 mL/h = 4.1667, which rounds to 4.2 hours"
+   ]
+  },
+  {
+   "id": "infusion-times-15",
+   "problem": "1,200 mL of tube feeding runs at 75 mL/h. How many hours until it is empty?",
+   "answer": "16 hours",
+   "steps": [
+    "1,200 mL ÷ 75 mL/h = 16 hours"
+   ]
+  },
+  {
+   "id": "infusion-times-16",
+   "problem": "A 250 mL antibiotic runs at 167 mL/h. How many minutes until it is empty? Round to the nearest whole number.",
+   "answer": "90 minutes",
+   "steps": [
+    "250 mL ÷ 167 mL/h × 60 min/h = 89.8204, which rounds to 90 minutes"
+   ]
+  },
+  {
+   "id": "infusion-times-17",
+   "problem": "A full 1,000 mL bag runs at 75 mL/h. How many hours until it is empty? Round to the nearest tenth.",
+   "answer": "13.3 hours",
+   "steps": [
+    "1,000 mL ÷ 75 mL/h = 13.3333, which rounds to 13.3 hours"
+   ]
+  },
+  {
+   "id": "infusion-times-18",
+   "problem": "A 300 mL unit of red blood cells runs at 120 mL/h. How many hours until it is empty?",
+   "answer": "2.5 hours",
+   "steps": [
+    "300 mL ÷ 120 mL/h = 2.5 hours"
+   ]
+  },
+  {
+   "id": "infusion-times-19",
+   "problem": "A 1,000 mL bag was hung at 0600 and runs at 110 mL/h. How many mL are left at 1130?",
+   "answer": "395 mL",
+   "steps": [
+    "0600 to 1130 is 5.5 hours",
+    "110 mL/h × 5.5 h = 605 mL gone in",
+    "1,000 - 605 = 395 mL"
+   ]
+  },
+  {
+   "id": "infusion-times-20",
+   "problem": "500 mL runs by gravity at 42 gtt/min through tubing that gives 20 gtt/mL. How many hours will it take? Round to the nearest tenth.",
+   "answer": "4 hours",
+   "steps": [
+    "42 gtt/min ÷ 20 gtt/mL × 60 min/h = 126 mL/h",
+    "500 mL ÷ 126 mL/h = 3.9683, which rounds to 4 hours"
+   ]
+  },
+  {
+   "id": "infusion-times-21",
+   "problem": "An IV runs at 125 mL/h for 4 hours and then at 75 mL/h for 8 hours. How many mL go in altogether?",
+   "answer": "1,100 mL",
+   "steps": [
+    "125 mL/h × 4 h = 500 mL",
+    "75 mL/h × 8 h = 600 mL",
+    "500 + 600 = 1,100 mL"
+   ]
+  },
+  {
+   "id": "infusion-times-22",
+   "problem": "A 100 mL antibiotic runs at 300 mL/h. How many minutes until it is empty?",
+   "answer": "20 minutes",
+   "steps": [
+    "100 mL ÷ 300 mL/h × 60 min/h = 20 minutes"
+   ]
+  },
+  {
+   "id": "infusion-times-23",
+   "problem": "2,000 mL of fluid runs at 125 mL/h. How many hours until it is empty?",
+   "answer": "16 hours",
+   "steps": [
+    "2,000 mL ÷ 125 mL/h = 16 hours"
+   ]
+  },
+  {
+   "id": "infusion-times-24",
+   "problem": "A bag with 500 mL left in it runs at 60 mL/h. How many hours until it is empty? Round to the nearest tenth.",
+   "answer": "8.3 hours",
+   "steps": [
+    "500 mL ÷ 60 mL/h = 8.3333, which rounds to 8.3 hours"
+   ]
+  },
+  {
+   "id": "heparin-1",
+   "problem": "Ordered: heparin 1,000 units/h IV. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h?",
+   "answer": "10 mL/h",
+   "steps": [
+    "25,000 units ÷ 250 mL = 100 units/mL",
+    "1,000 units/h ÷ 100 units/mL = 10 mL/h"
+   ]
+  },
+  {
+   "id": "heparin-2",
+   "problem": "Ordered: heparin 1,200 units/h IV. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h?",
+   "answer": "24 mL/h",
+   "steps": [
+    "25,000 units ÷ 500 mL = 50 units/mL",
+    "1,200 units/h ÷ 50 units/mL = 24 mL/h"
+   ]
+  },
+  {
+   "id": "heparin-3",
+   "problem": "A heparin drip runs at 16 mL/h. The bag holds 25,000 units in 250 mL. How many units does the patient get in an hour?",
+   "answer": "1,600 units/h",
+   "steps": [
+    "25,000 units ÷ 250 mL = 100 units/mL",
+    "16 mL/h × 100 units/mL = 1,600 units/h"
+   ]
+  },
+  {
+   "id": "heparin-4",
+   "problem": "Ordered: a heparin bolus of 80 units/kg IV for an adult who weighs 70 kg. How many units do you give?",
+   "answer": "5,600 units",
+   "steps": [
+    "80 units/kg × 70 kg = 5,600 units"
+   ]
+  },
+  {
+   "id": "heparin-5",
+   "problem": "Ordered: heparin 18 units/kg/h IV for an adult who weighs 70 kg. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "12.6 mL/h",
+   "steps": [
+    "18 units/kg/h × 70 kg = 1,260 units/h",
+    "25,000 units ÷ 250 mL = 100 units/mL",
+    "1,260 units/h ÷ 100 units/mL = 12.6 mL/h"
+   ]
+  },
+  {
+   "id": "heparin-6",
+   "problem": "Ordered: a heparin bolus of 5,000 units IV. On hand: a vial labeled 1,000 units/mL. How many mL do you draw up?",
+   "answer": "5 mL",
+   "steps": [
+    "5,000 units ÷ 1,000 units × 1 mL = 5 mL"
+   ]
+  },
+  {
+   "id": "heparin-7",
+   "problem": "A heparin drip runs at 22 mL/h. The bag holds 25,000 units in 500 mL. How many units does the patient get in an hour?",
+   "answer": "1,100 units/h",
+   "steps": [
+    "25,000 units ÷ 500 mL = 50 units/mL",
+    "22 mL/h × 50 units/mL = 1,100 units/h"
+   ]
+  },
+  {
+   "id": "heparin-8",
+   "problem": "Ordered: heparin 900 units/h IV. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h?",
+   "answer": "18 mL/h",
+   "steps": [
+    "25,000 units ÷ 500 mL = 50 units/mL",
+    "900 units/h ÷ 50 units/mL = 18 mL/h"
+   ]
+  },
+  {
+   "id": "heparin-9",
+   "problem": "Ordered: heparin 1,350 units/h IV. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "13.5 mL/h",
+   "steps": [
+    "25,000 units ÷ 250 mL = 100 units/mL",
+    "1,350 units/h ÷ 100 units/mL = 13.5 mL/h"
+   ]
+  },
+  {
+   "id": "heparin-10",
+   "problem": "Ordered: heparin 1,550 units/h IV. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h?",
+   "answer": "31 mL/h",
+   "steps": [
+    "25,000 units ÷ 500 mL = 50 units/mL",
+    "1,550 units/h ÷ 50 units/mL = 31 mL/h"
+   ]
+  },
+  {
+   "id": "heparin-11",
+   "problem": "A heparin drip runs at 9.5 mL/h. The bag holds 25,000 units in 250 mL. How many units does the patient get in an hour?",
+   "answer": "950 units/h",
+   "steps": [
+    "25,000 units ÷ 250 mL = 100 units/mL",
+    "9.5 mL/h × 100 units/mL = 950 units/h"
+   ]
+  },
+  {
+   "id": "heparin-12",
+   "problem": "Ordered: a heparin bolus of 80 units/kg IV for an adult who weighs 176 lb. How many units do you give?",
+   "answer": "6,400 units",
+   "steps": [
+    "2.2 lb = 1 kg, so 176 ÷ 2.2 = 80 kg",
+    "80 units/kg × 80 kg = 6,400 units"
+   ]
+  },
+  {
+   "id": "heparin-13",
+   "problem": "Ordered: heparin 18 units/kg/h IV for an adult who weighs 60 kg. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "21.6 mL/h",
+   "steps": [
+    "18 units/kg/h × 60 kg = 1,080 units/h",
+    "25,000 units ÷ 500 mL = 50 units/mL",
+    "1,080 units/h ÷ 50 units/mL = 21.6 mL/h"
+   ]
+  },
+  {
+   "id": "heparin-14",
+   "problem": "Ordered: a heparin bolus of 6,000 units IV. On hand: a vial labeled 5,000 units/mL. How many mL do you draw up?",
+   "answer": "1.2 mL",
+   "steps": [
+    "6,000 units ÷ 5,000 units × 1 mL = 1.2 mL"
+   ]
+  },
+  {
+   "id": "heparin-15",
+   "problem": "A heparin drip runs at 27 mL/h. The bag holds 25,000 units in 500 mL. How many units does the patient get in an hour?",
+   "answer": "1,350 units/h",
+   "steps": [
+    "25,000 units ÷ 500 mL = 50 units/mL",
+    "27 mL/h × 50 units/mL = 1,350 units/h"
+   ]
+  },
+  {
+   "id": "heparin-16",
+   "problem": "Ordered: heparin 1,150 units/h IV. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "11.5 mL/h",
+   "steps": [
+    "25,000 units ÷ 250 mL = 100 units/mL",
+    "1,150 units/h ÷ 100 units/mL = 11.5 mL/h"
+   ]
+  },
+  {
+   "id": "heparin-17",
+   "problem": "Ordered: heparin 850 units/h IV. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "8.5 mL/h",
+   "steps": [
+    "25,000 units ÷ 250 mL = 100 units/mL",
+    "850 units/h ÷ 100 units/mL = 8.5 mL/h"
+   ]
+  },
+  {
+   "id": "heparin-18",
+   "problem": "Ordered: heparin 1,050 units/h IV. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h?",
+   "answer": "21 mL/h",
+   "steps": [
+    "25,000 units ÷ 500 mL = 50 units/mL",
+    "1,050 units/h ÷ 50 units/mL = 21 mL/h"
+   ]
+  },
+  {
+   "id": "heparin-19",
+   "problem": "A heparin drip runs at 12.5 mL/h. The bag holds 25,000 units in 250 mL. How many units does the patient get in an hour?",
+   "answer": "1,250 units/h",
+   "steps": [
+    "25,000 units ÷ 250 mL = 100 units/mL",
+    "12.5 mL/h × 100 units/mL = 1,250 units/h"
+   ]
+  },
+  {
+   "id": "heparin-20",
+   "problem": "Ordered: a heparin bolus of 60 units/kg IV for an adult who weighs 72 kg. How many units do you give?",
+   "answer": "4,320 units",
+   "steps": [
+    "60 units/kg × 72 kg = 4,320 units"
+   ]
+  },
+  {
+   "id": "heparin-21",
+   "problem": "Ordered: heparin 12 units/kg/h IV for an adult who weighs 72 kg. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "8.6 mL/h",
+   "steps": [
+    "12 units/kg/h × 72 kg = 864 units/h",
+    "25,000 units ÷ 250 mL = 100 units/mL",
+    "864 units/h ÷ 100 units/mL = 8.64, which rounds to 8.6 mL/h"
+   ]
+  },
+  {
+   "id": "heparin-22",
+   "problem": "Ordered: a heparin bolus of 4,000 units IV. On hand: a vial labeled 5,000 units/mL. How many mL do you draw up?",
+   "answer": "0.8 mL",
+   "steps": [
+    "4,000 units ÷ 5,000 units × 1 mL = 0.8 mL"
+   ]
+  },
+  {
+   "id": "heparin-23",
+   "problem": "A heparin drip runs at 32 mL/h. The bag holds 25,000 units in 500 mL. How many units does the patient get in an hour?",
+   "answer": "1,600 units/h",
+   "steps": [
+    "25,000 units ÷ 500 mL = 50 units/mL",
+    "32 mL/h × 50 units/mL = 1,600 units/h"
+   ]
+  },
+  {
+   "id": "heparin-24",
+   "problem": "Ordered: heparin 15 units/kg/h IV for an adult who weighs 198 lb. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "13.5 mL/h",
+   "steps": [
+    "2.2 lb = 1 kg, so 198 ÷ 2.2 = 90 kg",
+    "15 units/kg/h × 90 kg = 1,350 units/h",
+    "25,000 units ÷ 250 mL = 100 units/mL",
+    "1,350 units/h ÷ 100 units/mL = 13.5 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-1",
+   "problem": "Ordered: norepinephrine 8 mcg/min IV. The bag holds 4 mg in 250 mL. What rate do you set, in mL/h?",
+   "answer": "30 mL/h",
+   "steps": [
+    "8 mcg/min × 60 = 480 mcg/h",
+    "1 mg = 1,000 mcg, so 4 × 1,000 = 4,000 mcg",
+    "4,000 mcg ÷ 250 mL = 16 mcg/mL",
+    "480 mcg/h ÷ 16 mcg/mL = 30 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-2",
+   "problem": "Ordered: dopamine 5 mcg/kg/min IV for an adult who weighs 80 kg. The bag holds 400 mg in 250 mL. What rate do you set, in mL/h?",
+   "answer": "15 mL/h",
+   "steps": [
+    "5 mcg/kg/min × 80 kg = 400 mcg/min",
+    "400 mcg/min × 60 = 24,000 mcg/h",
+    "1 mg = 1,000 mcg, so 400 × 1,000 = 400,000 mcg",
+    "400,000 mcg ÷ 250 mL = 1,600 mcg/mL",
+    "24,000 mcg/h ÷ 1,600 mcg/mL = 15 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-3",
+   "problem": "Ordered: nitroglycerin 10 mcg/min IV. The bag holds 50 mg in 250 mL. What rate do you set, in mL/h?",
+   "answer": "3 mL/h",
+   "steps": [
+    "10 mcg/min × 60 = 600 mcg/h",
+    "1 mg = 1,000 mcg, so 50 × 1,000 = 50,000 mcg",
+    "50,000 mcg ÷ 250 mL = 200 mcg/mL",
+    "600 mcg/h ÷ 200 mcg/mL = 3 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-4",
+   "problem": "Ordered: diltiazem 10 mg/h IV. The bag holds 125 mg in 125 mL. What rate do you set, in mL/h?",
+   "answer": "10 mL/h",
+   "steps": [
+    "125 mg ÷ 125 mL = 1 mg/mL",
+    "10 mg/h ÷ 1 mg/mL = 10 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-5",
+   "problem": "Ordered: amiodarone 1 mg/min IV. The bag holds 900 mg in 500 mL. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "33.3 mL/h",
+   "steps": [
+    "1 mg/min × 60 = 60 mg/h",
+    "900 mg ÷ 500 mL = 1.8 mg/mL",
+    "60 mg/h ÷ 1.8 mg/mL = 33.3333, which rounds to 33.3 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-6",
+   "problem": "Ordered: dobutamine 5 mcg/kg/min IV for an adult who weighs 70 kg. The bag holds 500 mg in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "10.5 mL/h",
+   "steps": [
+    "5 mcg/kg/min × 70 kg = 350 mcg/min",
+    "350 mcg/min × 60 = 21,000 mcg/h",
+    "1 mg = 1,000 mcg, so 500 × 1,000 = 500,000 mcg",
+    "500,000 mcg ÷ 250 mL = 2,000 mcg/mL",
+    "21,000 mcg/h ÷ 2,000 mcg/mL = 10.5 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-7",
+   "problem": "Ordered: oxytocin 2 milliunits/min IV. The bag holds 10 units in 1,000 mL. What rate do you set, in mL/h?",
+   "answer": "12 mL/h",
+   "steps": [
+    "2 milliunits/min × 60 = 120 milliunits/h",
+    "1 unit = 1,000 milliunits, so 10 × 1,000 = 10,000 milliunits",
+    "10,000 milliunits ÷ 1,000 mL = 10 milliunits/mL",
+    "120 milliunits/h ÷ 10 milliunits/mL = 12 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-8",
+   "problem": "A dopamine drip runs at 12 mL/h in an adult who weighs 64 kg. The bag holds 400 mg in 250 mL. How many mcg/kg/min does the patient get?",
+   "answer": "5 mcg/kg/min",
+   "steps": [
+    "1 mg = 1,000 mcg, so 400 × 1,000 = 400,000 mcg",
+    "400,000 mcg ÷ 250 mL = 1,600 mcg/mL",
+    "12 mL/h × 1,600 mcg/mL = 19,200 mcg/h",
+    "19,200 mcg/h ÷ 60 = 320 mcg/min",
+    "320 mcg/min ÷ 64 kg = 5 mcg/kg/min"
+   ]
+  },
+  {
+   "id": "titrated-drips-9",
+   "problem": "Ordered: norepinephrine 4 mcg/min IV. The bag holds 4 mg in 250 mL. What rate do you set, in mL/h?",
+   "answer": "15 mL/h",
+   "steps": [
+    "4 mcg/min × 60 = 240 mcg/h",
+    "1 mg = 1,000 mcg, so 4 × 1,000 = 4,000 mcg",
+    "4,000 mcg ÷ 250 mL = 16 mcg/mL",
+    "240 mcg/h ÷ 16 mcg/mL = 15 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-10",
+   "problem": "Ordered: nitroglycerin 20 mcg/min IV. The bag holds 50 mg in 250 mL. What rate do you set, in mL/h?",
+   "answer": "6 mL/h",
+   "steps": [
+    "20 mcg/min × 60 = 1,200 mcg/h",
+    "1 mg = 1,000 mcg, so 50 × 1,000 = 50,000 mcg",
+    "50,000 mcg ÷ 250 mL = 200 mcg/mL",
+    "1,200 mcg/h ÷ 200 mcg/mL = 6 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-11",
+   "problem": "Ordered: dopamine 4 mcg/kg/min IV for an adult who weighs 154 lb. The bag holds 400 mg in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "10.5 mL/h",
+   "steps": [
+    "2.2 lb = 1 kg, so 154 ÷ 2.2 = 70 kg",
+    "4 mcg/kg/min × 70 kg = 280 mcg/min",
+    "280 mcg/min × 60 = 16,800 mcg/h",
+    "1 mg = 1,000 mcg, so 400 × 1,000 = 400,000 mcg",
+    "400,000 mcg ÷ 250 mL = 1,600 mcg/mL",
+    "16,800 mcg/h ÷ 1,600 mcg/mL = 10.5 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-12",
+   "problem": "Ordered: nicardipine 5 mg/h IV. The bag holds 25 mg in 250 mL. What rate do you set, in mL/h?",
+   "answer": "50 mL/h",
+   "steps": [
+    "25 mg ÷ 250 mL = 0.1 mg/mL",
+    "5 mg/h ÷ 0.1 mg/mL = 50 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-13",
+   "problem": "Ordered: amiodarone 0.5 mg/min IV. The bag holds 900 mg in 500 mL. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "16.7 mL/h",
+   "steps": [
+    "0.5 mg/min × 60 = 30 mg/h",
+    "900 mg ÷ 500 mL = 1.8 mg/mL",
+    "30 mg/h ÷ 1.8 mg/mL = 16.6667, which rounds to 16.7 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-14",
+   "problem": "Ordered: propofol 25 mcg/kg/min IV for an adult who weighs 80 kg. The vial holds 1,000 mg in 100 mL. What rate do you set, in mL/h?",
+   "answer": "12 mL/h",
+   "steps": [
+    "25 mcg/kg/min × 80 kg = 2,000 mcg/min",
+    "2,000 mcg/min × 60 = 120,000 mcg/h",
+    "1 mg = 1,000 mcg, so 1,000 × 1,000 = 1,000,000 mcg",
+    "1,000,000 mcg ÷ 100 mL = 10,000 mcg/mL",
+    "120,000 mcg/h ÷ 10,000 mcg/mL = 12 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-15",
+   "problem": "Ordered: esmolol 50 mcg/kg/min IV for an adult who weighs 80 kg. The bag holds 2,500 mg in 250 mL. What rate do you set, in mL/h?",
+   "answer": "24 mL/h",
+   "steps": [
+    "50 mcg/kg/min × 80 kg = 4,000 mcg/min",
+    "4,000 mcg/min × 60 = 240,000 mcg/h",
+    "1 mg = 1,000 mcg, so 2,500 × 1,000 = 2,500,000 mcg",
+    "2,500,000 mcg ÷ 250 mL = 10,000 mcg/mL",
+    "240,000 mcg/h ÷ 10,000 mcg/mL = 24 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-16",
+   "problem": "A norepinephrine drip runs at 22.5 mL/h. The bag holds 4 mg in 250 mL. How many mcg/min does the patient get?",
+   "answer": "6 mcg/min",
+   "steps": [
+    "1 mg = 1,000 mcg, so 4 × 1,000 = 4,000 mcg",
+    "4,000 mcg ÷ 250 mL = 16 mcg/mL",
+    "22.5 mL/h × 16 mcg/mL = 360 mcg/h",
+    "360 mcg/h ÷ 60 = 6 mcg/min"
+   ]
+  },
+  {
+   "id": "titrated-drips-17",
+   "problem": "Ordered: dobutamine 10 mcg/kg/min IV for an adult who weighs 66 kg. The bag holds 500 mg in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth.",
+   "answer": "19.8 mL/h",
+   "steps": [
+    "10 mcg/kg/min × 66 kg = 660 mcg/min",
+    "660 mcg/min × 60 = 39,600 mcg/h",
+    "1 mg = 1,000 mcg, so 500 × 1,000 = 500,000 mcg",
+    "500,000 mcg ÷ 250 mL = 2,000 mcg/mL",
+    "39,600 mcg/h ÷ 2,000 mcg/mL = 19.8 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-18",
+   "problem": "Ordered: norepinephrine 12 mcg/min IV. The bag holds 4 mg in 250 mL. What rate do you set, in mL/h?",
+   "answer": "45 mL/h",
+   "steps": [
+    "12 mcg/min × 60 = 720 mcg/h",
+    "1 mg = 1,000 mcg, so 4 × 1,000 = 4,000 mcg",
+    "4,000 mcg ÷ 250 mL = 16 mcg/mL",
+    "720 mcg/h ÷ 16 mcg/mL = 45 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-19",
+   "problem": "Ordered: diltiazem 15 mg/h IV. The bag holds 125 mg in 125 mL. What rate do you set, in mL/h?",
+   "answer": "15 mL/h",
+   "steps": [
+    "125 mg ÷ 125 mL = 1 mg/mL",
+    "15 mg/h ÷ 1 mg/mL = 15 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-20",
+   "problem": "A nitroglycerin drip runs at 6 mL/h. The bag holds 50 mg in 250 mL. How many mcg/min does the patient get?",
+   "answer": "20 mcg/min",
+   "steps": [
+    "1 mg = 1,000 mcg, so 50 × 1,000 = 50,000 mcg",
+    "50,000 mcg ÷ 250 mL = 200 mcg/mL",
+    "6 mL/h × 200 mcg/mL = 1,200 mcg/h",
+    "1,200 mcg/h ÷ 60 = 20 mcg/min"
+   ]
+  },
+  {
+   "id": "titrated-drips-21",
+   "problem": "Ordered: oxytocin 6 milliunits/min IV. The bag holds 10 units in 1,000 mL. What rate do you set, in mL/h?",
+   "answer": "36 mL/h",
+   "steps": [
+    "6 milliunits/min × 60 = 360 milliunits/h",
+    "1 unit = 1,000 milliunits, so 10 × 1,000 = 10,000 milliunits",
+    "10,000 milliunits ÷ 1,000 mL = 10 milliunits/mL",
+    "360 milliunits/h ÷ 10 milliunits/mL = 36 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-22",
+   "problem": "Ordered: esmolol 100 mcg/kg/min IV for an adult who weighs 165 lb. The bag holds 2,500 mg in 250 mL. What rate do you set, in mL/h?",
+   "answer": "45 mL/h",
+   "steps": [
+    "2.2 lb = 1 kg, so 165 ÷ 2.2 = 75 kg",
+    "100 mcg/kg/min × 75 kg = 7,500 mcg/min",
+    "7,500 mcg/min × 60 = 450,000 mcg/h",
+    "1 mg = 1,000 mcg, so 2,500 × 1,000 = 2,500,000 mcg",
+    "2,500,000 mcg ÷ 250 mL = 10,000 mcg/mL",
+    "450,000 mcg/h ÷ 10,000 mcg/mL = 45 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-23",
+   "problem": "Ordered: nicardipine 7.5 mg/h IV. The bag holds 25 mg in 250 mL. What rate do you set, in mL/h?",
+   "answer": "75 mL/h",
+   "steps": [
+    "25 mg ÷ 250 mL = 0.1 mg/mL",
+    "7.5 mg/h ÷ 0.1 mg/mL = 75 mL/h"
+   ]
+  },
+  {
+   "id": "titrated-drips-24",
+   "problem": "A dobutamine drip runs at 9 mL/h in an adult who weighs 60 kg. The bag holds 500 mg in 250 mL. How many mcg/kg/min does the patient get?",
+   "answer": "5 mcg/kg/min",
+   "steps": [
+    "1 mg = 1,000 mcg, so 500 × 1,000 = 500,000 mcg",
+    "500,000 mcg ÷ 250 mL = 2,000 mcg/mL",
+    "9 mL/h × 2,000 mcg/mL = 18,000 mcg/h",
+    "18,000 mcg/h ÷ 60 = 300 mcg/min",
+    "300 mcg/min ÷ 60 kg = 5 mcg/kg/min"
+   ]
+  }
+ ]
+}

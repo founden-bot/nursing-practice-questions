@@ -1,0 +1,148 @@
+// NCLEX-RN Pharmacological and Parenteral Therapies: 18 practice questions with answers
+// From https://nursingjobs.now/nclex-practice-questions/pharmacology, CC BY 4.0: free to use and change for your class with this line. NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your facility's policy, an order or a drug's current label. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: NCLEX-RN Pharmacological and Parenteral Therapies: 18 practice questions with answers
+
+::ppt-01::A client who takes digoxin reports several symptoms. Which could be signs of digoxin toxicity? Select all that apply.{
+~%33.33333%Loss of appetite
+~%33.33333%Blurred vision with yellow-green halos
+~%-100%Increased hunger
+~%33.33333%Nausea and vomiting
+####Loss of appetite, nausea and vomiting can be early signs of digoxin toxicity, and blurred vision, green-yellow color changes and halos are typical visual effects. Source\: FDA drug label, digoxin
+}
+
+::ppt-02::A client takes digoxin and furosemide. Which laboratory result worries the nurse most?{
+=Potassium 2.9 mEq/L
+~Glucose 104 mg/dL
+~Sodium 139 mEq/L
+~Hemoglobin 13.8 g/dL
+####Furosemide can lower potassium. Low potassium makes the heart more sensitive to digoxin, so toxicity can occur even when the digoxin level is in the therapeutic range. Source\: FDA drug label, digoxin; FDA drug label, furosemide
+}
+
+::ppt-03::A client takes warfarin for atrial fibrillation. Today’s INR is 5.2. How should the nurse interpret this result?{
+~The INR is too low, and the client is at risk of a clot
+~The INR is in the target range
+=The INR is above the target range, and the client is at higher risk of bleeding
+~The INR does not apply to warfarin
+####The usual target INR for atrial fibrillation is 2.5, with a range of 2 to 3. An INR above 4 carries a higher risk of bleeding, so the provider needs to know about a result of 5.2. Source\: FDA drug label, warfarin
+}
+
+::ppt-04::A client has been receiving heparin for six days. The platelet count has dropped from 240,000/mm³ to 82,000/mm³. What should the nurse do?{
+~Increase the client’s fluids
+~Ask for an order for vitamin K
+=Hold the heparin and notify the provider at once
+~Give the next heparin dose and recheck in two days
+####A platelet count below 100,000/mm³ during heparin therapy can mean heparin-induced thrombocytopenia, which can cause dangerous clots. Heparin is stopped promptly and the client is evaluated. Source\: FDA drug label, heparin
+}
+
+::ppt-05::A client receiving a heparin infusion has serious bleeding. Which medication should the nurse expect to give?{
+~Calcium gluconate
+~Vitamin K
+~Naloxone
+=Protamine sulfate
+####Protamine sulfate neutralizes heparin. Vitamin K is used to reverse warfarin. Source\: FDA drug label, heparin; FDA drug label, warfarin
+}
+
+::ppt-06::A client has orders for insulin glargine and insulin lispro before breakfast. How should the nurse give them?{
+~Mixed in one syringe with the glargine drawn up first
+~Both added to the same IV bag
+=As two separate injections
+~Mixed in one syringe with the lispro drawn up first
+####Insulin glargine is never diluted or mixed with another insulin, so it needs its own syringe and its own injection. Source\: FDA drug label, insulin glargine (Basaglar)
+}
+
+::ppt-07::Breakfast trays will arrive at 8\:00 a.m. When should the nurse plan to give a dose of insulin lispro before the meal?{
+=Between 7\:45 a.m. and 8\:00 a.m.
+~7\:00 a.m.
+~At bedtime the night before
+~6\:30 a.m.
+####Insulin lispro acts fast, so it is given within 15 minutes before a meal or right after it. Giving it earlier, with no food coming, risks low blood glucose. Source\: FDA drug label, insulin lispro (Humalog)
+}
+
+::ppt-08::A client who takes lithium is newly drowsy and unsteady and has a level of 1.9 mEq/L. What should the nurse do?{
+=Hold the dose and notify the provider
+~Give the dose with extra water
+~Ask for an order to raise the dose
+~Give the dose, because the level is therapeutic
+####Levels of 1.5 mEq/L and above are toxic, and they sit close to the therapeutic range of 0.8 to 1.2 mEq/L. This client also has symptoms, so another dose could do harm. Source\: FDA drug label, lithium carbonate
+}
+
+::ppt-09::A nurse is preparing to give 1 g of vancomycin intravenously. Over what time should it be infused?{
+~15 minutes
+~20 minutes
+~5 minutes, as an IV push
+=At least 60 minutes
+####Each dose is diluted and given over 60 minutes or longer, because a faster infusion raises the risk of infusion reactions. Source\: FDA drug label, vancomycin
+}
+
+::ppt-10::A client starts levothyroxine. Which statement shows that the client understands how to take it?{
+~“I will take it with my calcium tablet so I remember both.”
+~“I will take it with a big breakfast.”
+~“I will take it only on days when I feel tired.”
+=“I will take it on an empty stomach, 30 to 60 minutes before breakfast.”
+####Levothyroxine is taken once a day on an empty stomach, one-half to one hour before breakfast. Drugs that interfere with its absorption need to be at least 4 hours apart from it. Source\: FDA drug label, levothyroxine
+}
+
+::ppt-11::A nurse teaches a client about alendronate. Which instruction is correct?{
+~Chew the tablet well before swallowing
+=Take it with plain water and stay upright for 30 minutes
+~Take it with milk at bedtime
+~Take it with breakfast to protect your stomach
+####Alendronate can irritate the esophagus. A full glass of plain water and staying upright help it reach the stomach. It is taken at least 30 minutes before the first food, drink or other medicine of the day. Source\: FDA drug label, alendronate
+}
+
+::ppt-12::A client has a new prescription for sublingual nitroglycerin. Which medication in the client’s history should the nurse report before the first dose?{
+~Omeprazole
+=Sildenafil
+~Acetaminophen
+~Cetirizine
+####Nitroglycerin is contraindicated with PDE-5 inhibitors such as sildenafil, because together they can cause a severe drop in blood pressure. Source\: FDA drug label, nitroglycerin
+}
+
+::ppt-13::A client who was given naloxone nasal spray for an opioid overdose wakes up and says, “I’m fine. I’m going home.” Why does the nurse keep the client under observation?{
+=Most opioids last longer than naloxone, so breathing can slow down again
+~Naloxone causes a high fever a few hours later
+~The client has to receive exactly three doses
+~Naloxone makes the opioid stronger after 30 minutes
+####Naloxone can wear off before the opioid does, and the client can slip back into respiratory depression. More doses may be needed. Source\: FDA drug label, naloxone nasal spray
+}
+
+::ppt-14::A client receives a magnesium sulfate infusion for severe preeclampsia. Which finding should the nurse report immediately?{
+=Absent knee-jerk (patellar) reflexes
+~Urine output of 60 mL in the last hour
+~A feeling of warmth
+~A respiratory rate of 18 breaths per minute
+####Reflexes disappear as the magnesium level becomes dangerous, and breathing can stop at the same level. A present knee jerk and about 16 breaths or more per minute are signs that the dose is safe. Source\: FDA drug label, magnesium sulfate
+}
+
+::ppt-15::A client with rheumatoid arthritis has a new prescription for self-injected methotrexate. Which statement needs correction by the nurse?{
+~“I will tell my provider if I get mouth sores.”
+=“I will inject it every morning.”
+~“I will inject it on the same day each week.”
+~“I will keep my appointments for blood tests.”
+####For rheumatoid arthritis methotrexate is given once a week. People have been seriously harmed and have died after taking it every day by mistake. Source\: FDA drug label, methotrexate injection
+}
+
+::ppt-16::A client starting rifampin calls the clinic because their urine is orange. The client feels well. What should the nurse say?{
+~“You are bleeding, so do not take the next dose.”
+~“Stop the medicine and come to the emergency department.”
+=“This medicine can turn urine, sweat and tears that color. Keep taking it.”
+~“Drink less water until the color goes away.”
+####Rifampin can color urine, sweat, sputum and tears, and it can permanently stain soft contact lenses. Clients should be told before they start. Source\: FDA drug label, rifampin
+}
+
+::ppt-17::A nurse is about to give enoxaparin from a prefilled syringe and sees an air bubble. The full syringe dose is ordered. What should the nurse do?{
+=Leave the air bubble in and give the injection
+~Shake the syringe until the bubble is gone
+~Push the bubble out before the injection
+~Rub the site after the injection to spread the medication
+####Expelling the bubble can waste medication and change the dose. The site is not rubbed afterward, because rubbing increases bruising. Source\: FDA drug label, enoxaparin
+}
+
+::ppt-18::A client who takes phenelzine for depression asks about food. Which item should the nurse tell the client to avoid?{
+~Cottage cheese
+~Fresh chicken
+=Aged cheese
+~White bread
+####Phenelzine is an MAO inhibitor. Foods high in tyramine, such as aged cheese, can trigger a hypertensive crisis. Cottage cheese is allowed. Source\: FDA drug label, phenelzine
+}

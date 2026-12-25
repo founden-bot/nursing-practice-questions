@@ -1,0 +1,124 @@
+// Heparin Drip Calculation: 24 practice problems with answers
+// From https://nursingjobs.now/dosage-calculation-practice/heparin, CC BY 4.0: free to use and change for your class with this line. For practice only. For a real patient, follow the order, the drug's current label and your facility's policy. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: Heparin Drip Calculation: 24 practice problems with answers
+
+::heparin-1::Ordered\: heparin 1,000 units/h IV. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#10:0
+####10 mL/h. 25,000 units ÷ 250 mL \= 100 units/mL; 1,000 units/h ÷ 100 units/mL \= 10 mL/h
+}
+
+::heparin-2::Ordered\: heparin 1,200 units/h IV. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#24:0
+####24 mL/h. 25,000 units ÷ 500 mL \= 50 units/mL; 1,200 units/h ÷ 50 units/mL \= 24 mL/h
+}
+
+::heparin-3::A heparin drip runs at 16 mL/h. The bag holds 25,000 units in 250 mL. How many units does the patient get in an hour? Write the number only (units/h).{
+#1600:0
+####1,600 units/h. 25,000 units ÷ 250 mL \= 100 units/mL; 16 mL/h × 100 units/mL \= 1,600 units/h
+}
+
+::heparin-4::Ordered\: a heparin bolus of 80 units/kg IV for an adult who weighs 70 kg. How many units do you give? Write the number only (units).{
+#5600:0
+####5,600 units. 80 units/kg × 70 kg \= 5,600 units
+}
+
+::heparin-5::Ordered\: heparin 18 units/kg/h IV for an adult who weighs 70 kg. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#12.6:0
+####12.6 mL/h. 18 units/kg/h × 70 kg \= 1,260 units/h; 25,000 units ÷ 250 mL \= 100 units/mL; 1,260 units/h ÷ 100 units/mL \= 12.6 mL/h
+}
+
+::heparin-6::Ordered\: a heparin bolus of 5,000 units IV. On hand\: a vial labeled 1,000 units/mL. How many mL do you draw up? Write the number only (mL).{
+#5:0
+####5 mL. 5,000 units ÷ 1,000 units × 1 mL \= 5 mL
+}
+
+::heparin-7::A heparin drip runs at 22 mL/h. The bag holds 25,000 units in 500 mL. How many units does the patient get in an hour? Write the number only (units/h).{
+#1100:0
+####1,100 units/h. 25,000 units ÷ 500 mL \= 50 units/mL; 22 mL/h × 50 units/mL \= 1,100 units/h
+}
+
+::heparin-8::Ordered\: heparin 900 units/h IV. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#18:0
+####18 mL/h. 25,000 units ÷ 500 mL \= 50 units/mL; 900 units/h ÷ 50 units/mL \= 18 mL/h
+}
+
+::heparin-9::Ordered\: heparin 1,350 units/h IV. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#13.5:0
+####13.5 mL/h. 25,000 units ÷ 250 mL \= 100 units/mL; 1,350 units/h ÷ 100 units/mL \= 13.5 mL/h
+}
+
+::heparin-10::Ordered\: heparin 1,550 units/h IV. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#31:0
+####31 mL/h. 25,000 units ÷ 500 mL \= 50 units/mL; 1,550 units/h ÷ 50 units/mL \= 31 mL/h
+}
+
+::heparin-11::A heparin drip runs at 9.5 mL/h. The bag holds 25,000 units in 250 mL. How many units does the patient get in an hour? Write the number only (units/h).{
+#950:0
+####950 units/h. 25,000 units ÷ 250 mL \= 100 units/mL; 9.5 mL/h × 100 units/mL \= 950 units/h
+}
+
+::heparin-12::Ordered\: a heparin bolus of 80 units/kg IV for an adult who weighs 176 lb. How many units do you give? Write the number only (units).{
+#6400:0
+####6,400 units. 2.2 lb \= 1 kg, so 176 ÷ 2.2 \= 80 kg; 80 units/kg × 80 kg \= 6,400 units
+}
+
+::heparin-13::Ordered\: heparin 18 units/kg/h IV for an adult who weighs 60 kg. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#21.6:0
+####21.6 mL/h. 18 units/kg/h × 60 kg \= 1,080 units/h; 25,000 units ÷ 500 mL \= 50 units/mL; 1,080 units/h ÷ 50 units/mL \= 21.6 mL/h
+}
+
+::heparin-14::Ordered\: a heparin bolus of 6,000 units IV. On hand\: a vial labeled 5,000 units/mL. How many mL do you draw up? Write the number only (mL).{
+#1.2:0
+####1.2 mL. 6,000 units ÷ 5,000 units × 1 mL \= 1.2 mL
+}
+
+::heparin-15::A heparin drip runs at 27 mL/h. The bag holds 25,000 units in 500 mL. How many units does the patient get in an hour? Write the number only (units/h).{
+#1350:0
+####1,350 units/h. 25,000 units ÷ 500 mL \= 50 units/mL; 27 mL/h × 50 units/mL \= 1,350 units/h
+}
+
+::heparin-16::Ordered\: heparin 1,150 units/h IV. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#11.5:0
+####11.5 mL/h. 25,000 units ÷ 250 mL \= 100 units/mL; 1,150 units/h ÷ 100 units/mL \= 11.5 mL/h
+}
+
+::heparin-17::Ordered\: heparin 850 units/h IV. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#8.5:0
+####8.5 mL/h. 25,000 units ÷ 250 mL \= 100 units/mL; 850 units/h ÷ 100 units/mL \= 8.5 mL/h
+}
+
+::heparin-18::Ordered\: heparin 1,050 units/h IV. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#21:0
+####21 mL/h. 25,000 units ÷ 500 mL \= 50 units/mL; 1,050 units/h ÷ 50 units/mL \= 21 mL/h
+}
+
+::heparin-19::A heparin drip runs at 12.5 mL/h. The bag holds 25,000 units in 250 mL. How many units does the patient get in an hour? Write the number only (units/h).{
+#1250:0
+####1,250 units/h. 25,000 units ÷ 250 mL \= 100 units/mL; 12.5 mL/h × 100 units/mL \= 1,250 units/h
+}
+
+::heparin-20::Ordered\: a heparin bolus of 60 units/kg IV for an adult who weighs 72 kg. How many units do you give? Write the number only (units).{
+#4320:0
+####4,320 units. 60 units/kg × 72 kg \= 4,320 units
+}
+
+::heparin-21::Ordered\: heparin 12 units/kg/h IV for an adult who weighs 72 kg. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#8.6:0.05
+####8.6 mL/h. 12 units/kg/h × 72 kg \= 864 units/h; 25,000 units ÷ 250 mL \= 100 units/mL; 864 units/h ÷ 100 units/mL \= 8.64, which rounds to 8.6 mL/h
+}
+
+::heparin-22::Ordered\: a heparin bolus of 4,000 units IV. On hand\: a vial labeled 5,000 units/mL. How many mL do you draw up? Write the number only (mL).{
+#0.8:0
+####0.8 mL. 4,000 units ÷ 5,000 units × 1 mL \= 0.8 mL
+}
+
+::heparin-23::A heparin drip runs at 32 mL/h. The bag holds 25,000 units in 500 mL. How many units does the patient get in an hour? Write the number only (units/h).{
+#1600:0
+####1,600 units/h. 25,000 units ÷ 500 mL \= 50 units/mL; 32 mL/h × 50 units/mL \= 1,600 units/h
+}
+
+::heparin-24::Ordered\: heparin 15 units/kg/h IV for an adult who weighs 198 lb. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#13.5:0
+####13.5 mL/h. 2.2 lb \= 1 kg, so 198 ÷ 2.2 \= 90 kg; 15 units/kg/h × 90 kg \= 1,350 units/h; 25,000 units ÷ 250 mL \= 100 units/mL; 1,350 units/h ÷ 100 units/mL \= 13.5 mL/h
+}

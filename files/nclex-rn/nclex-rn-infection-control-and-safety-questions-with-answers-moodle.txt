@@ -1,0 +1,109 @@
+// NCLEX-RN Safety and Infection Prevention and Control: 13 practice questions with answers
+// From https://nursingjobs.now/nclex-practice-questions/infection-control-and-safety, CC BY 4.0: free to use and change for your class with this line. NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your facility's policy, an order or a drug's current label. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: NCLEX-RN Safety and Infection Prevention and Control: 13 practice questions with answers
+
+::sic-01::During an outbreak of Clostridioides difficile on the unit, a nurse finishes caring for a client who has the infection. How should the nurse clean their hands after removing gloves?{
+~Hand cleaning is not needed because gloves were worn
+~Wipe with a chlorhexidine cloth
+~Use an alcohol-based hand rub
+=Wash with soap and water
+####Alcohol-based hand rub does not kill C. difficile spores, so hands are washed with soap and water. Washing may not remove every spore, which is why gloves are worn for all care. Gloves never replace hand hygiene. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A); CDC, C. diff\: Facts for Clinicians; CDC, Hand Hygiene for Healthcare Workers
+}
+
+::sic-02::A client is admitted with a cough, night sweats and suspected pulmonary tuberculosis. Which precautions should the nurse start?{
+~Contact precautions
+~Standard precautions only, until the diagnosis is confirmed
+~Droplet precautions
+=Airborne precautions
+####Pulmonary tuberculosis needs airborne plus standard precautions from the moment it is suspected, not only once it is confirmed. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A)
+}
+
+::sic-03::A college student is admitted with suspected meningococcal meningitis. When can droplet precautions be stopped?{
+~Only at discharge
+=24 hours after effective antibiotic therapy starts
+~As soon as the first antibiotic dose is given
+~When the fever has been gone for a week
+####Meningococcal disease needs droplet plus standard precautions until 24 hours after effective therapy has started. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A)
+}
+
+::sic-04::A client with widespread chickenpox (varicella) is admitted. Which actions should the nurse take? Select all that apply.{
+~%-50%Stop precautions when the fever is gone
+~%-50%Place the client in a shared room with the curtain closed
+~%33.33333%Wear a gown and gloves for care
+~%33.33333%Place the client in an airborne infection isolation room
+~%33.33333%Assign a nurse who is immune to varicella
+####Varicella needs airborne and contact precautions in addition to standard precautions, and staff who are not immune should stay out when immune staff are available. Precautions last until the lesions are dry and crusted, not until the fever ends. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A)
+}
+
+::sic-05::A client with pertussis started an effective antibiotic this morning. How long should droplet precautions continue?{
+~Until the cough is completely gone
+~Until 24 hours after the antibiotic was started
+=Until 5 days after the antibiotic was started
+~Until the first negative chest X-ray
+####Droplet precautions for pertussis continue until 5 days after effective antibiotic therapy starts. The end point is days of treatment, not the end of the cough. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A)
+}
+
+::sic-06::A client with measles is admitted. Which staff member should the charge nurse assign?{
+~Any nurse, because measles spreads only by touch
+~A nurse who has never had measles or the vaccine but agrees to wear a mask
+~A nursing student whose immunity is unknown
+=A nurse with documented immunity to measles
+####Measles needs airborne precautions. Staff who are not immune should not enter the room when immune staff are available. Everyone who goes in, immune or not, wears respiratory protection at least as protective as a fit-tested N95 respirator. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A)
+}
+
+::sic-07::In which situation should the nurse wash with soap and water instead of using an alcohol-based hand rub?{
+~After touching the client’s bedside table
+=When the hands are visibly soiled
+~Before touching a client
+~Before moving from a soiled to a clean body site on the same client
+####Alcohol-based hand rub is preferred in most clinical situations, but visibly soiled hands need soap and water. Source\: CDC, Hand Hygiene for Healthcare Workers
+}
+
+::sic-08::A nurse is stuck by a used needle. What should the nurse do first?{
+~Have blood drawn for baseline testing
+~Finish giving care and report it at the end of the shift
+=Wash the site with soap and water
+~Look up the client’s hepatitis and HIV results
+####Washing the site comes first, and then medical care right away to work out the risk. Checking records and drawing blood matter, but they come after the skin has been washed. Source\: CDC NIOSH, Bloodborne Infectious Disease Risk Factors
+}
+
+::sic-09::A provider writes\: “Soft wrist restraints PRN for agitation.” What should the nurse do?{
+~Apply the restraints the next time the client is agitated
+~Ask the family to sign for the restraints
+~Apply the restraints only at night
+=Question the order, because restraints cannot be ordered PRN
+####Restraint orders can never be written as standing or as-needed orders. Each use needs its own order based on the client’s condition at that time. Source\: 42 CFR 482.13, Patient’s rights in hospitals
+}
+
+::sic-10::A client who is violent and hitting staff is placed in restraints. By when must the client be seen face-to-face for an evaluation?{
+~Within 4 hours after the restraints are started
+~Within 24 hours after the restraints are started
+~At the next routine provider visit
+=Within 1 hour after the restraints are started
+####When restraint is used for violent or self-destructive behavior, federal rules for hospitals require a face-to-face evaluation within 1 hour of starting it. Source\: 42 CFR 482.13, Patient’s rights in hospitals
+}
+
+::sic-11::A nurse has drawn one dose from a vial labeled “single-dose.” Some medication is left. What should the nurse do with the rest?{
+=Discard it
+~Save it for the same drug order on another client
+~Label the vial with the date and keep it for 28 days
+~Put a new needle on the syringe and draw a dose for the next client
+####Single-dose medication is never used for more than one client, even when some is left. Changing the needle does not make a used syringe or vial safe. Source\: CDC, Preventing Unsafe Injection Practices
+}
+
+::sic-12::A client who has had a hip repair asks for an indwelling urinary catheter “so I don’t have to get up.” The client can use a bedpan and has no trouble urinating. What is the nurse’s best response?{
+~Insert the catheter for the night shift only
+~Tell the client to drink less so they need to urinate less often
+~Insert the catheter, because the client asked for it
+=Explain the infection risk and offer help with toileting
+####Catheters are placed only for appropriate indications and left in only as long as needed, because they can cause urinary tract infections. This client can urinate and use a bedpan, so there is no indication. Source\: CDC, Prevention of Catheter-Associated Urinary Tract Infections
+}
+
+::sic-13::A client with scabies started effective treatment at 9 a.m. on Monday. When can contact precautions stop?{
+=9 a.m. on Tuesday
+~When the itching has stopped
+~After 5 days
+~At noon on Monday
+####Contact precautions for scabies last until 24 hours after effective therapy starts. Itching is not the guide for stopping precautions. Source\: CDC, Type and Duration of Precautions for Selected Infections (Appendix A)
+}

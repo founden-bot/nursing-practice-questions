@@ -1,0 +1,149 @@
+// NCLEX-RN Management of Care: 18 practice questions with answers
+// From https://nursingjobs.now/nclex-practice-questions/management-of-care, CC BY 4.0: free to use and change for your class with this line. NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your facility's policy, an order or a drug's current label. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: NCLEX-RN Management of Care: 18 practice questions with answers
+
+::moc-01::The nurse is planning care for four stable clients with the help of unlicensed assistive personnel (UAP). Which task is appropriate to delegate to the UAP?{
+=Measuring and recording the urine output of a client taking a diuretic
+~Teaching a client how to use a new inhaler
+~Deciding whether a client’s wound is healing as expected
+~Judging whether a client’s pain has improved after a new analgesic
+####Measuring intake and output is routine data collection that needs no clinical assessment. Teaching, judging a response to treatment and evaluating a wound all need nursing judgment, so they stay with the nurse. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision; NCSBN and ANA, National Guidelines for Nursing Delegation
+}
+
+::moc-02::A nurse is deciding what to delegate to a UAP. Which activities can the UAP be asked to do? Select all that apply.{
+~%-50%Feed a client who has dysphagia and is at risk of aspiration
+~%-50%Complete the admission assessment of a new client
+~%33.33333%Help a stable client walk to the bathroom
+~%33.33333%Take the vital signs of a stable client
+~%33.33333%Weigh a client before breakfast
+####Vital signs on stable clients, ambulation and weights are routine tasks. A client with dysphagia needs a team member with specific training, and an admission assessment needs a nurse’s judgment. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision
+}
+
+::moc-03::A UAP tells the nurse that a client’s blood pressure is 84/50 mm Hg and the client “seems confused,” which is new. What should the nurse do first?{
+~Document the reading the UAP reported
+~Ask the UAP to call the provider
+~Ask the UAP to repeat the blood pressure in 30 minutes
+=Go to the client and assess them
+####When a delegatee reports a change, the nurse has to reassess the client. Waiting, charting only, or passing the call to the UAP all skip the nurse’s own assessment of an unstable client. Source\: NCSBN and ANA, National Guidelines for Nursing Delegation
+}
+
+::moc-04::The RN is making assignments for a team that includes a licensed practical nurse (LPN). Which client is the best assignment for the LPN?{
+=A client with stable heart failure who takes routine oral medications
+~A client who has just arrived from the emergency department with chest pain
+~A client who is about to start a first unit of red blood cells
+~A client whose level of consciousness has dropped over the last hour
+####A stable client with a predictable course and routine oral medications fits the LPN’s scope. The other three are new, changing or starting a high-risk therapy and need the RN’s assessment. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision
+}
+
+::moc-05::A new nurse delegates a client’s bath to a UAP. Which statement shows that the new nurse understands delegation?{
+~“I do not need to check back unless the UAP calls me.”
+~“The UAP can pass the task on to another UAP if the unit is busy.”
+~“Once I hand a task over, the UAP is accountable for the client.”
+=“I am still accountable for this client’s care.”
+####The delegatee is responsible for the task, but the nurse who delegates keeps overall accountability for the client and follows up afterward. Source\: NCSBN and ANA, National Guidelines for Nursing Delegation
+}
+
+::moc-06::A nurse delegates taking a blood pressure to a UAP for a client who has an arteriovenous fistula in the left arm. Which instruction is best?{
+~“Please get a set of vitals on her when you can.”
+=“Use her right arm only, and tell me right away if the top number is under 100.”
+~“Take her blood pressure and let me know if anything looks wrong.”
+~“You know her, so just do what you did yesterday.”
+####Good direction gives the specifics for this client and says what must be reported back. Blood pressure is never taken in an arm with a fistula, so the UAP must be told which arm to use. The other instructions leave the UAP to guess. Source\: NCSBN and ANA, National Guidelines for Nursing Delegation; National Library of Medicine, MedlinePlus, Taking Care of Your Vascular Access for Hemodialysis
+}
+
+::moc-07::The nurse has just received report on four clients. Whom should the nurse see first?{
+~A client who is waiting for discharge teaching
+~A client with a urinary tract infection who has burning when urinating
+=A client one day after thyroid surgery who now has noisy breathing and trouble swallowing
+~A client with chronic back pain who rates the pain as 6 out of 10
+####Noisy breathing (stridor) and trouble swallowing after neck surgery point to a threatened airway, and airway comes first. The other needs are real but not immediately life-threatening. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 2, Prioritization; Open RN, Nursing Fundamentals 2e, chapter 8, Oxygenation
+}
+
+::moc-08::Four clients call for the nurse at the same time. Which report needs attention first?{
+~A client with gastroenteritis who feels nauseated
+~A client with pneumonia who is coughing up yellow sputum
+~A client with a kidney stone who has flank pain
+=A client with a wrist fracture who has sudden shortness of breath
+####Shortness of breath is unexpected with a wrist fracture and is a breathing problem. The other three findings are expected with the client’s diagnosis. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 2, Prioritization
+}
+
+::moc-09::On the morning of surgery, a client who has already signed the consent form says, “I still don’t understand what they are going to take out.” What should the nurse do?{
+~Tell the client that the signed form means the surgery can go ahead
+~Explain the procedure and its risks to the client
+=Notify the surgeon so that they can explain the procedure to the client again
+~Give the preoperative medication and note the comment in the chart
+####Giving the information and obtaining informed consent is the responsibility of the provider doing the procedure. The nurse checks that a valid consent is in place and brings unanswered questions back to the provider. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 5, Legal Implications
+}
+
+::moc-10::A client who is alert and oriented has a visitor in the room. The visitor asks the nurse, “How did her tests turn out?” What should the nurse do?{
+~Give the results, because the client let the visitor into the room
+~Tell the visitor the results in the hallway
+~Refuse, because test results can never be shared with a visitor
+=Ask the client in private whether she agrees to share the results
+####When the client is present and able to decide, health information can be shared with someone involved in her care if she agrees, or if she has the chance to object and does not. Asking her in private is the surest way. Sharing is neither automatic nor forbidden. Source\: 45 CFR 164.510, HIPAA\: sharing with people involved in care
+}
+
+::moc-11::A client is unconscious after a stroke. The client has a durable power of attorney for health care that names a sister. The client’s adult son insists on making the decisions. Whose decision should the team follow?{
+=The sister, because she is the named health care proxy
+~The provider, because the client cannot speak
+~The son, because he is the closest relative
+~Whichever family member arrived first
+####A durable power of attorney for health care names the person who makes health care decisions when the client cannot communicate them. Source\: National Institute on Aging, Advance Directives for Health Care
+}
+
+::moc-12::A client with a living will that declines mechanical ventilation is awake, alert and oriented. The client tells the nurse, “I have changed my mind. I want the breathing machine if I need it.” Which action is best?{
+~Explain that a living will cannot be changed after admission
+=Tell the provider about the client’s current wishes and document them
+~Ask the family which decision is right
+~Follow the living will, because it is a legal document
+####A living will speaks for a client who cannot make their own decisions. This client can, so what the client says now is what counts, and the provider has to know it. Source\: National Institute on Aging, Advance Directives for Health Care
+}
+
+::moc-13::A nurse calls the provider using SBAR. Which statement belongs in the “Background” part?{
+~“I am calling because her breathing rate is 8 per minute.”
+~“I would like you to come and see her now.”
+~“I think she is oversedated.”
+=“She had a bowel resection two days ago and has been on morphine since.”
+####Background is the clinical history behind the current problem. The breathing rate is the Situation, “oversedated” is the Assessment and the request is the Recommendation. Source\: AHRQ TeamSTEPPS, SBAR
+}
+
+::moc-14::A nurse finds that a client was given twice the ordered dose of a medication. The nurse has assessed the client and notified the provider. What should the nurse do next?{
+~Leave the event unreported because the client is stable
+~Ask the nurse on the last shift to write the report
+~Write in the client’s chart that an incident report was filed
+=Complete an incident report according to agency policy
+####A medication error is reported through the agency’s incident reporting process even when no harm is seen. The report itself is an internal quality document, so the chart holds the facts and the care given, not a mention of the report. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 5, Legal Implications; Open RN, Nursing Fundamentals 2e, chapter 5, Safety
+}
+
+::moc-15::A 4-year-old has bruises in several stages of healing, and the caregiver’s explanation keeps changing. What is the nurse’s responsibility?{
+~Tell only the nurse on the next shift
+~Ask the caregiver to sign a statement and send the child home
+=Report the suspected abuse to the authority the state requires
+~Wait until abuse has been proven
+####Nurses are mandated to report suspected abuse of a child. The duty starts with suspicion\: the nurse does not wait for proof. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 5, Legal Implications
+}
+
+::moc-16::A person with no health insurance walks into a hospital emergency department with severe abdominal pain. What must the hospital do under federal law?{
+~Collect a deposit before anyone examines the person
+~Ask the person to come back with proof of insurance
+=Provide a medical screening examination
+~Send the person to a public hospital
+####Under EMTALA, a hospital with an emergency department has to screen anyone who comes in asking for care, and stabilize an emergency condition, regardless of ability to pay. Source\: 42 CFR 489.24, Emergency cases (EMTALA)
+}
+
+::moc-17::A client is receiving a unit of packed red blood cells. Which task can the nurse hand to a UAP?{
+~Starting the transfusion once the nurse has spiked the bag
+=Taking vital signs as instructed later in the transfusion, once the client is stable
+~Watching the client alone for a reaction during the first 15 minutes
+~Checking the unit against the client’s identification band before it is started
+####The transfusion itself cannot be delegated to a UAP\: checking the unit, starting it and watching for an early reaction are the licensed nurse’s work. If the client is stable, a UAP may take vital signs as instructed and report any concern to the nurse. Source\: Open RN, Nursing Advanced Skills, chapter 3, Administer Blood Products
+}
+
+::moc-18::Two clients have abdominal pain, nausea and a temperature of 101°F (38.3°C). One has acute appendicitis with surgery planned today. The other was admitted for chronic osteoarthritis pain. How should the nurse read the findings in the client with osteoarthritis?{
+~As expected findings for the diagnosis
+~As less important, because osteoarthritis is chronic
+=As unexpected findings that need prompt assessment
+~As a sign that the pain medication dose is too low
+####Fever, nausea and abdominal pain fit appendicitis. They do not fit osteoarthritis, so they may mean a new problem and the nurse should assess promptly. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 2, Prioritization
+}

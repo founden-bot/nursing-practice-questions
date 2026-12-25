@@ -1,0 +1,9 @@
+title: Nursing practice questions with answers
+description: "Free nursing practice questions with answers: dosage calculation, NCLEX-RN and CNA. PDF, Word, Canvas (QTI), Moodle (GIFT) and Anki files."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /nursing-practice-questions
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links

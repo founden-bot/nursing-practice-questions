@@ -1,0 +1,77 @@
+// NCLEX-RN Health Promotion and Maintenance: 9 practice questions with answers
+// From https://nursingjobs.now/nclex-practice-questions/health-promotion, CC BY 4.0: free to use and change for your class with this line. NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your facility's policy, an order or a drug's current label. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: NCLEX-RN Health Promotion and Maintenance: 9 practice questions with answers
+
+::hpm-01::The parent of a 9-month-old says, “She used to go to anyone. Now she cries and clings to me when my friends hold her.” What should the nurse say?{
+=“Being shy or clingy with strangers is common at this age.”
+~“This can be an early sign of a developmental delay.”
+~“She may be picking up on stress at home.”
+~“Let other people hold her more often until she stops crying.”
+####Being shy, clingy or fearful around strangers is one of the social milestones of a 9-month-old. Source\: CDC, Milestones by 9 Months
+}
+
+::hpm-02::At a well-child visit, which finding would the nurse expect in a child who is turning 1 year old?{
+=Waves “bye-bye”
+~Says two-word phrases
+~Kicks a ball
+~Eats with a spoon
+####Waving “bye-bye” is a milestone at 1 year. Two-word phrases, kicking a ball and eating with a spoon are milestones at 2 years. Source\: CDC, Milestones by 1 Year; CDC, Milestones by 2 Years
+}
+
+::hpm-03::A parent says that their child, who has just turned 2, says single words such as “ball” and “milk” but never puts two words together. What should the nurse do?{
+~Reassure the parent that two-word phrases start at 3 years
+~Tell the parent to correct the child’s speech more often
+~Suggest waiting until the child starts preschool
+=Tell the provider so the child’s development can be checked
+####Saying at least two words together, such as “more milk,” is a milestone at 2 years. A missed milestone is a reason to check development now rather than to wait. Source\: CDC, Milestones by 2 Years
+}
+
+::hpm-04::A nurse is teaching new parents about safe sleep. Which statements by the parents show that they understand? Select all that apply.{
+~%-50%“Bumper pads will keep him from getting hurt.”
+~%-50%“He can sleep on his side if we roll up a towel behind him.”
+~%33.33333%“His mattress should be firm and flat.”
+~%33.33333%“We will put him on his back for every nap and at night.”
+~%33.33333%“We will keep blankets and stuffed toys out of his crib.”
+####Back to sleep every time, a firm flat surface and no soft bedding lower the risk of sleep-related death. Side sleeping and bumper pads are not safe. Source\: CDC, Helping Babies Sleep Safely
+}
+
+::hpm-05::A client who is 28 weeks pregnant had the Tdap vaccine during her last pregnancy two years ago. She asks whether she needs it again. What should the nurse say?{
+~“No. One dose of Tdap covers you for ten years.”
+~“Only if you will be traveling.”
+=“Yes. It is recommended in every pregnancy, best early in weeks 27 through 36.”
+~“Not until after the baby is born.”
+####Tdap is recommended during each pregnancy, preferably in the early part of weeks 27 through 36, whatever the client had before. Source\: CDC, Guidelines for Vaccinating Pregnant Women
+}
+
+::hpm-06::A client is 12 weeks pregnant. Which vaccines are contraindicated during pregnancy? Select all that apply.{
+~%-100%Tdap
+~%33.33333%Varicella
+~%33.33333%Measles, mumps and rubella (MMR)
+~%33.33333%Live attenuated influenza vaccine (nasal spray)
+####MMR, varicella and the nasal spray flu vaccine are live vaccines and are contraindicated in pregnancy. Tdap is recommended in each pregnancy. Source\: CDC, Guidelines for Vaccinating Pregnant Women
+}
+
+::hpm-07::Which statement by a client who is 33 weeks pregnant needs follow-up right away?{
+~“I have to urinate more often than I used to.”
+~“My feet are a little swollen by the evening.”
+=“I have had a bad headache since last night and my vision is blurry.”
+~“The baby kicks me when I lie down.”
+####Headache with blurred vision can be a sign of preeclampsia. Swollen feet are common in pregnancy and may not signal a problem. Source\: NICHD, Symptoms of Preeclampsia, Eclampsia and HELLP Syndrome
+}
+
+::hpm-08::A nurse is teaching a group of older adults about staying healthy in hot weather. Which point matters most for this age group?{
+~Limit fluids to avoid getting up at night
+=Drink fluids regularly, even when you do not feel thirsty
+~Drink only when you feel thirsty
+~Replace water with coffee in the afternoon
+####Thirst becomes a weaker signal with age, so older adults can become dehydrated before they feel thirsty. A client whose provider has set a fluid limit should ask how much to drink in hot weather. Source\: Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes; CDC, Heat and Older Adults
+}
+
+::hpm-09::A nurse is teaching a community group about heart attack. Which description should the nurse give of the most common discomfort?{
+=Pressure or squeezing in the center of the chest that lasts more than a few minutes
+~Pain in the chest that appears only when the skin is pressed
+~Burning in the throat that eases after an antacid
+~A sharp pain in the side that comes only with a deep breath
+####Most heart attacks involve discomfort in the center or left side of the chest that lasts more than a few minutes or that goes away and comes back. It can feel like pressure, squeezing, fullness or pain. Source\: CDC, About Heart Attack Symptoms, Risk, and Recovery
+}

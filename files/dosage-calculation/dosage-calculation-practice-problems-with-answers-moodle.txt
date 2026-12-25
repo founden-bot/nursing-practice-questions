@@ -1,0 +1,1084 @@
+// 216 dosage calculation practice problems with answers
+// From https://nursingjobs.now/dosage-calculation-practice, CC BY 4.0: free to use and change for your class with this line. For practice only. For a real patient, follow the order, the drug's current label and your facility's policy. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: 216 dosage calculation practice problems with answers
+
+::conversions-1::Change 0.125 mg to micrograms (mcg). Write the number only (mcg).{
+#125:0
+####125 mcg. 1 mg \= 1,000 mcg, so 0.125 × 1,000 \= 125 mcg
+}
+
+::conversions-2::Change 2.5 g to milligrams (mg). Write the number only (mg).{
+#2500:0
+####2,500 mg. 1 g \= 1,000 mg, so 2.5 × 1,000 \= 2,500 mg
+}
+
+::conversions-3::A patient weighs 88 lb. What is that in kilograms (kg)? Write the number only (kg).{
+#40:0
+####40 kg. 2.2 lb \= 1 kg, so 88 ÷ 2.2 \= 40 kg
+}
+
+::conversions-4::Change 3 tsp to milliliters (mL). Write the number only (mL).{
+#15:0
+####15 mL. 1 tsp \= 5 mL, so 3 × 5 \= 15 mL
+}
+
+::conversions-5::Change 1,500 mcg to milligrams (mg). Write the number only (mg).{
+#1.5:0
+####1.5 mg. 1,000 mcg \= 1 mg, so 1,500 ÷ 1,000 \= 1.5 mg
+}
+
+::conversions-6::A patient drinks 2 oz of juice. How many mL do you record? Write the number only (mL).{
+#60:0
+####60 mL. 1 oz \= 30 mL, so 2 × 30 \= 60 mL
+}
+
+::conversions-7::Change 1.2 L to milliliters (mL). Write the number only (mL).{
+#1200:0
+####1,200 mL. 1 L \= 1,000 mL, so 1.2 × 1,000 \= 1,200 mL
+}
+
+::conversions-8::Change 750 mg to grams (g). Write the number only (g).{
+#0.75:0
+####0.75 g. 1,000 mg \= 1 g, so 750 ÷ 1,000 \= 0.75 g
+}
+
+::conversions-9::Change 0.05 mg to micrograms (mcg). Write the number only (mcg).{
+#50:0
+####50 mcg. 1 mg \= 1,000 mcg, so 0.05 × 1,000 \= 50 mcg
+}
+
+::conversions-10::Change 2 tbsp to milliliters (mL). Write the number only (mL).{
+#30:0
+####30 mL. 1 tbsp \= 15 mL, so 2 × 15 \= 30 mL
+}
+
+::conversions-11::A patient weighs 143 lb. What is that in kilograms (kg)? Write the number only (kg).{
+#65:0
+####65 kg. 2.2 lb \= 1 kg, so 143 ÷ 2.2 \= 65 kg
+}
+
+::conversions-12::Change 250 mL to liters (L). Write the number only (L).{
+#0.25:0
+####0.25 L. 1,000 mL \= 1 L, so 250 ÷ 1,000 \= 0.25 L
+}
+
+::conversions-13::Change 0.4 g to milligrams (mg). Write the number only (mg).{
+#400:0
+####400 mg. 1 g \= 1,000 mg, so 0.4 × 1,000 \= 400 mg
+}
+
+::conversions-14::A patient drinks 8 oz of water. How many mL do you record? Write the number only (mL).{
+#240:0
+####240 mL. 1 oz \= 30 mL, so 8 × 30 \= 240 mL
+}
+
+::conversions-15::Change 88 mcg to milligrams (mg). Write the number only (mg).{
+#0.088:0
+####0.088 mg. 1,000 mcg \= 1 mg, so 88 ÷ 1,000 \= 0.088 mg
+}
+
+::conversions-16::A newborn weighs 3.4 kg. What is that in grams (g)? Write the number only (g).{
+#3400:0
+####3,400 g. 1 kg \= 1,000 g, so 3.4 × 1,000 \= 3,400 g
+}
+
+::conversions-17::A child weighs 12 kg. The parents ask for the weight in pounds (lb). What do you tell them? Write the number only (lb).{
+#26.4:0
+####26.4 lb. 1 kg \= 2.2 lb, so 12 × 2.2 \= 26.4 lb
+}
+
+::conversions-18::Change 112 mcg to milligrams (mg). Write the number only (mg).{
+#0.112:0
+####0.112 mg. 1,000 mcg \= 1 mg, so 112 ÷ 1,000 \= 0.112 mg
+}
+
+::conversions-19::Change 1.5 tsp to milliliters (mL). Write the number only (mL).{
+#7.5:0
+####7.5 mL. 1 tsp \= 5 mL, so 1.5 × 5 \= 7.5 mL
+}
+
+::conversions-20::Change 4,500 mL to liters (L). Write the number only (L).{
+#4.5:0
+####4.5 L. 1,000 mL \= 1 L, so 4,500 ÷ 1,000 \= 4.5 L
+}
+
+::conversions-21::Change 0.6 mg to micrograms (mcg). Write the number only (mcg).{
+#600:0
+####600 mcg. 1 mg \= 1,000 mcg, so 0.6 × 1,000 \= 600 mcg
+}
+
+::conversions-22::A patient weighs 165 lb. What is that in kilograms (kg)? Write the number only (kg).{
+#75:0
+####75 kg. 2.2 lb \= 1 kg, so 165 ÷ 2.2 \= 75 kg
+}
+
+::conversions-23::Change 45 mL to tablespoons (tbsp). Write the number only (tbsp).{
+#3:0
+####3 tbsp. 15 mL \= 1 tbsp, so 45 ÷ 15 \= 3 tbsp
+}
+
+::conversions-24::An infusion runs for 90 minutes. How many hours is that? Write the number only (h).{
+#1.5:0
+####1.5 h. 60 min \= 1 h, so 90 ÷ 60 \= 1.5 h
+}
+
+::tablets-1::Ordered\: furosemide 40 mg by mouth once a day. On hand\: 20 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 40 mg ÷ 20 mg per tablet \= 2 tablets
+}
+
+::tablets-2::Ordered\: metoprolol tartrate 50 mg by mouth twice a day. On hand\: 25 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 50 mg ÷ 25 mg per tablet \= 2 tablets
+}
+
+::tablets-3::Ordered\: levothyroxine 0.1 mg by mouth once a day. On hand\: 50 mcg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 1 mg \= 1,000 mcg, so 0.1 × 1,000 \= 100 mcg; 100 mcg ÷ 50 mcg per tablet \= 2 tablets
+}
+
+::tablets-4::Ordered\: warfarin 7.5 mg by mouth once a day. On hand\: 5 mg scored tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#1.5:0
+####1.5 tablets. 7.5 mg ÷ 5 mg per tablet \= 1.5 tablets
+}
+
+::tablets-5::Ordered\: gabapentin 600 mg by mouth three times a day. On hand\: 300 mg capsules. How many capsules do you give for each dose? Write the number only (capsules).{
+#2:0
+####2 capsules. 600 mg ÷ 300 mg per capsule \= 2 capsules
+}
+
+::tablets-6::Ordered\: prednisone 30 mg by mouth once a day. On hand\: 10 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#3:0
+####3 tablets. 30 mg ÷ 10 mg per tablet \= 3 tablets
+}
+
+::tablets-7::Ordered\: digoxin 0.125 mg by mouth once a day. On hand\: 250 mcg scored tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#0.5:0
+####0.5 tablet. 1 mg \= 1,000 mcg, so 0.125 × 1,000 \= 125 mcg; 125 mcg ÷ 250 mcg per tablet \= 0.5 tablets
+}
+
+::tablets-8::Ordered\: lisinopril 20 mg by mouth once a day. On hand\: 10 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 20 mg ÷ 10 mg per tablet \= 2 tablets
+}
+
+::tablets-9::Ordered\: furosemide 80 mg by mouth once a day. On hand\: 40 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 80 mg ÷ 40 mg per tablet \= 2 tablets
+}
+
+::tablets-10::Ordered\: levothyroxine 0.075 mg by mouth once a day. On hand\: 25 mcg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#3:0
+####3 tablets. 1 mg \= 1,000 mcg, so 0.075 × 1,000 \= 75 mcg; 75 mcg ÷ 25 mcg per tablet \= 3 tablets
+}
+
+::tablets-11::Ordered\: warfarin 2.5 mg by mouth once a day. On hand\: 5 mg scored tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#0.5:0
+####0.5 tablet. 2.5 mg ÷ 5 mg per tablet \= 0.5 tablets
+}
+
+::tablets-12::Ordered\: prednisone 15 mg by mouth once a day. On hand\: 5 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#3:0
+####3 tablets. 15 mg ÷ 5 mg per tablet \= 3 tablets
+}
+
+::tablets-13::Ordered\: potassium chloride extended-release 20 mEq by mouth once a day. On hand\: 10 mEq tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 20 mEq ÷ 10 mEq per tablet \= 2 tablets
+}
+
+::tablets-14::Ordered\: metoprolol tartrate 100 mg by mouth twice a day. On hand\: 50 mg tablets. How many tablets do you give in a whole day? Write the number only (tablets).{
+#4:0
+####4 tablets. 100 mg ÷ 50 mg per tablet \= 2 tablets; 2 × 2 doses \= 4 tablets
+}
+
+::tablets-15::Ordered\: digoxin 0.25 mg by mouth once a day. On hand\: 125 mcg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 1 mg \= 1,000 mcg, so 0.25 × 1,000 \= 250 mcg; 250 mcg ÷ 125 mcg per tablet \= 2 tablets
+}
+
+::tablets-16::Ordered\: gabapentin 300 mg by mouth three times a day. On hand\: 100 mg capsules. How many capsules do you give for each dose? Write the number only (capsules).{
+#3:0
+####3 capsules. 300 mg ÷ 100 mg per capsule \= 3 capsules
+}
+
+::tablets-17::Ordered\: lisinopril 40 mg by mouth once a day. On hand\: 20 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 40 mg ÷ 20 mg per tablet \= 2 tablets
+}
+
+::tablets-18::Ordered\: levothyroxine 0.15 mg by mouth once a day. On hand\: 75 mcg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 1 mg \= 1,000 mcg, so 0.15 × 1,000 \= 150 mcg; 150 mcg ÷ 75 mcg per tablet \= 2 tablets
+}
+
+::tablets-19::Ordered\: warfarin 3 mg by mouth once a day. On hand\: 2 mg scored tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#1.5:0
+####1.5 tablets. 3 mg ÷ 2 mg per tablet \= 1.5 tablets
+}
+
+::tablets-20::Ordered\: furosemide 20 mg by mouth once a day. On hand\: 40 mg scored tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#0.5:0
+####0.5 tablet. 20 mg ÷ 40 mg per tablet \= 0.5 tablets
+}
+
+::tablets-21::Ordered\: prednisone 60 mg by mouth once a day. On hand\: 20 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#3:0
+####3 tablets. 60 mg ÷ 20 mg per tablet \= 3 tablets
+}
+
+::tablets-22::Ordered\: metoprolol tartrate 75 mg by mouth twice a day. On hand\: 50 mg scored tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#1.5:0
+####1.5 tablets. 75 mg ÷ 50 mg per tablet \= 1.5 tablets
+}
+
+::tablets-23::Ordered\: gabapentin 600 mg by mouth three times a day. On hand\: 300 mg capsules. How many capsules do you give in a whole day? Write the number only (capsules).{
+#6:0
+####6 capsules. 600 mg ÷ 300 mg per capsule \= 2 capsules; 2 × 3 doses \= 6 capsules
+}
+
+::tablets-24::Ordered\: levothyroxine 0.2 mg by mouth once a day. On hand\: 100 mcg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 1 mg \= 1,000 mcg, so 0.2 × 1,000 \= 200 mcg; 200 mcg ÷ 100 mcg per tablet \= 2 tablets
+}
+
+::liquids-1::Ordered\: furosemide 40 mg IV. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#4:0
+####4 mL. 40 mg ÷ 10 mg × 1 mL \= 4 mL
+}
+
+::liquids-2::Ordered\: heparin 5,000 units under the skin. On hand\: a vial labeled 10,000 units/mL. How many mL do you draw up? Write the number only (mL).{
+#0.5:0
+####0.5 mL. 5,000 units ÷ 10,000 units × 1 mL \= 0.5 mL
+}
+
+::liquids-3::Ordered\: amoxicillin suspension 500 mg by mouth. On hand\: a bottle labeled 200 mg/5 mL. How many mL do you give? Write the number only (mL).{
+#12.5:0
+####12.5 mL. 500 mg ÷ 200 mg × 5 mL \= 12.5 mL
+}
+
+::liquids-4::Ordered\: ondansetron 4 mg IV. On hand\: a vial labeled 2 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#2:0
+####2 mL. 4 mg ÷ 2 mg × 1 mL \= 2 mL
+}
+
+::liquids-5::Ordered\: morphine 6 mg IV. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.6:0
+####0.6 mL. 6 mg ÷ 10 mg × 1 mL \= 0.6 mL
+}
+
+::liquids-6::Ordered\: potassium chloride oral solution 30 mEq by mouth. On hand\: a bottle labeled 20 mEq/15 mL. How many mL do you give? Write the number only (mL).{
+#22.5:0
+####22.5 mL. 30 mEq ÷ 20 mEq × 15 mL \= 22.5 mL
+}
+
+::liquids-7::Ordered\: diphenhydramine 25 mg IV. On hand\: a vial labeled 50 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.5:0
+####0.5 mL. 25 mg ÷ 50 mg × 1 mL \= 0.5 mL
+}
+
+::liquids-8::Ordered\: digoxin 0.125 mg IV. On hand\: a vial labeled 250 mcg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.5:0
+####0.5 mL. 1 mg \= 1,000 mcg, so 0.125 × 1,000 \= 125 mcg; 125 mcg ÷ 250 mcg × 1 mL \= 0.5 mL
+}
+
+::liquids-9::Ordered\: famotidine 20 mg IV. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#2:0
+####2 mL. 20 mg ÷ 10 mg × 1 mL \= 2 mL
+}
+
+::liquids-10::Ordered\: naloxone 0.8 mg IV. On hand\: a vial labeled 0.4 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#2:0
+####2 mL. 0.8 mg ÷ 0.4 mg × 1 mL \= 2 mL
+}
+
+::liquids-11::Ordered\: furosemide 25 mg IV. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#2.5:0
+####2.5 mL. 25 mg ÷ 10 mg × 1 mL \= 2.5 mL
+}
+
+::liquids-12::Ordered\: lorazepam 3 mg IM. On hand\: a vial labeled 4 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.75:0
+####0.75 mL. 3 mg ÷ 4 mg × 1 mL \= 0.75 mL
+}
+
+::liquids-13::Ordered\: amoxicillin suspension 875 mg by mouth. On hand\: a bottle labeled 400 mg/5 mL. How many mL do you give? Round to the nearest tenth. Write the number only (mL).{
+#10.9:0.05
+####10.9 mL. 875 mg ÷ 400 mg × 5 mL \= 10.9375, which rounds to 10.9 mL
+}
+
+::liquids-14::Ordered\: ketorolac 15 mg IV. On hand\: a vial labeled 30 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.5:0
+####0.5 mL. 15 mg ÷ 30 mg × 1 mL \= 0.5 mL
+}
+
+::liquids-15::Ordered\: morphine 3 mg IV. On hand\: a vial labeled 4 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.75:0
+####0.75 mL. 3 mg ÷ 4 mg × 1 mL \= 0.75 mL
+}
+
+::liquids-16::Ordered\: potassium chloride oral solution 10 mEq by mouth. On hand\: a bottle labeled 20 mEq/15 mL. How many mL do you give? Write the number only (mL).{
+#7.5:0
+####7.5 mL. 10 mEq ÷ 20 mEq × 15 mL \= 7.5 mL
+}
+
+::liquids-17::Ordered\: furosemide 20 mg IV. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#2:0
+####2 mL. 20 mg ÷ 10 mg × 1 mL \= 2 mL
+}
+
+::liquids-18::Ordered\: naloxone 2 mg IV. On hand\: a vial labeled 0.4 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#5:0
+####5 mL. 2 mg ÷ 0.4 mg × 1 mL \= 5 mL
+}
+
+::liquids-19::Ordered\: diphenhydramine 10 mg IV. On hand\: a vial labeled 50 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.2:0
+####0.2 mL. 10 mg ÷ 50 mg × 1 mL \= 0.2 mL
+}
+
+::liquids-20::Ordered\: amoxicillin suspension 250 mg by mouth. On hand\: a bottle labeled 400 mg/5 mL. How many mL do you give? Round to the nearest tenth. Write the number only (mL).{
+#3.1:0.05
+####3.1 mL. 250 mg ÷ 400 mg × 5 mL \= 3.125, which rounds to 3.1 mL
+}
+
+::liquids-21::Ordered\: morphine 5 mg IV. On hand\: a vial labeled 8 mg/mL. How many mL do you draw up? Round to the nearest hundredth. Write the number only (mL).{
+#0.63:0.005
+####0.63 mL. 5 mg ÷ 8 mg × 1 mL \= 0.625, which rounds to 0.63 mL
+}
+
+::liquids-22::Ordered\: digoxin 0.2 mg IV. On hand\: a vial labeled 250 mcg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.8:0
+####0.8 mL. 1 mg \= 1,000 mcg, so 0.2 × 1,000 \= 200 mcg; 200 mcg ÷ 250 mcg × 1 mL \= 0.8 mL
+}
+
+::liquids-23::Ordered\: lorazepam 2 mg IV. On hand\: a vial labeled 4 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.5:0
+####0.5 mL. 2 mg ÷ 4 mg × 1 mL \= 0.5 mL
+}
+
+::liquids-24::Ordered\: acetaminophen 650 mg IV. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#65:0
+####65 mL. 650 mg ÷ 10 mg × 1 mL \= 65 mL
+}
+
+::weight-based-1::Ordered\: ondansetron 0.1 mg/kg IV for a child who weighs 22 kg. How many mg do you give? Write the number only (mg).{
+#2.2:0
+####2.2 mg. 0.1 mg/kg × 22 kg \= 2.2 mg
+}
+
+::weight-based-2::Ordered\: acetaminophen 15 mg/kg IV for a child who weighs 44 lb. How many mg do you give? Write the number only (mg).{
+#300:0
+####300 mg. 2.2 lb \= 1 kg, so 44 ÷ 2.2 \= 20 kg; 15 mg/kg × 20 kg \= 300 mg
+}
+
+::weight-based-3::Ordered\: enoxaparin 1 mg/kg under the skin for an adult who weighs 75 kg. On hand\: a syringe labeled 100 mg/mL. How many mL do you give? Write the number only (mL).{
+#0.75:0
+####0.75 mL. 1 mg/kg × 75 kg \= 75 mg; 75 mg ÷ 100 mg × 1 mL \= 0.75 mL
+}
+
+::weight-based-4::Ordered\: amoxicillin suspension 25 mg/kg/day by mouth in 2 equal doses for a child who weighs 16 kg. On hand\: a bottle labeled 200 mg/5 mL. How many mL do you give for each dose? Write the number only (mL).{
+#5:0
+####5 mL. 25 mg/kg × 16 kg \= 400 mg a day; 400 mg ÷ 2 doses \= 200 mg; 200 mg ÷ 200 mg × 5 mL \= 5 mL
+}
+
+::weight-based-5::Ordered\: gentamicin 3 mg/kg/day IV in 3 equal doses for an adult who weighs 60 kg. How many mg do you give for each dose? Write the number only (mg).{
+#60:0
+####60 mg. 3 mg/kg × 60 kg \= 180 mg a day; 180 mg ÷ 3 doses \= 60 mg
+}
+
+::weight-based-6::Ordered\: morphine 0.1 mg/kg IV for an adult who weighs 154 lb. How many mg do you give? Write the number only (mg).{
+#7:0
+####7 mg. 2.2 lb \= 1 kg, so 154 ÷ 2.2 \= 70 kg; 0.1 mg/kg × 70 kg \= 7 mg
+}
+
+::weight-based-7::Ordered\: vancomycin 10 mg/kg IV every 6 hours for a child who weighs 18 kg. How many mg do you give? Write the number only (mg).{
+#180:0
+####180 mg. 10 mg/kg × 18 kg \= 180 mg
+}
+
+::weight-based-8::Ordered\: ibuprofen suspension 10 mg/kg by mouth for a child who weighs 33 lb. On hand\: a bottle labeled 100 mg/5 mL. How many mL do you give? Write the number only (mL).{
+#7.5:0
+####7.5 mL. 2.2 lb \= 1 kg, so 33 ÷ 2.2 \= 15 kg; 10 mg/kg × 15 kg \= 150 mg; 150 mg ÷ 100 mg × 5 mL \= 7.5 mL
+}
+
+::weight-based-9::Ordered\: ceftriaxone 50 mg/kg IV once a day for a child who weighs 24 kg. How many mg do you give? Write the number only (mg).{
+#1200:0
+####1,200 mg. 50 mg/kg × 24 kg \= 1,200 mg
+}
+
+::weight-based-10::Ordered\: furosemide 1 mg/kg IV for a child who weighs 12 kg. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#1.2:0
+####1.2 mL. 1 mg/kg × 12 kg \= 12 mg; 12 mg ÷ 10 mg × 1 mL \= 1.2 mL
+}
+
+::weight-based-11::Ordered\: amoxicillin suspension 45 mg/kg/day by mouth in 2 equal doses for a child who weighs 16 kg. On hand\: a bottle labeled 400 mg/5 mL. How many mL do you give for each dose? Write the number only (mL).{
+#4.5:0
+####4.5 mL. 45 mg/kg × 16 kg \= 720 mg a day; 720 mg ÷ 2 doses \= 360 mg; 360 mg ÷ 400 mg × 5 mL \= 4.5 mL
+}
+
+::weight-based-12::Ordered\: enoxaparin 1 mg/kg under the skin for an adult who weighs 187 lb. On hand\: a syringe labeled 100 mg/mL. How many mL do you give? Write the number only (mL).{
+#0.85:0
+####0.85 mL. 2.2 lb \= 1 kg, so 187 ÷ 2.2 \= 85 kg; 1 mg/kg × 85 kg \= 85 mg; 85 mg ÷ 100 mg × 1 mL \= 0.85 mL
+}
+
+::weight-based-13::Ordered\: acetaminophen 15 mg/kg IV for a child who weighs 12 kg. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#18:0
+####18 mL. 15 mg/kg × 12 kg \= 180 mg; 180 mg ÷ 10 mg × 1 mL \= 18 mL
+}
+
+::weight-based-14::Ordered\: gentamicin 2.5 mg/kg IV every 8 hours for a child who weighs 14 kg. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#3.5:0
+####3.5 mL. 2.5 mg/kg × 14 kg \= 35 mg; 35 mg ÷ 10 mg × 1 mL \= 3.5 mL
+}
+
+::weight-based-15::Ordered\: famotidine 0.25 mg/kg IV every 12 hours for a child who weighs 30 kg. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#0.75:0
+####0.75 mL. 0.25 mg/kg × 30 kg \= 7.5 mg; 7.5 mg ÷ 10 mg × 1 mL \= 0.75 mL
+}
+
+::weight-based-16::Ordered\: ondansetron 0.15 mg/kg IV for a child who weighs 44 lb. On hand\: a vial labeled 2 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#1.5:0
+####1.5 mL. 2.2 lb \= 1 kg, so 44 ÷ 2.2 \= 20 kg; 0.15 mg/kg × 20 kg \= 3 mg; 3 mg ÷ 2 mg × 1 mL \= 1.5 mL
+}
+
+::weight-based-17::Ordered\: vancomycin 10 mg/kg IV every 6 hours for a child who weighs 55 lb. How many mg do you give? Write the number only (mg).{
+#250:0
+####250 mg. 2.2 lb \= 1 kg, so 55 ÷ 2.2 \= 25 kg; 10 mg/kg × 25 kg \= 250 mg
+}
+
+::weight-based-18::Ordered\: ceftriaxone 75 mg/kg/day IV in 2 equal doses for a child who weighs 16 kg. How many mg do you give for each dose? Write the number only (mg).{
+#600:0
+####600 mg. 75 mg/kg × 16 kg \= 1,200 mg a day; 1,200 mg ÷ 2 doses \= 600 mg
+}
+
+::weight-based-19::Ordered\: ibuprofen suspension 5 mg/kg by mouth for a child who weighs 18 kg. On hand\: a bottle labeled 100 mg/5 mL. How many mL do you give? Write the number only (mL).{
+#4.5:0
+####4.5 mL. 5 mg/kg × 18 kg \= 90 mg; 90 mg ÷ 100 mg × 5 mL \= 4.5 mL
+}
+
+::weight-based-20::Ordered\: morphine 0.1 mg/kg IV for an adult who weighs 80 kg. On hand\: a vial labeled 4 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#2:0
+####2 mL. 0.1 mg/kg × 80 kg \= 8 mg; 8 mg ÷ 4 mg × 1 mL \= 2 mL
+}
+
+::weight-based-21::Ordered\: amoxicillin suspension 40 mg/kg/day by mouth in 3 equal doses for a child who weighs 18 kg. On hand\: a bottle labeled 200 mg/5 mL. How many mL do you give for each dose? Write the number only (mL).{
+#6:0
+####6 mL. 40 mg/kg × 18 kg \= 720 mg a day; 720 mg ÷ 3 doses \= 240 mg; 240 mg ÷ 200 mg × 5 mL \= 6 mL
+}
+
+::weight-based-22::Ordered\: gentamicin 3 mg/kg/day IV in 3 equal doses for an adult who weighs 176 lb. On hand\: a vial labeled 40 mg/mL. How many mL do you draw up for each dose? Write the number only (mL).{
+#2:0
+####2 mL. 2.2 lb \= 1 kg, so 176 ÷ 2.2 \= 80 kg; 3 mg/kg × 80 kg \= 240 mg a day; 240 mg ÷ 3 doses \= 80 mg; 80 mg ÷ 40 mg × 1 mL \= 2 mL
+}
+
+::weight-based-23::Ordered\: acetaminophen 12.5 mg/kg IV for a child who weighs 26 kg. On hand\: a vial labeled 10 mg/mL. How many mL do you draw up? Write the number only (mL).{
+#32.5:0
+####32.5 mL. 12.5 mg/kg × 26 kg \= 325 mg; 325 mg ÷ 10 mg × 1 mL \= 32.5 mL
+}
+
+::weight-based-24::Ordered\: diphenhydramine 5 mg/kg/day IV in 4 equal doses for a child who weighs 20 kg. On hand\: a vial labeled 50 mg/mL. How many mL do you draw up for each dose? Write the number only (mL).{
+#0.5:0
+####0.5 mL. 5 mg/kg × 20 kg \= 100 mg a day; 100 mg ÷ 4 doses \= 25 mg; 25 mg ÷ 50 mg × 1 mL \= 0.5 mL
+}
+
+::iv-flow-rates-1::Ordered\: 1,000 mL of 0.9% sodium chloride IV over 8 hours by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#125:0
+####125 mL/h. 1,000 mL ÷ 8 h \= 125 mL/h
+}
+
+::iv-flow-rates-2::Ordered\: cefazolin 1 g in 50 mL IV over 30 minutes by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#100:0
+####100 mL/h. 50 mL ÷ 30 min × 60 min/h \= 100 mL/h
+}
+
+::iv-flow-rates-3::Ordered\: 1,000 mL of lactated Ringer's IV over 12 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#83.3:0.05
+####83.3 mL/h. 1,000 mL ÷ 12 h \= 83.3333, which rounds to 83.3 mL/h
+}
+
+::iv-flow-rates-4::Ordered\: vancomycin 1 g in 250 mL IV over 90 minutes by pump. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#166.7:0.05
+####166.7 mL/h. 250 mL ÷ 90 min × 60 min/h \= 166.6667, which rounds to 166.7 mL/h
+}
+
+::iv-flow-rates-5::Ordered\: acetaminophen 1,000 mg in 100 mL IV over 15 minutes by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#400:0
+####400 mL/h. 100 mL ÷ 15 min × 60 min/h \= 400 mL/h
+}
+
+::iv-flow-rates-6::Ordered\: 500 mL of 0.9% sodium chloride IV over 2.5 hours by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#200:0
+####200 mL/h. 500 mL ÷ 2.5 h \= 200 mL/h
+}
+
+::iv-flow-rates-7::Ordered\: 1,000 mL of 5% dextrose in 0.45% sodium chloride IV over 16 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#62.5:0
+####62.5 mL/h. 1,000 mL ÷ 16 h \= 62.5 mL/h
+}
+
+::iv-flow-rates-8::Ordered\: a bolus of 250 mL of 0.9% sodium chloride IV over 30 minutes by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#500:0
+####500 mL/h. 250 mL ÷ 30 min × 60 min/h \= 500 mL/h
+}
+
+::iv-flow-rates-9::Ordered\: 1,000 mL of lactated Ringer's IV over 10 hours by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#100:0
+####100 mL/h. 1,000 mL ÷ 10 h \= 100 mL/h
+}
+
+::iv-flow-rates-10::Ordered\: cefazolin 2 g in 100 mL IV over 30 minutes by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#200:0
+####200 mL/h. 100 mL ÷ 30 min × 60 min/h \= 200 mL/h
+}
+
+::iv-flow-rates-11::Ordered\: 750 mL of 0.9% sodium chloride IV over 6 hours by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#125:0
+####125 mL/h. 750 mL ÷ 6 h \= 125 mL/h
+}
+
+::iv-flow-rates-12::Ordered\: levofloxacin 750 mg in 150 mL IV over 90 minutes by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#100:0
+####100 mL/h. 150 mL ÷ 90 min × 60 min/h \= 100 mL/h
+}
+
+::iv-flow-rates-13::Ordered\: 1,000 mL of 0.9% sodium chloride IV over 24 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#41.7:0.05
+####41.7 mL/h. 1,000 mL ÷ 24 h \= 41.6667, which rounds to 41.7 mL/h
+}
+
+::iv-flow-rates-14::Ordered\: a bolus of 250 mL of lactated Ringer's IV over 20 minutes by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#750:0
+####750 mL/h. 250 mL ÷ 20 min × 60 min/h \= 750 mL/h
+}
+
+::iv-flow-rates-15::Ordered\: one unit of red blood cells (350 mL) IV over 3 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#116.7:0.05
+####116.7 mL/h. 350 mL ÷ 3 h \= 116.6667, which rounds to 116.7 mL/h
+}
+
+::iv-flow-rates-16::Ordered\: 1,200 mL of lactated Ringer's IV over 16 hours by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#75:0
+####75 mL/h. 1,200 mL ÷ 16 h \= 75 mL/h
+}
+
+::iv-flow-rates-17::Ordered\: 1,000 mL of 0.9% sodium chloride IV over 6 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#166.7:0.05
+####166.7 mL/h. 1,000 mL ÷ 6 h \= 166.6667, which rounds to 166.7 mL/h
+}
+
+::iv-flow-rates-18::Ordered\: cefazolin 3 g in 150 mL IV over 30 minutes by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#300:0
+####300 mL/h. 150 mL ÷ 30 min × 60 min/h \= 300 mL/h
+}
+
+::iv-flow-rates-19::Ordered\: 2,000 mL of lactated Ringer's IV over 24 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#83.3:0.05
+####83.3 mL/h. 2,000 mL ÷ 24 h \= 83.3333, which rounds to 83.3 mL/h
+}
+
+::iv-flow-rates-20::Ordered\: vancomycin 1 g in 200 mL IV over 60 minutes by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#200:0
+####200 mL/h. 200 mL ÷ 60 min × 60 min/h \= 200 mL/h
+}
+
+::iv-flow-rates-21::Ordered\: one unit of red blood cells (300 mL) IV over 4 hours by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#75:0
+####75 mL/h. 300 mL ÷ 4 h \= 75 mL/h
+}
+
+::iv-flow-rates-22::Ordered\: metronidazole 500 mg in 100 mL IV over 1 hour by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#100:0
+####100 mL/h. 100 mL ÷ 1 h \= 100 mL/h
+}
+
+::iv-flow-rates-23::Ordered\: 500 mL of 5% dextrose in water IV over 8 hours by pump. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#62.5:0
+####62.5 mL/h. 500 mL ÷ 8 h \= 62.5 mL/h
+}
+
+::iv-flow-rates-24::Ordered\: a bolus of 100 mL of 0.9% sodium chloride IV over 20 minutes by pump. What rate do you set, in mL/h? Write the number only (mL/h).{
+#300:0
+####300 mL/h. 100 mL ÷ 20 min × 60 min/h \= 300 mL/h
+}
+
+::iv-drip-rates-1::Ordered\: 1,000 mL of 0.9% sodium chloride IV over 8 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#31:0.5
+####31 gtt/min. 8 h × 60 \= 480 min; 1,000 mL × 15 gtt/mL ÷ 480 min \= 31.25, which rounds to 31 gtt/min
+}
+
+::iv-drip-rates-2::Ordered\: 500 mL of lactated Ringer's IV over 4 hours by gravity. The tubing gives 20 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#42:0.5
+####42 gtt/min. 4 h × 60 \= 240 min; 500 mL × 20 gtt/mL ÷ 240 min \= 41.6667, which rounds to 42 gtt/min
+}
+
+::iv-drip-rates-3::Ordered\: 0.9% sodium chloride IV at 125 mL/h. There is no pump, and the tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#21:0.5
+####21 gtt/min. 125 mL/h × 10 gtt/mL ÷ 60 min/h \= 20.8333, which rounds to 21 gtt/min
+}
+
+::iv-drip-rates-4::Ordered\: cefazolin 1 g in 50 mL IV over 30 minutes by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#25:0
+####25 gtt/min. 50 mL × 15 gtt/mL ÷ 30 min \= 25 gtt/min
+}
+
+::iv-drip-rates-5::Ordered\: 5% dextrose in water IV at 50 mL/h. There is no pump, and the tubing gives 60 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#50:0
+####50 gtt/min. 50 mL/h × 60 gtt/mL ÷ 60 min/h \= 50 gtt/min
+}
+
+::iv-drip-rates-6::Ordered\: 1,000 mL of 0.9% sodium chloride IV over 12 hours by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#14:0.5
+####14 gtt/min. 12 h × 60 \= 720 min; 1,000 mL × 10 gtt/mL ÷ 720 min \= 13.8889, which rounds to 14 gtt/min
+}
+
+::iv-drip-rates-7::Ordered\: 250 mL of 0.9% sodium chloride IV over 90 minutes by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#28:0.5
+####28 gtt/min. 250 mL × 10 gtt/mL ÷ 90 min \= 27.7778, which rounds to 28 gtt/min
+}
+
+::iv-drip-rates-8::Ordered\: lactated Ringer's IV at 80 mL/h. There is no pump, and the tubing gives 15 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#20:0
+####20 gtt/min. 80 mL/h × 15 gtt/mL ÷ 60 min/h \= 20 gtt/min
+}
+
+::iv-drip-rates-9::Ordered\: 1,000 mL of lactated Ringer's IV over 10 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#25:0
+####25 gtt/min. 10 h × 60 \= 600 min; 1,000 mL × 15 gtt/mL ÷ 600 min \= 25 gtt/min
+}
+
+::iv-drip-rates-10::Ordered\: 0.9% sodium chloride IV at 100 mL/h. There is no pump, and the tubing gives 20 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#33:0.5
+####33 gtt/min. 100 mL/h × 20 gtt/mL ÷ 60 min/h \= 33.3333, which rounds to 33 gtt/min
+}
+
+::iv-drip-rates-11::Ordered\: vancomycin 1 g in 250 mL IV over 90 minutes by gravity. The tubing gives 20 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#56:0.5
+####56 gtt/min. 250 mL × 20 gtt/mL ÷ 90 min \= 55.5556, which rounds to 56 gtt/min
+}
+
+::iv-drip-rates-12::Ordered\: 500 mL of 0.9% sodium chloride IV over 6 hours by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#14:0.5
+####14 gtt/min. 6 h × 60 \= 360 min; 500 mL × 10 gtt/mL ÷ 360 min \= 13.8889, which rounds to 14 gtt/min
+}
+
+::iv-drip-rates-13::Ordered\: 5% dextrose in 0.45% sodium chloride IV at 35 mL/h. There is no pump, and the tubing gives 60 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#35:0
+####35 gtt/min. 35 mL/h × 60 gtt/mL ÷ 60 min/h \= 35 gtt/min
+}
+
+::iv-drip-rates-14::Ordered\: 1,000 mL of lactated Ringer's IV over 6 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#42:0.5
+####42 gtt/min. 6 h × 60 \= 360 min; 1,000 mL × 15 gtt/mL ÷ 360 min \= 41.6667, which rounds to 42 gtt/min
+}
+
+::iv-drip-rates-15::Ordered\: one unit of red blood cells (300 mL) IV over 3 hours by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#17:0.5
+####17 gtt/min. 3 h × 60 \= 180 min; 300 mL × 10 gtt/mL ÷ 180 min \= 16.6667, which rounds to 17 gtt/min
+}
+
+::iv-drip-rates-16::Ordered\: 750 mL of 0.9% sodium chloride IV over 8 hours by gravity. The tubing gives 20 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#31:0.5
+####31 gtt/min. 8 h × 60 \= 480 min; 750 mL × 20 gtt/mL ÷ 480 min \= 31.25, which rounds to 31 gtt/min
+}
+
+::iv-drip-rates-17::Ordered\: 1,000 mL of 0.9% sodium chloride IV over 24 hours by gravity. The tubing gives 60 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#42:0.5
+####42 gtt/min. 24 h × 60 \= 1,440 min; 1,000 mL × 60 gtt/mL ÷ 1,440 min \= 41.6667, which rounds to 42 gtt/min
+}
+
+::iv-drip-rates-18::Ordered\: 1,500 mL of lactated Ringer's IV over 12 hours by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#21:0.5
+####21 gtt/min. 12 h × 60 \= 720 min; 1,500 mL × 10 gtt/mL ÷ 720 min \= 20.8333, which rounds to 21 gtt/min
+}
+
+::iv-drip-rates-19::Ordered\: cefazolin 2 g in 100 mL IV over 30 minutes by gravity. The tubing gives 10 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#33:0.5
+####33 gtt/min. 100 mL × 10 gtt/mL ÷ 30 min \= 33.3333, which rounds to 33 gtt/min
+}
+
+::iv-drip-rates-20::Ordered\: lactated Ringer's IV at 150 mL/h. There is no pump, and the tubing gives 20 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#50:0
+####50 gtt/min. 150 mL/h × 20 gtt/mL ÷ 60 min/h \= 50 gtt/min
+}
+
+::iv-drip-rates-21::Ordered\: 500 mL of 0.9% sodium chloride IV over 8 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#16:0.5
+####16 gtt/min. 8 h × 60 \= 480 min; 500 mL × 15 gtt/mL ÷ 480 min \= 15.625, which rounds to 16 gtt/min
+}
+
+::iv-drip-rates-22::Ordered\: levofloxacin 750 mg in 150 mL IV over 90 minutes by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#25:0
+####25 gtt/min. 150 mL × 15 gtt/mL ÷ 90 min \= 25 gtt/min
+}
+
+::iv-drip-rates-23::Ordered\: 2,000 mL of lactated Ringer's IV over 24 hours by gravity. The tubing gives 15 gtt/mL. How many drops do you count in a minute? Round to the nearest whole number. Write the number only (gtt/min).{
+#21:0.5
+####21 gtt/min. 24 h × 60 \= 1,440 min; 2,000 mL × 15 gtt/mL ÷ 1,440 min \= 20.8333, which rounds to 21 gtt/min
+}
+
+::iv-drip-rates-24::Ordered\: 0.9% sodium chloride IV at 60 mL/h. There is no pump, and the tubing gives 20 gtt/mL. How many drops do you count in a minute? Write the number only (gtt/min).{
+#20:0
+####20 gtt/min. 60 mL/h × 20 gtt/mL ÷ 60 min/h \= 20 gtt/min
+}
+
+::infusion-times-1::A full 1,000 mL bag runs at 125 mL/h. How many hours until it is empty? Write the number only (hours).{
+#8:0
+####8 hours. 1,000 mL ÷ 125 mL/h \= 8 hours
+}
+
+::infusion-times-2::A full 500 mL bag runs at 75 mL/h. How many hours until it is empty? Round to the nearest tenth. Write the number only (hours).{
+#6.7:0.05
+####6.7 hours. 500 mL ÷ 75 mL/h \= 6.6667, which rounds to 6.7 hours
+}
+
+::infusion-times-3::A 1,000 mL bag was hung at 0700 and runs at 100 mL/h. How many mL are left at 1400? Write the number only (mL).{
+#300:0
+####300 mL. 0700 to 1400 is 7 hours; 100 mL/h × 7 h \= 700 mL gone in; 1,000 - 700 \= 300 mL
+}
+
+::infusion-times-4::A 250 mL bag runs at 50 mL/h. How many hours until it is empty? Write the number only (hours).{
+#5:0
+####5 hours. 250 mL ÷ 50 mL/h \= 5 hours
+}
+
+::infusion-times-5::A maintenance IV runs at 83 mL/h. How many mL go in over a 12-hour shift? Write the number only (mL).{
+#996:0
+####996 mL. 83 mL/h × 12 h \= 996 mL
+}
+
+::infusion-times-6::1,000 mL runs by gravity at 25 gtt/min through tubing that gives 15 gtt/mL. How many hours will it take? Write the number only (hours).{
+#10:0
+####10 hours. 25 gtt/min ÷ 15 gtt/mL × 60 min/h \= 100 mL/h; 1,000 mL ÷ 100 mL/h \= 10 hours
+}
+
+::infusion-times-7::A 150 mL antibiotic runs at 100 mL/h. How many minutes until it is empty? Write the number only (minutes).{
+#90:0
+####90 minutes. 150 mL ÷ 100 mL/h × 60 min/h \= 90 minutes
+}
+
+::infusion-times-8::A 1,000 mL bag was hung at 0800 and runs at 80 mL/h. How many mL are left at 1300? Write the number only (mL).{
+#600:0
+####600 mL. 0800 to 1300 is 5 hours; 80 mL/h × 5 h \= 400 mL gone in; 1,000 - 400 \= 600 mL
+}
+
+::infusion-times-9::A full 1,000 mL bag runs at 150 mL/h. How many hours until it is empty? Round to the nearest tenth. Write the number only (hours).{
+#6.7:0.05
+####6.7 hours. 1,000 mL ÷ 150 mL/h \= 6.6667, which rounds to 6.7 hours
+}
+
+::infusion-times-10::A bag with 750 mL left in it runs at 60 mL/h. How many hours until it is empty? Write the number only (hours).{
+#12.5:0
+####12.5 hours. 750 mL ÷ 60 mL/h \= 12.5 hours
+}
+
+::infusion-times-11::A 1,000 mL bag was hung at 2200 and runs at 125 mL/h. How many mL are left at 0500? Write the number only (mL).{
+#125:0
+####125 mL. 2200 to 0500 is 7 hours; 125 mL/h × 7 h \= 875 mL gone in; 1,000 - 875 \= 125 mL
+}
+
+::infusion-times-12::A 100 mL antibiotic runs at 200 mL/h. How many minutes until it is empty? Write the number only (minutes).{
+#30:0
+####30 minutes. 100 mL ÷ 200 mL/h × 60 min/h \= 30 minutes
+}
+
+::infusion-times-13::A tube feeding runs at 42 mL/h around the clock. How many mL go in over 24 hours? Write the number only (mL).{
+#1008:0
+####1,008 mL. 42 mL/h × 24 h \= 1,008 mL
+}
+
+::infusion-times-14::500 mL runs by gravity at 20 gtt/min through tubing that gives 10 gtt/mL. How many hours will it take? Round to the nearest tenth. Write the number only (hours).{
+#4.2:0.05
+####4.2 hours. 20 gtt/min ÷ 10 gtt/mL × 60 min/h \= 120 mL/h; 500 mL ÷ 120 mL/h \= 4.1667, which rounds to 4.2 hours
+}
+
+::infusion-times-15::1,200 mL of tube feeding runs at 75 mL/h. How many hours until it is empty? Write the number only (hours).{
+#16:0
+####16 hours. 1,200 mL ÷ 75 mL/h \= 16 hours
+}
+
+::infusion-times-16::A 250 mL antibiotic runs at 167 mL/h. How many minutes until it is empty? Round to the nearest whole number. Write the number only (minutes).{
+#90:0.5
+####90 minutes. 250 mL ÷ 167 mL/h × 60 min/h \= 89.8204, which rounds to 90 minutes
+}
+
+::infusion-times-17::A full 1,000 mL bag runs at 75 mL/h. How many hours until it is empty? Round to the nearest tenth. Write the number only (hours).{
+#13.3:0.05
+####13.3 hours. 1,000 mL ÷ 75 mL/h \= 13.3333, which rounds to 13.3 hours
+}
+
+::infusion-times-18::A 300 mL unit of red blood cells runs at 120 mL/h. How many hours until it is empty? Write the number only (hours).{
+#2.5:0
+####2.5 hours. 300 mL ÷ 120 mL/h \= 2.5 hours
+}
+
+::infusion-times-19::A 1,000 mL bag was hung at 0600 and runs at 110 mL/h. How many mL are left at 1130? Write the number only (mL).{
+#395:0
+####395 mL. 0600 to 1130 is 5.5 hours; 110 mL/h × 5.5 h \= 605 mL gone in; 1,000 - 605 \= 395 mL
+}
+
+::infusion-times-20::500 mL runs by gravity at 42 gtt/min through tubing that gives 20 gtt/mL. How many hours will it take? Round to the nearest tenth. Write the number only (hours).{
+#4:0.05
+####4 hours. 42 gtt/min ÷ 20 gtt/mL × 60 min/h \= 126 mL/h; 500 mL ÷ 126 mL/h \= 3.9683, which rounds to 4 hours
+}
+
+::infusion-times-21::An IV runs at 125 mL/h for 4 hours and then at 75 mL/h for 8 hours. How many mL go in altogether? Write the number only (mL).{
+#1100:0
+####1,100 mL. 125 mL/h × 4 h \= 500 mL; 75 mL/h × 8 h \= 600 mL; 500 + 600 \= 1,100 mL
+}
+
+::infusion-times-22::A 100 mL antibiotic runs at 300 mL/h. How many minutes until it is empty? Write the number only (minutes).{
+#20:0
+####20 minutes. 100 mL ÷ 300 mL/h × 60 min/h \= 20 minutes
+}
+
+::infusion-times-23::2,000 mL of fluid runs at 125 mL/h. How many hours until it is empty? Write the number only (hours).{
+#16:0
+####16 hours. 2,000 mL ÷ 125 mL/h \= 16 hours
+}
+
+::infusion-times-24::A bag with 500 mL left in it runs at 60 mL/h. How many hours until it is empty? Round to the nearest tenth. Write the number only (hours).{
+#8.3:0.05
+####8.3 hours. 500 mL ÷ 60 mL/h \= 8.3333, which rounds to 8.3 hours
+}
+
+::heparin-1::Ordered\: heparin 1,000 units/h IV. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#10:0
+####10 mL/h. 25,000 units ÷ 250 mL \= 100 units/mL; 1,000 units/h ÷ 100 units/mL \= 10 mL/h
+}
+
+::heparin-2::Ordered\: heparin 1,200 units/h IV. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#24:0
+####24 mL/h. 25,000 units ÷ 500 mL \= 50 units/mL; 1,200 units/h ÷ 50 units/mL \= 24 mL/h
+}
+
+::heparin-3::A heparin drip runs at 16 mL/h. The bag holds 25,000 units in 250 mL. How many units does the patient get in an hour? Write the number only (units/h).{
+#1600:0
+####1,600 units/h. 25,000 units ÷ 250 mL \= 100 units/mL; 16 mL/h × 100 units/mL \= 1,600 units/h
+}
+
+::heparin-4::Ordered\: a heparin bolus of 80 units/kg IV for an adult who weighs 70 kg. How many units do you give? Write the number only (units).{
+#5600:0
+####5,600 units. 80 units/kg × 70 kg \= 5,600 units
+}
+
+::heparin-5::Ordered\: heparin 18 units/kg/h IV for an adult who weighs 70 kg. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#12.6:0
+####12.6 mL/h. 18 units/kg/h × 70 kg \= 1,260 units/h; 25,000 units ÷ 250 mL \= 100 units/mL; 1,260 units/h ÷ 100 units/mL \= 12.6 mL/h
+}
+
+::heparin-6::Ordered\: a heparin bolus of 5,000 units IV. On hand\: a vial labeled 1,000 units/mL. How many mL do you draw up? Write the number only (mL).{
+#5:0
+####5 mL. 5,000 units ÷ 1,000 units × 1 mL \= 5 mL
+}
+
+::heparin-7::A heparin drip runs at 22 mL/h. The bag holds 25,000 units in 500 mL. How many units does the patient get in an hour? Write the number only (units/h).{
+#1100:0
+####1,100 units/h. 25,000 units ÷ 500 mL \= 50 units/mL; 22 mL/h × 50 units/mL \= 1,100 units/h
+}
+
+::heparin-8::Ordered\: heparin 900 units/h IV. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#18:0
+####18 mL/h. 25,000 units ÷ 500 mL \= 50 units/mL; 900 units/h ÷ 50 units/mL \= 18 mL/h
+}
+
+::heparin-9::Ordered\: heparin 1,350 units/h IV. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#13.5:0
+####13.5 mL/h. 25,000 units ÷ 250 mL \= 100 units/mL; 1,350 units/h ÷ 100 units/mL \= 13.5 mL/h
+}
+
+::heparin-10::Ordered\: heparin 1,550 units/h IV. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#31:0
+####31 mL/h. 25,000 units ÷ 500 mL \= 50 units/mL; 1,550 units/h ÷ 50 units/mL \= 31 mL/h
+}
+
+::heparin-11::A heparin drip runs at 9.5 mL/h. The bag holds 25,000 units in 250 mL. How many units does the patient get in an hour? Write the number only (units/h).{
+#950:0
+####950 units/h. 25,000 units ÷ 250 mL \= 100 units/mL; 9.5 mL/h × 100 units/mL \= 950 units/h
+}
+
+::heparin-12::Ordered\: a heparin bolus of 80 units/kg IV for an adult who weighs 176 lb. How many units do you give? Write the number only (units).{
+#6400:0
+####6,400 units. 2.2 lb \= 1 kg, so 176 ÷ 2.2 \= 80 kg; 80 units/kg × 80 kg \= 6,400 units
+}
+
+::heparin-13::Ordered\: heparin 18 units/kg/h IV for an adult who weighs 60 kg. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#21.6:0
+####21.6 mL/h. 18 units/kg/h × 60 kg \= 1,080 units/h; 25,000 units ÷ 500 mL \= 50 units/mL; 1,080 units/h ÷ 50 units/mL \= 21.6 mL/h
+}
+
+::heparin-14::Ordered\: a heparin bolus of 6,000 units IV. On hand\: a vial labeled 5,000 units/mL. How many mL do you draw up? Write the number only (mL).{
+#1.2:0
+####1.2 mL. 6,000 units ÷ 5,000 units × 1 mL \= 1.2 mL
+}
+
+::heparin-15::A heparin drip runs at 27 mL/h. The bag holds 25,000 units in 500 mL. How many units does the patient get in an hour? Write the number only (units/h).{
+#1350:0
+####1,350 units/h. 25,000 units ÷ 500 mL \= 50 units/mL; 27 mL/h × 50 units/mL \= 1,350 units/h
+}
+
+::heparin-16::Ordered\: heparin 1,150 units/h IV. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#11.5:0
+####11.5 mL/h. 25,000 units ÷ 250 mL \= 100 units/mL; 1,150 units/h ÷ 100 units/mL \= 11.5 mL/h
+}
+
+::heparin-17::Ordered\: heparin 850 units/h IV. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#8.5:0
+####8.5 mL/h. 25,000 units ÷ 250 mL \= 100 units/mL; 850 units/h ÷ 100 units/mL \= 8.5 mL/h
+}
+
+::heparin-18::Ordered\: heparin 1,050 units/h IV. The bag holds 25,000 units in 500 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#21:0
+####21 mL/h. 25,000 units ÷ 500 mL \= 50 units/mL; 1,050 units/h ÷ 50 units/mL \= 21 mL/h
+}
+
+::heparin-19::A heparin drip runs at 12.5 mL/h. The bag holds 25,000 units in 250 mL. How many units does the patient get in an hour? Write the number only (units/h).{
+#1250:0
+####1,250 units/h. 25,000 units ÷ 250 mL \= 100 units/mL; 12.5 mL/h × 100 units/mL \= 1,250 units/h
+}
+
+::heparin-20::Ordered\: a heparin bolus of 60 units/kg IV for an adult who weighs 72 kg. How many units do you give? Write the number only (units).{
+#4320:0
+####4,320 units. 60 units/kg × 72 kg \= 4,320 units
+}
+
+::heparin-21::Ordered\: heparin 12 units/kg/h IV for an adult who weighs 72 kg. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#8.6:0.05
+####8.6 mL/h. 12 units/kg/h × 72 kg \= 864 units/h; 25,000 units ÷ 250 mL \= 100 units/mL; 864 units/h ÷ 100 units/mL \= 8.64, which rounds to 8.6 mL/h
+}
+
+::heparin-22::Ordered\: a heparin bolus of 4,000 units IV. On hand\: a vial labeled 5,000 units/mL. How many mL do you draw up? Write the number only (mL).{
+#0.8:0
+####0.8 mL. 4,000 units ÷ 5,000 units × 1 mL \= 0.8 mL
+}
+
+::heparin-23::A heparin drip runs at 32 mL/h. The bag holds 25,000 units in 500 mL. How many units does the patient get in an hour? Write the number only (units/h).{
+#1600:0
+####1,600 units/h. 25,000 units ÷ 500 mL \= 50 units/mL; 32 mL/h × 50 units/mL \= 1,600 units/h
+}
+
+::heparin-24::Ordered\: heparin 15 units/kg/h IV for an adult who weighs 198 lb. The bag holds 25,000 units in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#13.5:0
+####13.5 mL/h. 2.2 lb \= 1 kg, so 198 ÷ 2.2 \= 90 kg; 15 units/kg/h × 90 kg \= 1,350 units/h; 25,000 units ÷ 250 mL \= 100 units/mL; 1,350 units/h ÷ 100 units/mL \= 13.5 mL/h
+}
+
+::titrated-drips-1::Ordered\: norepinephrine 8 mcg/min IV. The bag holds 4 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#30:0
+####30 mL/h. 8 mcg/min × 60 \= 480 mcg/h; 1 mg \= 1,000 mcg, so 4 × 1,000 \= 4,000 mcg; 4,000 mcg ÷ 250 mL \= 16 mcg/mL; 480 mcg/h ÷ 16 mcg/mL \= 30 mL/h
+}
+
+::titrated-drips-2::Ordered\: dopamine 5 mcg/kg/min IV for an adult who weighs 80 kg. The bag holds 400 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#15:0
+####15 mL/h. 5 mcg/kg/min × 80 kg \= 400 mcg/min; 400 mcg/min × 60 \= 24,000 mcg/h; 1 mg \= 1,000 mcg, so 400 × 1,000 \= 400,000 mcg; 400,000 mcg ÷ 250 mL \= 1,600 mcg/mL; 24,000 mcg/h ÷ 1,600 mcg/mL \= 15 mL/h
+}
+
+::titrated-drips-3::Ordered\: nitroglycerin 10 mcg/min IV. The bag holds 50 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#3:0
+####3 mL/h. 10 mcg/min × 60 \= 600 mcg/h; 1 mg \= 1,000 mcg, so 50 × 1,000 \= 50,000 mcg; 50,000 mcg ÷ 250 mL \= 200 mcg/mL; 600 mcg/h ÷ 200 mcg/mL \= 3 mL/h
+}
+
+::titrated-drips-4::Ordered\: diltiazem 10 mg/h IV. The bag holds 125 mg in 125 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#10:0
+####10 mL/h. 125 mg ÷ 125 mL \= 1 mg/mL; 10 mg/h ÷ 1 mg/mL \= 10 mL/h
+}
+
+::titrated-drips-5::Ordered\: amiodarone 1 mg/min IV. The bag holds 900 mg in 500 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#33.3:0.05
+####33.3 mL/h. 1 mg/min × 60 \= 60 mg/h; 900 mg ÷ 500 mL \= 1.8 mg/mL; 60 mg/h ÷ 1.8 mg/mL \= 33.3333, which rounds to 33.3 mL/h
+}
+
+::titrated-drips-6::Ordered\: dobutamine 5 mcg/kg/min IV for an adult who weighs 70 kg. The bag holds 500 mg in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#10.5:0
+####10.5 mL/h. 5 mcg/kg/min × 70 kg \= 350 mcg/min; 350 mcg/min × 60 \= 21,000 mcg/h; 1 mg \= 1,000 mcg, so 500 × 1,000 \= 500,000 mcg; 500,000 mcg ÷ 250 mL \= 2,000 mcg/mL; 21,000 mcg/h ÷ 2,000 mcg/mL \= 10.5 mL/h
+}
+
+::titrated-drips-7::Ordered\: oxytocin 2 milliunits/min IV. The bag holds 10 units in 1,000 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#12:0
+####12 mL/h. 2 milliunits/min × 60 \= 120 milliunits/h; 1 unit \= 1,000 milliunits, so 10 × 1,000 \= 10,000 milliunits; 10,000 milliunits ÷ 1,000 mL \= 10 milliunits/mL; 120 milliunits/h ÷ 10 milliunits/mL \= 12 mL/h
+}
+
+::titrated-drips-8::A dopamine drip runs at 12 mL/h in an adult who weighs 64 kg. The bag holds 400 mg in 250 mL. How many mcg/kg/min does the patient get? Write the number only (mcg/kg/min).{
+#5:0
+####5 mcg/kg/min. 1 mg \= 1,000 mcg, so 400 × 1,000 \= 400,000 mcg; 400,000 mcg ÷ 250 mL \= 1,600 mcg/mL; 12 mL/h × 1,600 mcg/mL \= 19,200 mcg/h; 19,200 mcg/h ÷ 60 \= 320 mcg/min; 320 mcg/min ÷ 64 kg \= 5 mcg/kg/min
+}
+
+::titrated-drips-9::Ordered\: norepinephrine 4 mcg/min IV. The bag holds 4 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#15:0
+####15 mL/h. 4 mcg/min × 60 \= 240 mcg/h; 1 mg \= 1,000 mcg, so 4 × 1,000 \= 4,000 mcg; 4,000 mcg ÷ 250 mL \= 16 mcg/mL; 240 mcg/h ÷ 16 mcg/mL \= 15 mL/h
+}
+
+::titrated-drips-10::Ordered\: nitroglycerin 20 mcg/min IV. The bag holds 50 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#6:0
+####6 mL/h. 20 mcg/min × 60 \= 1,200 mcg/h; 1 mg \= 1,000 mcg, so 50 × 1,000 \= 50,000 mcg; 50,000 mcg ÷ 250 mL \= 200 mcg/mL; 1,200 mcg/h ÷ 200 mcg/mL \= 6 mL/h
+}
+
+::titrated-drips-11::Ordered\: dopamine 4 mcg/kg/min IV for an adult who weighs 154 lb. The bag holds 400 mg in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#10.5:0
+####10.5 mL/h. 2.2 lb \= 1 kg, so 154 ÷ 2.2 \= 70 kg; 4 mcg/kg/min × 70 kg \= 280 mcg/min; 280 mcg/min × 60 \= 16,800 mcg/h; 1 mg \= 1,000 mcg, so 400 × 1,000 \= 400,000 mcg; 400,000 mcg ÷ 250 mL \= 1,600 mcg/mL; 16,800 mcg/h ÷ 1,600 mcg/mL \= 10.5 mL/h
+}
+
+::titrated-drips-12::Ordered\: nicardipine 5 mg/h IV. The bag holds 25 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#50:0
+####50 mL/h. 25 mg ÷ 250 mL \= 0.1 mg/mL; 5 mg/h ÷ 0.1 mg/mL \= 50 mL/h
+}
+
+::titrated-drips-13::Ordered\: amiodarone 0.5 mg/min IV. The bag holds 900 mg in 500 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#16.7:0.05
+####16.7 mL/h. 0.5 mg/min × 60 \= 30 mg/h; 900 mg ÷ 500 mL \= 1.8 mg/mL; 30 mg/h ÷ 1.8 mg/mL \= 16.6667, which rounds to 16.7 mL/h
+}
+
+::titrated-drips-14::Ordered\: propofol 25 mcg/kg/min IV for an adult who weighs 80 kg. The vial holds 1,000 mg in 100 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#12:0
+####12 mL/h. 25 mcg/kg/min × 80 kg \= 2,000 mcg/min; 2,000 mcg/min × 60 \= 120,000 mcg/h; 1 mg \= 1,000 mcg, so 1,000 × 1,000 \= 1,000,000 mcg; 1,000,000 mcg ÷ 100 mL \= 10,000 mcg/mL; 120,000 mcg/h ÷ 10,000 mcg/mL \= 12 mL/h
+}
+
+::titrated-drips-15::Ordered\: esmolol 50 mcg/kg/min IV for an adult who weighs 80 kg. The bag holds 2,500 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#24:0
+####24 mL/h. 50 mcg/kg/min × 80 kg \= 4,000 mcg/min; 4,000 mcg/min × 60 \= 240,000 mcg/h; 1 mg \= 1,000 mcg, so 2,500 × 1,000 \= 2,500,000 mcg; 2,500,000 mcg ÷ 250 mL \= 10,000 mcg/mL; 240,000 mcg/h ÷ 10,000 mcg/mL \= 24 mL/h
+}
+
+::titrated-drips-16::A norepinephrine drip runs at 22.5 mL/h. The bag holds 4 mg in 250 mL. How many mcg/min does the patient get? Write the number only (mcg/min).{
+#6:0
+####6 mcg/min. 1 mg \= 1,000 mcg, so 4 × 1,000 \= 4,000 mcg; 4,000 mcg ÷ 250 mL \= 16 mcg/mL; 22.5 mL/h × 16 mcg/mL \= 360 mcg/h; 360 mcg/h ÷ 60 \= 6 mcg/min
+}
+
+::titrated-drips-17::Ordered\: dobutamine 10 mcg/kg/min IV for an adult who weighs 66 kg. The bag holds 500 mg in 250 mL. What rate do you set, in mL/h? Round to the nearest tenth. Write the number only (mL/h).{
+#19.8:0
+####19.8 mL/h. 10 mcg/kg/min × 66 kg \= 660 mcg/min; 660 mcg/min × 60 \= 39,600 mcg/h; 1 mg \= 1,000 mcg, so 500 × 1,000 \= 500,000 mcg; 500,000 mcg ÷ 250 mL \= 2,000 mcg/mL; 39,600 mcg/h ÷ 2,000 mcg/mL \= 19.8 mL/h
+}
+
+::titrated-drips-18::Ordered\: norepinephrine 12 mcg/min IV. The bag holds 4 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#45:0
+####45 mL/h. 12 mcg/min × 60 \= 720 mcg/h; 1 mg \= 1,000 mcg, so 4 × 1,000 \= 4,000 mcg; 4,000 mcg ÷ 250 mL \= 16 mcg/mL; 720 mcg/h ÷ 16 mcg/mL \= 45 mL/h
+}
+
+::titrated-drips-19::Ordered\: diltiazem 15 mg/h IV. The bag holds 125 mg in 125 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#15:0
+####15 mL/h. 125 mg ÷ 125 mL \= 1 mg/mL; 15 mg/h ÷ 1 mg/mL \= 15 mL/h
+}
+
+::titrated-drips-20::A nitroglycerin drip runs at 6 mL/h. The bag holds 50 mg in 250 mL. How many mcg/min does the patient get? Write the number only (mcg/min).{
+#20:0
+####20 mcg/min. 1 mg \= 1,000 mcg, so 50 × 1,000 \= 50,000 mcg; 50,000 mcg ÷ 250 mL \= 200 mcg/mL; 6 mL/h × 200 mcg/mL \= 1,200 mcg/h; 1,200 mcg/h ÷ 60 \= 20 mcg/min
+}
+
+::titrated-drips-21::Ordered\: oxytocin 6 milliunits/min IV. The bag holds 10 units in 1,000 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#36:0
+####36 mL/h. 6 milliunits/min × 60 \= 360 milliunits/h; 1 unit \= 1,000 milliunits, so 10 × 1,000 \= 10,000 milliunits; 10,000 milliunits ÷ 1,000 mL \= 10 milliunits/mL; 360 milliunits/h ÷ 10 milliunits/mL \= 36 mL/h
+}
+
+::titrated-drips-22::Ordered\: esmolol 100 mcg/kg/min IV for an adult who weighs 165 lb. The bag holds 2,500 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#45:0
+####45 mL/h. 2.2 lb \= 1 kg, so 165 ÷ 2.2 \= 75 kg; 100 mcg/kg/min × 75 kg \= 7,500 mcg/min; 7,500 mcg/min × 60 \= 450,000 mcg/h; 1 mg \= 1,000 mcg, so 2,500 × 1,000 \= 2,500,000 mcg; 2,500,000 mcg ÷ 250 mL \= 10,000 mcg/mL; 450,000 mcg/h ÷ 10,000 mcg/mL \= 45 mL/h
+}
+
+::titrated-drips-23::Ordered\: nicardipine 7.5 mg/h IV. The bag holds 25 mg in 250 mL. What rate do you set, in mL/h? Write the number only (mL/h).{
+#75:0
+####75 mL/h. 25 mg ÷ 250 mL \= 0.1 mg/mL; 7.5 mg/h ÷ 0.1 mg/mL \= 75 mL/h
+}
+
+::titrated-drips-24::A dobutamine drip runs at 9 mL/h in an adult who weighs 60 kg. The bag holds 500 mg in 250 mL. How many mcg/kg/min does the patient get? Write the number only (mcg/kg/min).{
+#5:0
+####5 mcg/kg/min. 1 mg \= 1,000 mcg, so 500 × 1,000 \= 500,000 mcg; 500,000 mcg ÷ 250 mL \= 2,000 mcg/mL; 9 mL/h × 2,000 mcg/mL \= 18,000 mcg/h; 18,000 mcg/h ÷ 60 \= 300 mcg/min; 300 mcg/min ÷ 60 kg \= 5 mcg/kg/min
+}

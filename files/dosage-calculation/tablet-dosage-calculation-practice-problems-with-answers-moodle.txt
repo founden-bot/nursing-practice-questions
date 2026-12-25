@@ -1,0 +1,124 @@
+// Tablet Dosage Calculation: 24 practice problems with answers
+// From https://nursingjobs.now/dosage-calculation-practice/tablets, CC BY 4.0: free to use and change for your class with this line. For practice only. For a real patient, follow the order, the drug's current label and your facility's policy. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: Tablet Dosage Calculation: 24 practice problems with answers
+
+::tablets-1::Ordered\: furosemide 40 mg by mouth once a day. On hand\: 20 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 40 mg ÷ 20 mg per tablet \= 2 tablets
+}
+
+::tablets-2::Ordered\: metoprolol tartrate 50 mg by mouth twice a day. On hand\: 25 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 50 mg ÷ 25 mg per tablet \= 2 tablets
+}
+
+::tablets-3::Ordered\: levothyroxine 0.1 mg by mouth once a day. On hand\: 50 mcg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 1 mg \= 1,000 mcg, so 0.1 × 1,000 \= 100 mcg; 100 mcg ÷ 50 mcg per tablet \= 2 tablets
+}
+
+::tablets-4::Ordered\: warfarin 7.5 mg by mouth once a day. On hand\: 5 mg scored tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#1.5:0
+####1.5 tablets. 7.5 mg ÷ 5 mg per tablet \= 1.5 tablets
+}
+
+::tablets-5::Ordered\: gabapentin 600 mg by mouth three times a day. On hand\: 300 mg capsules. How many capsules do you give for each dose? Write the number only (capsules).{
+#2:0
+####2 capsules. 600 mg ÷ 300 mg per capsule \= 2 capsules
+}
+
+::tablets-6::Ordered\: prednisone 30 mg by mouth once a day. On hand\: 10 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#3:0
+####3 tablets. 30 mg ÷ 10 mg per tablet \= 3 tablets
+}
+
+::tablets-7::Ordered\: digoxin 0.125 mg by mouth once a day. On hand\: 250 mcg scored tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#0.5:0
+####0.5 tablet. 1 mg \= 1,000 mcg, so 0.125 × 1,000 \= 125 mcg; 125 mcg ÷ 250 mcg per tablet \= 0.5 tablets
+}
+
+::tablets-8::Ordered\: lisinopril 20 mg by mouth once a day. On hand\: 10 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 20 mg ÷ 10 mg per tablet \= 2 tablets
+}
+
+::tablets-9::Ordered\: furosemide 80 mg by mouth once a day. On hand\: 40 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 80 mg ÷ 40 mg per tablet \= 2 tablets
+}
+
+::tablets-10::Ordered\: levothyroxine 0.075 mg by mouth once a day. On hand\: 25 mcg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#3:0
+####3 tablets. 1 mg \= 1,000 mcg, so 0.075 × 1,000 \= 75 mcg; 75 mcg ÷ 25 mcg per tablet \= 3 tablets
+}
+
+::tablets-11::Ordered\: warfarin 2.5 mg by mouth once a day. On hand\: 5 mg scored tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#0.5:0
+####0.5 tablet. 2.5 mg ÷ 5 mg per tablet \= 0.5 tablets
+}
+
+::tablets-12::Ordered\: prednisone 15 mg by mouth once a day. On hand\: 5 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#3:0
+####3 tablets. 15 mg ÷ 5 mg per tablet \= 3 tablets
+}
+
+::tablets-13::Ordered\: potassium chloride extended-release 20 mEq by mouth once a day. On hand\: 10 mEq tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 20 mEq ÷ 10 mEq per tablet \= 2 tablets
+}
+
+::tablets-14::Ordered\: metoprolol tartrate 100 mg by mouth twice a day. On hand\: 50 mg tablets. How many tablets do you give in a whole day? Write the number only (tablets).{
+#4:0
+####4 tablets. 100 mg ÷ 50 mg per tablet \= 2 tablets; 2 × 2 doses \= 4 tablets
+}
+
+::tablets-15::Ordered\: digoxin 0.25 mg by mouth once a day. On hand\: 125 mcg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 1 mg \= 1,000 mcg, so 0.25 × 1,000 \= 250 mcg; 250 mcg ÷ 125 mcg per tablet \= 2 tablets
+}
+
+::tablets-16::Ordered\: gabapentin 300 mg by mouth three times a day. On hand\: 100 mg capsules. How many capsules do you give for each dose? Write the number only (capsules).{
+#3:0
+####3 capsules. 300 mg ÷ 100 mg per capsule \= 3 capsules
+}
+
+::tablets-17::Ordered\: lisinopril 40 mg by mouth once a day. On hand\: 20 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 40 mg ÷ 20 mg per tablet \= 2 tablets
+}
+
+::tablets-18::Ordered\: levothyroxine 0.15 mg by mouth once a day. On hand\: 75 mcg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 1 mg \= 1,000 mcg, so 0.15 × 1,000 \= 150 mcg; 150 mcg ÷ 75 mcg per tablet \= 2 tablets
+}
+
+::tablets-19::Ordered\: warfarin 3 mg by mouth once a day. On hand\: 2 mg scored tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#1.5:0
+####1.5 tablets. 3 mg ÷ 2 mg per tablet \= 1.5 tablets
+}
+
+::tablets-20::Ordered\: furosemide 20 mg by mouth once a day. On hand\: 40 mg scored tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#0.5:0
+####0.5 tablet. 20 mg ÷ 40 mg per tablet \= 0.5 tablets
+}
+
+::tablets-21::Ordered\: prednisone 60 mg by mouth once a day. On hand\: 20 mg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#3:0
+####3 tablets. 60 mg ÷ 20 mg per tablet \= 3 tablets
+}
+
+::tablets-22::Ordered\: metoprolol tartrate 75 mg by mouth twice a day. On hand\: 50 mg scored tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#1.5:0
+####1.5 tablets. 75 mg ÷ 50 mg per tablet \= 1.5 tablets
+}
+
+::tablets-23::Ordered\: gabapentin 600 mg by mouth three times a day. On hand\: 300 mg capsules. How many capsules do you give in a whole day? Write the number only (capsules).{
+#6:0
+####6 capsules. 600 mg ÷ 300 mg per capsule \= 2 capsules; 2 × 3 doses \= 6 capsules
+}
+
+::tablets-24::Ordered\: levothyroxine 0.2 mg by mouth once a day. On hand\: 100 mcg tablets. How many tablets do you give for each dose? Write the number only (tablets).{
+#2:0
+####2 tablets. 1 mg \= 1,000 mcg, so 0.2 × 1,000 \= 200 mcg; 200 mcg ÷ 100 mcg per tablet \= 2 tablets
+}

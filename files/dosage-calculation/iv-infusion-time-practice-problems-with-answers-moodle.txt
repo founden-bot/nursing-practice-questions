@@ -1,0 +1,124 @@
+// IV Infusion Time: 24 practice problems with answers
+// From https://nursingjobs.now/dosage-calculation-practice/infusion-times, CC BY 4.0: free to use and change for your class with this line. For practice only. For a real patient, follow the order, the drug's current label and your facility's policy. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: IV Infusion Time: 24 practice problems with answers
+
+::infusion-times-1::A full 1,000 mL bag runs at 125 mL/h. How many hours until it is empty? Write the number only (hours).{
+#8:0
+####8 hours. 1,000 mL ÷ 125 mL/h \= 8 hours
+}
+
+::infusion-times-2::A full 500 mL bag runs at 75 mL/h. How many hours until it is empty? Round to the nearest tenth. Write the number only (hours).{
+#6.7:0.05
+####6.7 hours. 500 mL ÷ 75 mL/h \= 6.6667, which rounds to 6.7 hours
+}
+
+::infusion-times-3::A 1,000 mL bag was hung at 0700 and runs at 100 mL/h. How many mL are left at 1400? Write the number only (mL).{
+#300:0
+####300 mL. 0700 to 1400 is 7 hours; 100 mL/h × 7 h \= 700 mL gone in; 1,000 - 700 \= 300 mL
+}
+
+::infusion-times-4::A 250 mL bag runs at 50 mL/h. How many hours until it is empty? Write the number only (hours).{
+#5:0
+####5 hours. 250 mL ÷ 50 mL/h \= 5 hours
+}
+
+::infusion-times-5::A maintenance IV runs at 83 mL/h. How many mL go in over a 12-hour shift? Write the number only (mL).{
+#996:0
+####996 mL. 83 mL/h × 12 h \= 996 mL
+}
+
+::infusion-times-6::1,000 mL runs by gravity at 25 gtt/min through tubing that gives 15 gtt/mL. How many hours will it take? Write the number only (hours).{
+#10:0
+####10 hours. 25 gtt/min ÷ 15 gtt/mL × 60 min/h \= 100 mL/h; 1,000 mL ÷ 100 mL/h \= 10 hours
+}
+
+::infusion-times-7::A 150 mL antibiotic runs at 100 mL/h. How many minutes until it is empty? Write the number only (minutes).{
+#90:0
+####90 minutes. 150 mL ÷ 100 mL/h × 60 min/h \= 90 minutes
+}
+
+::infusion-times-8::A 1,000 mL bag was hung at 0800 and runs at 80 mL/h. How many mL are left at 1300? Write the number only (mL).{
+#600:0
+####600 mL. 0800 to 1300 is 5 hours; 80 mL/h × 5 h \= 400 mL gone in; 1,000 - 400 \= 600 mL
+}
+
+::infusion-times-9::A full 1,000 mL bag runs at 150 mL/h. How many hours until it is empty? Round to the nearest tenth. Write the number only (hours).{
+#6.7:0.05
+####6.7 hours. 1,000 mL ÷ 150 mL/h \= 6.6667, which rounds to 6.7 hours
+}
+
+::infusion-times-10::A bag with 750 mL left in it runs at 60 mL/h. How many hours until it is empty? Write the number only (hours).{
+#12.5:0
+####12.5 hours. 750 mL ÷ 60 mL/h \= 12.5 hours
+}
+
+::infusion-times-11::A 1,000 mL bag was hung at 2200 and runs at 125 mL/h. How many mL are left at 0500? Write the number only (mL).{
+#125:0
+####125 mL. 2200 to 0500 is 7 hours; 125 mL/h × 7 h \= 875 mL gone in; 1,000 - 875 \= 125 mL
+}
+
+::infusion-times-12::A 100 mL antibiotic runs at 200 mL/h. How many minutes until it is empty? Write the number only (minutes).{
+#30:0
+####30 minutes. 100 mL ÷ 200 mL/h × 60 min/h \= 30 minutes
+}
+
+::infusion-times-13::A tube feeding runs at 42 mL/h around the clock. How many mL go in over 24 hours? Write the number only (mL).{
+#1008:0
+####1,008 mL. 42 mL/h × 24 h \= 1,008 mL
+}
+
+::infusion-times-14::500 mL runs by gravity at 20 gtt/min through tubing that gives 10 gtt/mL. How many hours will it take? Round to the nearest tenth. Write the number only (hours).{
+#4.2:0.05
+####4.2 hours. 20 gtt/min ÷ 10 gtt/mL × 60 min/h \= 120 mL/h; 500 mL ÷ 120 mL/h \= 4.1667, which rounds to 4.2 hours
+}
+
+::infusion-times-15::1,200 mL of tube feeding runs at 75 mL/h. How many hours until it is empty? Write the number only (hours).{
+#16:0
+####16 hours. 1,200 mL ÷ 75 mL/h \= 16 hours
+}
+
+::infusion-times-16::A 250 mL antibiotic runs at 167 mL/h. How many minutes until it is empty? Round to the nearest whole number. Write the number only (minutes).{
+#90:0.5
+####90 minutes. 250 mL ÷ 167 mL/h × 60 min/h \= 89.8204, which rounds to 90 minutes
+}
+
+::infusion-times-17::A full 1,000 mL bag runs at 75 mL/h. How many hours until it is empty? Round to the nearest tenth. Write the number only (hours).{
+#13.3:0.05
+####13.3 hours. 1,000 mL ÷ 75 mL/h \= 13.3333, which rounds to 13.3 hours
+}
+
+::infusion-times-18::A 300 mL unit of red blood cells runs at 120 mL/h. How many hours until it is empty? Write the number only (hours).{
+#2.5:0
+####2.5 hours. 300 mL ÷ 120 mL/h \= 2.5 hours
+}
+
+::infusion-times-19::A 1,000 mL bag was hung at 0600 and runs at 110 mL/h. How many mL are left at 1130? Write the number only (mL).{
+#395:0
+####395 mL. 0600 to 1130 is 5.5 hours; 110 mL/h × 5.5 h \= 605 mL gone in; 1,000 - 605 \= 395 mL
+}
+
+::infusion-times-20::500 mL runs by gravity at 42 gtt/min through tubing that gives 20 gtt/mL. How many hours will it take? Round to the nearest tenth. Write the number only (hours).{
+#4:0.05
+####4 hours. 42 gtt/min ÷ 20 gtt/mL × 60 min/h \= 126 mL/h; 500 mL ÷ 126 mL/h \= 3.9683, which rounds to 4 hours
+}
+
+::infusion-times-21::An IV runs at 125 mL/h for 4 hours and then at 75 mL/h for 8 hours. How many mL go in altogether? Write the number only (mL).{
+#1100:0
+####1,100 mL. 125 mL/h × 4 h \= 500 mL; 75 mL/h × 8 h \= 600 mL; 500 + 600 \= 1,100 mL
+}
+
+::infusion-times-22::A 100 mL antibiotic runs at 300 mL/h. How many minutes until it is empty? Write the number only (minutes).{
+#20:0
+####20 minutes. 100 mL ÷ 300 mL/h × 60 min/h \= 20 minutes
+}
+
+::infusion-times-23::2,000 mL of fluid runs at 125 mL/h. How many hours until it is empty? Write the number only (hours).{
+#16:0
+####16 hours. 2,000 mL ÷ 125 mL/h \= 16 hours
+}
+
+::infusion-times-24::A bag with 500 mL left in it runs at 60 mL/h. How many hours until it is empty? Round to the nearest tenth. Write the number only (hours).{
+#8.3:0.05
+####8.3 hours. 500 mL ÷ 60 mL/h \= 8.3333, which rounds to 8.3 hours
+}

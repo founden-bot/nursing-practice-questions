@@ -197,7 +197,7 @@ Found a mistake? Open an issue here or write to hello@nursingjobs.now and we wil
 - [What the NCLEX and a license cost in each state](https://nursingjobs.now/nclex-cost?utm_source=github&utm_medium=question-bank)
 - [Report sheets, care plan and drug card templates](https://nursingjobs.now/nursing-templates?utm_source=github&utm_medium=question-bank)
 - [Nursing note examples with blank versions: SBAR, DAR, SOAP, admission, head to toe assessment](https://nursingjobs.now/nursing-note-examples?utm_source=github&utm_medium=question-bank)
-- Daily lists on GitHub: [summer 2027 externships](https://github.com/founden-bot/Summer-2027-Nurse-Externships), [2027 new grad jobs](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
+- Daily lists on GitHub: [summer 2027 externships](https://github.com/founden-bot/Summer-2027-Nurse-Externships), [2027 new grad jobs](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs), [jobs with a visa for nurses from abroad](https://github.com/founden-bot/USA-Nurse-Jobs-Visa-Sponsorship)
 
 ## License
 

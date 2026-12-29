@@ -1,0 +1,862 @@
+{
+ "title": "Texas nursing jurisprudence practice test: 50 questions with answers",
+ "source": "https://nursingjobs.now/texas-nursing-jurisprudence-practice-test",
+ "license": "CC BY 4.0",
+ "notes": "These questions are for practice. They are not the exam's own, the Texas Board of Nursing has no part in them, and they are no legal advice. The law and the board's rules decide, and both can change.",
+ "questions": [
+  {
+   "id": "tx-01",
+   "question": "Your legal name changes after you marry. How long do you have to tell the Texas Board of Nursing?",
+   "options": [
+    "30 days",
+    "Until your next renewal",
+    "10 days",
+    "60 days"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The rule gives ten days, and you send a legal document that shows the change through the Texas Nurse Portal.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.7 (Change of Name and Address)"
+   ]
+  },
+  {
+   "id": "tx-20",
+   "question": "Which assessment may an LVN do under Texas rules?",
+   "options": [
+    "None, since only an RN may assess",
+    "A comprehensive assessment",
+    "A focused assessment",
+    "Any assessment, once two years are worked"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The LVN collects data and does focused assessments. The comprehensive assessment belongs to the RN.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.11 (Standards of Nursing Practice)"
+   ]
+  },
+  {
+   "id": "tx-13",
+   "question": "How many contact hours of continuing nursing education does a Texas RN or LVN need in each licensing period?",
+   "options": [
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "It is 20 hours in the nurse's own area of practice in the two-year licensing period. The first period after the NCLEX is exempt.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 216.3 (Continuing Competency Requirements)"
+   ]
+  },
+  {
+   "id": "tx-29",
+   "question": "After an RN delegates a task to an unlicensed person, who answers for how it is done?",
+   "options": [
+    "The RN stays accountable",
+    "The facility alone",
+    "The unlicensed person alone",
+    "The patient's physician"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Delegating hands over the task, never the accountability.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 224.4 (Delegation, definitions)"
+   ]
+  },
+  {
+   "id": "tx-36",
+   "question": "What does Texas law require a nurse to report?",
+   "options": [
+    "A colleague who turns down every extra shift when the unit is short",
+    "A colleague who keeps breaking the hospital's dress code after two warnings",
+    "Good reason to suspect that a colleague's practice is impaired by drugs or alcohol",
+    "A colleague who is often five minutes late for the handoff at shift change"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Suspected impairment is on the law's list of conduct subject to reporting. The report goes to the board, or to a peer assistance program when no practice rule was broken. Attendance and dress are matters for the employer.",
+   "sources": [
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)",
+    "Texas Board of Nursing rules, 22 TAC section 217.16 (Minor Incidents)"
+   ]
+  },
+  {
+   "id": "tx-43",
+   "question": "When is the right moment to invoke safe harbor?",
+   "options": [
+    "Before taking the assignment, or when it changes during the shift",
+    "At the next staff meeting, with the other nurses of the unit there",
+    "After a patient has been harmed, but before the family is told",
+    "Within 7 days after the shift, once there is time to write it down"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "It has to come before the conduct it is about. When the assignment changes during the shift, it can be invoked again at that moment.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.20 (Safe Harbor Peer Review)"
+   ]
+  },
+  {
+   "id": "tx-02",
+   "question": "You move to another apartment in Houston. What does the board need from you?",
+   "options": [
+    "A copy of your new lease or deed, within 30 days",
+    "Nothing, as long as you stay in Texas",
+    "Your new address, within 10 days",
+    "Your new address, at your next renewal"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A change of address has the same ten days as a change of name, even inside Texas.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.7 (Change of Name and Address)"
+   ]
+  },
+  {
+   "id": "tx-21",
+   "question": "Under whose supervision may an LVN practice in Texas?",
+   "options": [
+    "An RN only, and one who works on the same unit",
+    "Nobody, once the LVN has five years of experience in Texas",
+    "Any manager of the facility, whether or not they are licensed",
+    "An RN, physician, physician assistant, podiatrist or dentist"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Vocational nursing is always practiced under supervision, and the law lists who may give it.",
+   "sources": [
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)"
+   ]
+  },
+  {
+   "id": "tx-48",
+   "question": "Which employers must have a peer review committee for registered nurses?",
+   "options": [
+    "Those with 50 or more employees, nurses or not",
+    "Every employer that has at least 1 registered nurse",
+    "Those with 8 or more nurses, at least 4 of them RNs",
+    "Only hospitals with more than 100 beds and an ICU"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The same count of 8 nurses applies for vocational nurses, without the part about RNs.",
+   "sources": [
+    "Texas Occupations Code, chapter 303 (Nursing Peer Review)"
+   ]
+  },
+  {
+   "id": "tx-03",
+   "question": "A new graduate works in Texas as a graduate nurse (GN) while waiting to take the NCLEX. How long is the permission good for at most?",
+   "options": [
+    "30 days",
+    "75 days",
+    "120 days",
+    "6 months"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "It lasts 75 days, ends sooner if the graduate fails the exam or gets the full license, and cannot be renewed.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.3 (Temporary Authorization to Practice)"
+   ]
+  },
+  {
+   "id": "tx-14",
+   "question": "What can a nurse show instead of the 20 contact hours when they renew their license?",
+   "options": [
+    "A national certification in their area of practice that the board approves",
+    "At least five years of work on the same unit without a complaint or an error",
+    "A passing score on the hospital's own yearly skills test",
+    "A letter from the nurse manager that says the nurse is competent"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Earning, keeping or renewing the certification inside the licensing period counts. Courses the rules ask of every nurse, such as the one on law and ethics, are still due.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 216.3 (Continuing Competency Requirements)"
+   ]
+  },
+  {
+   "id": "tx-30",
+   "question": "Which task may an RN on a hospital unit commonly delegate to an unlicensed assistant?",
+   "options": [
+    "Judging whether the pain plan works",
+    "Taking and charting vital signs",
+    "Writing the nursing care plan",
+    "Hanging a new bag of IV fluids"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Collecting and reporting data such as vital signs, height, weight, intake and output is on the board's list of commonly delegated tasks.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 224.8 (Delegation of Tasks)"
+   ]
+  },
+  {
+   "id": "tx-37",
+   "question": "What form must a nurse's report to the board about another nurse take?",
+   "options": [
+    "An anonymous note with the date, the time and what was seen",
+    "Written and signed, with the name of the nurse it is about",
+    "A phone call to the board, with the name of the nurse it is about",
+    "A verbal report to the shift supervisor, who may pass it on"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The law asks for a written report with the reporter's signature. The board may not reveal who made it.",
+   "sources": [
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)"
+   ]
+  },
+  {
+   "id": "tx-22",
+   "question": "Which of these belongs to the RN and not to the LVN?",
+   "options": [
+    "Collecting data about the patient and reporting changes",
+    "Making the nursing diagnoses that the plan of care rests on",
+    "Teaching a patient how to look after their own health",
+    "Taking part in planning the care that a patient on the unit needs"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "An LVN takes part in the plan, in teaching and in evaluating. The RN makes nursing diagnoses and develops the plan.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.11 (Standards of Nursing Practice)"
+   ]
+  },
+  {
+   "id": "tx-04",
+   "question": "A graduate nurse gets the news that they failed the NCLEX. What must they do?",
+   "options": [
+    "Finish the schedule that is already posted, then stop",
+    "Work only with an RN beside them until they take it again",
+    "Tell the employer at once and stop practicing as a nurse",
+    "Ask the board for a second permit and keep working"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The permission ends with the notice of failing.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.3 (Temporary Authorization to Practice)"
+   ]
+  },
+  {
+   "id": "tx-44",
+   "question": "What does safe harbor protect a nurse from, when it is asked for in good faith?",
+   "options": [
+    "Punishment by the employer and action by the board over that assignment",
+    "Being given the same assignment again later in the same week",
+    "Losing pay for the hours in which they refused to work",
+    "Any lawsuit that a patient or a family brings over the care given that day"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "It does not cover a patient's lawsuit, bad faith, or what the nurse did before asking. The board's part of it ends 48 hours after the nurse hears what peer review decided.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.20 (Safe Harbor Peer Review)"
+   ]
+  },
+  {
+   "id": "tx-15",
+   "question": "A nurse earned 26 contact hours in this licensing period. What happens to the 6 extra hours?",
+   "options": [
+    "They lower the renewal fee",
+    "They count as the ethics hours of the next period",
+    "They carry over to the next period",
+    "They cannot be used for a later renewal"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Each period stands alone. Hours from an earlier one are not accepted either.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 216.8 (Relicensure Process)"
+   ]
+  },
+  {
+   "id": "tx-31",
+   "question": "In a Texas hospital, may an RN delegate giving a medication to a nurse aide?",
+   "options": [
+    "Yes, if the aide has given that medication to that patient before",
+    "Yes, as long as the RN checks on the patient within the next hour",
+    "No, giving medication is not a task an RN may delegate to a nurse aide",
+    "Yes, for pills and creams, but never for injections, insulin or IV fluids"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Giving medications, IV fluids included, is on the list of tasks that are not delegated. The one exception is a medication aide with a permit, in the settings the rules name.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 224.8 (Delegation of Tasks)"
+   ]
+  },
+  {
+   "id": "tx-38",
+   "question": "A nurse has to report a colleague who put a patient at risk. Where may the report go instead of the board?",
+   "options": [
+    "To the hospital's billing office",
+    "To the patient's insurance company",
+    "To the colleague's family",
+    "To a nursing peer review committee"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The law accepts a report to the peer review committee instead. A nurse who may be impaired and also broke a practice rule has to be reported to the board itself.",
+   "sources": [
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)"
+   ]
+  },
+  {
+   "id": "tx-05",
+   "question": "A unit is short of nurses, and the manager wants to put a graduate nurse in charge for the night. What do the rules say?",
+   "options": [
+    "It is allowed after 75 days of work",
+    "It is allowed for one shift at a time",
+    "It is allowed if an RN can be reached by phone",
+    "A graduate nurse may not be in charge"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A GN works under an RN who is physically there, and may not hold a supervisory or charge position.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.3 (Temporary Authorization to Practice)"
+   ]
+  },
+  {
+   "id": "tx-23",
+   "question": "Which act falls outside professional nursing in the Nursing Practice Act?",
+   "options": [
+    "Supervising other nurses",
+    "Making a medical diagnosis",
+    "Teaching patients about their health",
+    "Developing the nursing care plan"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The act leaves out medical diagnosis and prescribing treatment.",
+   "sources": [
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)"
+   ]
+  },
+  {
+   "id": "tx-06",
+   "question": "A nurse brings a license over from another state (endorsement). How long is the temporary Texas license good for?",
+   "options": [
+    "30 days",
+    "75 days",
+    "120 days",
+    "1 year"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "It lasts 120 days and cannot be renewed, so the permanent license has to be finished in that time.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.5 (Temporary License and Endorsement)"
+   ]
+  },
+  {
+   "id": "tx-16",
+   "question": "How often does Texas law ask every nurse for at least 2 hours on nursing law and nursing ethics?",
+   "options": [
+    "Every year",
+    "Once every third two-year licensing period",
+    "Only once, before the first renewal of the license",
+    "Every licensing period"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Three periods of two years make it once in about six years. The hours count within the 20.",
+   "sources": [
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)"
+   ]
+  },
+  {
+   "id": "tx-24",
+   "question": "A nurse believes the ordered dose is unsafe and decides not to give it. What do the standards ask next?",
+   "options": [
+    "Give half of the dose, watch the patient closely and tell the pharmacy how it went",
+    "Consult the right practitioner, and tell the one who ordered it that the dose was not given",
+    "Leave the dose in the cart, so that the nurse on the next shift can decide about it",
+    "Chart the dose as refused by the patient, and tell the charge nurse at the end of the shift"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Holding the drug is only half of the duty. The practitioner who ordered it has to know.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.11 (Standards of Nursing Practice)"
+   ]
+  },
+  {
+   "id": "tx-32",
+   "question": "What must be true of any nursing task an RN delegates to an unlicensed person?",
+   "options": [
+    "It does not need professional nursing judgment",
+    "The patient has agreed to it in writing",
+    "It takes less than 15 minutes to do",
+    "A physician has approved it in writing first"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "In an emergency the unlicensed person may still do what any careful person without health training would do.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 224.6 (Delegation, general criteria)"
+   ]
+  },
+  {
+   "id": "tx-39",
+   "question": "A hospital suspends a nurse for ten days for conduct subject to reporting. What must the hospital do?",
+   "options": [
+    "Wait for the next license renewal",
+    "Report it in writing to the board",
+    "Report it only if a patient complains",
+    "Nothing, unless the nurse is fired"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The duty starts when an employer fires a nurse, suspends one for more than seven days or takes other substantive action for such conduct.",
+   "sources": [
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)"
+   ]
+  },
+  {
+   "id": "tx-45",
+   "question": "Patients need care at once and there is no time to write. How can a nurse invoke safe harbor?",
+   "options": [
+    "Tell a coworker who can confirm it later, and keep working until the shift is over",
+    "Tell the supervisor, both sign the supervisor's note of it, and hand in the full request before leaving",
+    "Wait until the next day, and send the supervisor an email that explains what happened and why",
+    "It cannot be done that way: only the board's own form counts, filled in before the work starts"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Out loud is enough at that moment. The signed note keeps it valid, and the detailed request is due before the nurse leaves at the end of the work period.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.20 (Safe Harbor Peer Review)"
+   ]
+  },
+  {
+   "id": "tx-49",
+   "question": "A nurse posts online what was said at a peer review meeting. What is wrong with that?",
+   "options": [
+    "Peer review meetings are confidential",
+    "Nothing, once the meeting is over",
+    "Nothing, as long as no patient is named",
+    "Only the chair may post about it"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Whoever attends may not disclose what they learned there, and what is said to the committee is privileged.",
+   "sources": [
+    "Texas Occupations Code, chapter 303 (Nursing Peer Review)"
+   ]
+  },
+  {
+   "id": "tx-07",
+   "question": "A nurse's home state is Oklahoma, and they hold its multistate license. They take a job in Dallas and move there for good. What must they do?",
+   "options": [
+    "Get a Texas multistate license and keep the one from Oklahoma too",
+    "Work on the Oklahoma license until it expires, then apply",
+    "Nothing, since a multistate license is good for life in every compact state",
+    "Apply for a Texas license, since Texas is now the home state"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Texas and Oklahoma are both compact states. A nurse holds a multistate license from only one of them at a time: the one where they live.",
+   "sources": [
+    "Texas Occupations Code, chapter 304 (Nurse Licensure Compact)"
+   ]
+  },
+  {
+   "id": "tx-25",
+   "question": "A nurse breaks one of the standards of nursing practice, but no patient is hurt. Can the board act against the license?",
+   "options": [
+    "Only if the patient files a complaint",
+    "Only if it happened more than once",
+    "No, there has to be an injury first",
+    "Yes, even without any injury"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The standards protect patients before harm is done, so injury is not needed.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.11 (Standards of Nursing Practice)"
+   ]
+  },
+  {
+   "id": "tx-08",
+   "question": "Under the Nurse Licensure Compact, what is a nurse's home state?",
+   "options": [
+    "The compact state that is their primary state of residence",
+    "The compact state where they work the most hours in a year",
+    "The compact state where they went to nursing school",
+    "The compact state where they first passed the NCLEX"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The compact goes by where the nurse lives, never by where the job is.",
+   "sources": [
+    "Texas Occupations Code, chapter 304 (Nurse Licensure Compact)"
+   ]
+  },
+  {
+   "id": "tx-17",
+   "question": "A travel nurse signs a 13-week contract, their first job in an emergency room, in Texas. Which course do the rules ask of them?",
+   "options": [
+    "2 hours on collecting forensic evidence, within 2 years of starting in the ER",
+    "10 hours on trauma care every year, for as long as they keep working in an ER",
+    "None, since travel and agency nurses are exempt from extra education",
+    "5 hours on drug interactions, finished before the first shift in the ER"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "It is asked once, and the hours count toward the 20. The rule names travel, agency, per diem and floating nurses.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 216.3 (Continuing Competency Requirements)"
+   ]
+  },
+  {
+   "id": "tx-33",
+   "question": "Before delegating, how does the RN know that the unlicensed person can do the task?",
+   "options": [
+    "Another assistant with more experience vouches for what they can do",
+    "The RN taught them the task, or verified that they are competent in it",
+    "They say that they have done it before and feel comfortable with it",
+    "They have worked on that unit for at least a year without a complaint"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "One of the two is needed each time. A training record or certificate can be part of verifying it.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 224.6 (Delegation, general criteria)"
+   ]
+  },
+  {
+   "id": "tx-40",
+   "question": "What is a minor incident under Texas nursing law?",
+   "options": [
+    "The first mistake a nurse makes in a year, whatever came of it",
+    "Any mistake that does not lead to a lawsuit or to an insurance claim against the hospital",
+    "Conduct that does not show that the nurse's continued practice puts anyone at risk",
+    "A mistake that the patient and the patient's family did not notice"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The question is whether keeping this nurse at work puts a patient or someone else at risk.",
+   "sources": [
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)"
+   ]
+  },
+  {
+   "id": "tx-46",
+   "question": "When must a nurse turn an assignment down, even after invoking safe harbor?",
+   "options": [
+    "When they would rather work on the unit they were hired for",
+    "When it is on a unit where the nurse has never met the charge nurse or the team",
+    "When the unit is one nurse short and the charge nurse has a full load of patients",
+    "When they lack the basic skills for it and patients would be at unjustifiable risk"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Otherwise the nurse may take the assignment while peer review decides. The other case is conduct that would be a crime or unprofessional.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.20 (Safe Harbor Peer Review)"
+   ]
+  },
+  {
+   "id": "tx-09",
+   "question": "A nurse let their Texas license lapse five years ago and has held no license and done no nursing work anywhere since. What does Texas ask for, besides the forms and the fee?",
+   "options": [
+    "A refresher course or the like, 20 contact hours and the jurisprudence exam",
+    "Nothing more, as long as the late fee and the fine are both paid in full",
+    "A new pass on the NCLEX, sent in with new fingerprints and two photos",
+    "500 hours of work without pay, under a preceptor the board chose"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "After four years or more without a license, the board asks for a refresher course, extensive orientation or a nursing program, 20 contact hours and the certificate from the jurisprudence exam.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.6 (Failure to Renew License)"
+   ]
+  },
+  {
+   "id": "tx-26",
+   "question": "You are floated to a unit with a pump you have never used. What do the standards ask of you?",
+   "options": [
+    "Use it now, and ask your questions once the patient is stable and asleep",
+    "Read the manual at home after the shift and use it for now",
+    "Make a reasonable effort to get orientation or training on it",
+    "Let the nursing assistant who knows the pump run it for you"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The duty covers new equipment, new technology and care situations you do not know.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.11 (Standards of Nursing Practice)"
+   ]
+  },
+  {
+   "id": "tx-18",
+   "question": "Which nurses must take a course on preventing human trafficking that the state has approved?",
+   "options": [
+    "Nurses who give direct patient care",
+    "Only nurse practitioners",
+    "Only nurses in emergency and trauma units",
+    "Only school nurses"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The law ties the course to direct patient care, whatever the unit.",
+   "sources": [
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)"
+   ]
+  },
+  {
+   "id": "tx-34",
+   "question": "A paid nurse extern, still in nursing school and without any license, works weekends on a unit. How do the delegation rules see them?",
+   "options": [
+    "As a graduate nurse",
+    "As an LVN",
+    "As a nurse, once clinicals are done",
+    "As an unlicensed person"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A student who is paid for care outside the school's program falls under the same delegation rules as an aide.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 224.4 (Delegation, definitions)"
+   ]
+  },
+  {
+   "id": "tx-41",
+   "question": "A nurse reports an unsafe colleague in good faith, and the manager cuts the nurse's hours for it. What does the law say?",
+   "options": [
+    "It is allowed if the report later turns out to have been wrong",
+    "It is allowed while the nurse is still in orientation or on probation",
+    "It is allowed if the nurse's contract says that hours may change",
+    "An employer may not retaliate against a nurse who reports in good faith"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A nurse who is punished for a report may go to court for it, and no contract can cancel the duty to report.",
+   "sources": [
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)"
+   ]
+  },
+  {
+   "id": "tx-10",
+   "question": "A nurse's license is in retired status, and they have asked the board for nothing else. A clinic wants to pay them for one afternoon. May they work as a nurse?",
+   "options": [
+    "Yes, up to 8 hours a month in their old unit",
+    "Yes, as long as an RN is on site all afternoon",
+    "Yes, for one day a month",
+    "No, a nurse in retired status may not practice"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Charity work without pay needs its own status, called volunteer retired, which has to be asked for first.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.9 (Inactive and Retired Status)"
+   ]
+  },
+  {
+   "id": "tx-27",
+   "question": "A coworker asks what is wrong with a famous patient on another unit. What does the standard on privacy say?",
+   "options": [
+    "Share it once the patient has gone home and the chart is closed",
+    "Share the diagnosis, as long as you leave out the patient's name",
+    "Share it, since the coworker is a licensed nurse who works at the same hospital",
+    "Protect the information unless the law requires or allows you to share it"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Working in the same building gives nobody a right to a patient's information.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.11 (Standards of Nursing Practice)"
+   ]
+  },
+  {
+   "id": "tx-50",
+   "question": "A nurse charts a dressing change that was never done. What is that under the board's rules?",
+   "options": [
+    "A matter for the hospital only, not for the board",
+    "Unprofessional conduct, even if the patient was not hurt",
+    "A minor incident in every case, since nobody was hurt",
+    "Allowed, if the dressing is changed later that day"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Falsifying client documentation is on the board's list of misconduct, and injury does not have to be shown.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.12 (Unprofessional Conduct)"
+   ]
+  },
+  {
+   "id": "tx-11",
+   "question": "Who may use the title \"nurse\" with their name in Texas?",
+   "options": [
+    "Anyone who finished nursing school",
+    "A medical assistant who works for a physician",
+    "Only a person who holds a nursing license",
+    "Anyone who gives care to patients"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The law keeps the bare word \"nurse\" for license holders, and not only RN and LVN.",
+   "sources": [
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)"
+   ]
+  },
+  {
+   "id": "tx-47",
+   "question": "A hospital tells a nurse to stay for an unplanned extra shift because two people called in sick, as happens most weeks. What does Texas law say?",
+   "options": [
+    "The nurse must stay, or be reported to the board for abandonment",
+    "The nurse may refuse, and that is not patient abandonment",
+    "The nurse may refuse, but only with a note from a doctor",
+    "The nurse must stay if the hospital pays double for the extra hours"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Hospitals may not require overtime. The exceptions are disasters, declared emergencies, unforeseen events that do not happen regularly, and a procedure under way.",
+   "sources": [
+    "Texas Health and Safety Code, chapter 258 (Mandatory Overtime for Nurses)",
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)"
+   ]
+  },
+  {
+   "id": "tx-19",
+   "question": "A nurse gets a first Texas license by passing the NCLEX. When does the 20-hour rule start for them?",
+   "options": [
+    "After the first licensing period",
+    "From the first day of work",
+    "After 6 months",
+    "Only after the first ten years of work"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The first license and the licensing period right after it are exempt, apart from courses the rules target at certain nurses, such as ER nurses.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 216.8 (Relicensure Process)"
+   ]
+  },
+  {
+   "id": "tx-35",
+   "question": "Which setting falls under chapter 225, the delegation rules for independent living?",
+   "options": [
+    "The home of a client who is stable and can take part in decisions about care",
+    "A skilled nursing facility where residents stay for years",
+    "A correctional health unit with a nurse on site",
+    "A hospital's step-down unit, for patients who are getting better and go home soon"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The client, or a responsible adult, has to be willing and able to take part in those decisions. Hospitals, nursing facilities, clinics and correctional health fall under chapter 224.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 225.1 (Delegation in Independent Living)",
+    "Texas Board of Nursing rules, 22 TAC section 224.1 (Delegation, where the chapter applies)"
+   ]
+  },
+  {
+   "id": "tx-42",
+   "question": "A clinic has no peer review committee. A nurse there makes an error because of a gap in their own judgment, and more training would not close it. What follows?",
+   "options": [
+    "The nurse must be reported to the board",
+    "It is filed as a minor incident",
+    "The nurse has to take the NCLEX again",
+    "The clinic keeps it to itself"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "An error from a gap that training cannot close is no minor incident. It goes to peer review, or to the board where there is no peer review.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.16 (Minor Incidents)"
+   ]
+  },
+  {
+   "id": "tx-28",
+   "question": "A nurse falls ill halfway through the shift and has to go home. What must they do before leaving?",
+   "options": [
+    "Nothing, if all the patients are stable and asleep",
+    "Text a coworker from the parking lot",
+    "Notify the right supervisor",
+    "Write a note in the chart"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Leaving an assignment without telling the right person is listed as unprofessional conduct.",
+   "sources": [
+    "Texas Board of Nursing rules, 22 TAC section 217.12 (Unprofessional Conduct)",
+    "Texas Board of Nursing rules, 22 TAC section 217.11 (Standards of Nursing Practice)"
+   ]
+  },
+  {
+   "id": "tx-12",
+   "question": "What must a nurse wear while working with the public in Texas?",
+   "options": [
+    "White or navy scrubs with the name of the employer on them",
+    "A badge with their license number and the date it expires",
+    "A badge with a first name and the unit but no title, so that the nurse can stay private",
+    "A clearly legible badge with their name and whether they are an RN or a vocational nurse"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "First name, last name or both is the nurse's choice, within the facility's policy. Certifications, degrees, the position, the employer and a photo may be on it too.",
+   "sources": [
+    "Texas Occupations Code, chapter 301 (Nursing Practice Act)"
+   ]
+  }
+ ]
+}

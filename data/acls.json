@@ -1,0 +1,870 @@
+{
+ "title": "ACLS practice test: 50 questions with answers",
+ "source": "https://nursingjobs.now/acls-practice-test",
+ "license": "CC BY 4.0",
+ "notes": "These questions are for practice. They are not the exam or the self-assessment of any course, they give no card, and the American Heart Association has no part in them. With a patient, follow your facility's protocol and the provider's orders.",
+ "questions": [
+  {
+   "id": "al-01",
+   "question": "How fast do you push during CPR on an adult?",
+   "options": [
+    "80 to 100 a minute",
+    "100 to 120 a minute",
+    "120 to 140 a minute",
+    "As fast as you can"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Slower moves too little blood. Faster than 120 leaves no time for the heart to fill, and the compressions get shallow.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-02",
+   "question": "How deep do you push on an adult's chest?",
+   "options": [
+    "About 1 inch (2.5 cm)",
+    "About 1.5 inches (4 cm)",
+    "At least 2 inches (5 cm)",
+    "At least 4 inches (10 cm)"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Push at least 2 inches, then let the chest come all the way back up so the heart can fill.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-03",
+   "question": "An adult in cardiac arrest is being bagged by mask and has no advanced airway. How many compressions and breaths do you give?",
+   "options": [
+    "5 compressions, then 1 breath",
+    "15 compressions, then 2 breaths",
+    "30 compressions, then 2 breaths",
+    "50 compressions, then 1 breath"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Without an advanced airway you stop after 30 compressions for 2 breaths, and then go on at once.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-04",
+   "question": "The patient in cardiac arrest now has an endotracheal tube. How do you give breaths?",
+   "options": [
+    "2 breaths after every 30 compressions",
+    "1 breath every 2 seconds while compressions go on",
+    "1 breath every 10 seconds, with a pause in compressions",
+    "1 breath every 6 seconds while compressions go on"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "With an advanced airway in place, nobody stops for breaths. One every 6 seconds makes 10 a minute.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-05",
+   "question": "How often does the person who does compressions change?",
+   "options": [
+    "Every 2 minutes, or sooner when tired",
+    "Only after a shock",
+    "Only when that person asks for it",
+    "Every 5 minutes"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Compressions get weaker before the person notices it. The rhythm check every 2 minutes is a good moment to change.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-06",
+   "question": "During CPR the end-tidal CO2 (ETCO2) falls from 20 to 9 mm Hg. What do you look at first?",
+   "options": [
+    "The dose of epinephrine",
+    "The potassium level",
+    "The size of the tube",
+    "The quality of the compressions"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "ETCO2 follows the blood that compressions move through the lungs. When it drops, check depth, rate and recoil, and change the person who pushes.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-07",
+   "question": "The patient was just intubated. What do you use to confirm that the tube is in the right place, and to keep watching it?",
+   "options": [
+    "Continuous waveform capnography",
+    "A chest X-ray",
+    "Pulse oximetry alone",
+    "Mist in the tube"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A CO2 wave with every breath shows that the tube is in the airway, and it shows at once when the tube slips out.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-08",
+   "question": "An adult is choking. She is awake but cannot breathe, cough or speak, and she is not pregnant. What do the 2025 guidelines tell you to do?",
+   "options": [
+    "A finger sweep of the mouth",
+    "Chest thrusts only",
+    "Abdominal thrusts only",
+    "5 back blows, then 5 abdominal thrusts, and repeat"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Back blows are new here for adults. Until 2025 the advice was abdominal thrusts alone.",
+   "sources": [
+    "American Heart Association, 2025 BLS Science Summary Table"
+   ]
+  },
+  {
+   "id": "al-09",
+   "question": "The patient has no pulse and the monitor shows this. The defibrillator is charged. What do you do now?",
+   "options": [
+    "Give a shock",
+    "Look for a pulse for one more minute",
+    "Give epinephrine 1 mg and wait 3 minutes",
+    "Give atropine 1 mg"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "This is ventricular fibrillation. A shock is what ends it, and every minute of waiting makes that less likely.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ],
+   "picture": "https://nursingjobs.now/acls-practice-test/strip-al-09.svg"
+  },
+  {
+   "id": "al-10",
+   "question": "You gave a shock for ventricular fibrillation. What comes right after it?",
+   "options": [
+    "A pulse check",
+    "A second shock",
+    "A 12-lead ECG",
+    "2 minutes of CPR"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A heart that was just shocked seldom pumps well at once, so go straight back to compressions. Check the rhythm after 2 minutes.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-11",
+   "question": "The patient has no pulse and the monitor shows this. CPR is going on. Which drug do you give as soon as you have IV or IO access?",
+   "options": [
+    "Epinephrine 1 mg",
+    "Amiodarone 300 mg",
+    "Adenosine 6 mg",
+    "Atropine 1 mg"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "This is asystole, and a shock does not help it. Epinephrine goes in as soon as possible. Atropine is for bradycardia with a pulse.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ],
+   "picture": "https://nursingjobs.now/acls-practice-test/strip-al-11.svg"
+  },
+  {
+   "id": "al-12",
+   "question": "The monitor shows this, but the patient has no pulse and does not breathe. What do you do?",
+   "options": [
+    "Nothing yet, because the rhythm is normal",
+    "A shock at the highest energy",
+    "Synchronized cardioversion",
+    "CPR and epinephrine"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "This is pulseless electrical activity (PEA). The heart has an electrical rhythm but moves no blood. A shock does not help, so give CPR and epinephrine and look for the cause.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ],
+   "picture": "https://nursingjobs.now/acls-practice-test/strip-al-12.svg"
+  },
+  {
+   "id": "al-13",
+   "question": "What is the dose of epinephrine in adult cardiac arrest?",
+   "options": [
+    "0.3 mg every 3 to 5 minutes",
+    "1 mg every 3 to 5 minutes",
+    "1 mg every 10 minutes",
+    "3 mg every 3 to 5 minutes"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "It is 1 mg IV or IO, again and again for as long as the arrest lasts. The 0.3 mg dose is for a severe allergic reaction, in the muscle.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-14",
+   "question": "Ventricular fibrillation continues after several shocks and epinephrine. You choose amiodarone. What is the first dose?",
+   "options": [
+    "100 mg as a bolus",
+    "150 mg over 10 minutes",
+    "300 mg as a bolus",
+    "1 mg a minute as a drip"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "In cardiac arrest the first dose is a 300 mg bolus. The 150 mg over 10 minutes is for a patient who has a pulse.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-15",
+   "question": "A patient in cardiac arrest got a first dose of amiodarone and is still in ventricular fibrillation. What is the second dose?",
+   "options": [
+    "50 mg",
+    "150 mg",
+    "300 mg",
+    "450 mg"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The second dose is half the first one.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-16",
+   "question": "There is no amiodarone on the cart. Which drug can you use in its place when shocks do not stop ventricular fibrillation?",
+   "options": [
+    "Adenosine 12 mg",
+    "Atropine 1 mg",
+    "Dopamine 5 mcg/kg a minute",
+    "Lidocaine 1 to 1.5 mg/kg"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The algorithm names amiodarone or lidocaine. A second dose of lidocaine is 0.5 to 0.75 mg/kg.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-17",
+   "question": "Your defibrillator is biphasic, and nobody knows the manufacturer's recommended energy. What do you choose for ventricular fibrillation?",
+   "options": [
+    "50 J",
+    "100 J",
+    "The highest it can give",
+    "150 J, and never more"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Use the manufacturer's dose when you know it, often 120 to 200 J. When you do not, use the most the device has.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-18",
+   "question": "The patient has no pulse and the monitor shows this. What do you do?",
+   "options": [
+    "Shock without synchronizing",
+    "Adenosine 6 mg",
+    "Shock with synchronizing",
+    "Vagal maneuvers"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "This is ventricular tachycardia. Without a pulse it is treated like ventricular fibrillation: CPR and a shock that is not synchronized.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ],
+   "picture": "https://nursingjobs.now/acls-practice-test/strip-al-18.svg"
+  },
+  {
+   "id": "al-19",
+   "question": "You look for a cause that can be reversed, with the H's and T's. Which of these is NOT on the list?",
+   "options": [
+    "Hypothermia",
+    "High blood sugar",
+    "Tension pneumothorax",
+    "Low potassium"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The H's are low blood volume, low oxygen, acid, high or low potassium, and cold. The T's are tension pneumothorax, tamponade, toxins, and clots in the lungs or the heart.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-20",
+   "question": "A patient on a ventilator suddenly loses his pulse. He is hard to bag, the right side of the chest has no breath sounds, and his trachea is deviated to the left. Which cause do you think of?",
+   "options": [
+    "Hypothermia",
+    "A heart attack",
+    "Low blood sugar",
+    "Tension pneumothorax"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Air trapped on one side presses on the lung, the heart and the large veins. CPR and drugs do not work until the air is let out.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-21",
+   "question": "The patient is pale, sweaty and confused, with a blood pressure of 78/40. The monitor shows this. Which drug do you give first?",
+   "options": [
+    "Atropine 1 mg IV",
+    "Epinephrine 1 mg IV push",
+    "Adenosine 6 mg IV",
+    "Amiodarone 150 mg IV"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The heart rate is slow and it is why he is doing badly. Atropine comes first. Epinephrine 1 mg as a push is for cardiac arrest.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ],
+   "picture": "https://nursingjobs.now/acls-practice-test/strip-al-21.svg"
+  },
+  {
+   "id": "al-22",
+   "question": "A patient has this rhythm on the monitor. She feels well, her blood pressure is 124/76 and her skin is warm. What do you do?",
+   "options": [
+    "Give atropine 1 mg",
+    "Watch her and look for the cause",
+    "Start transcutaneous pacing",
+    "Start a dopamine drip"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A slow rate alone is not treated. You treat it when it causes low blood pressure, confusion, shock, chest pain or heart failure.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ],
+   "picture": "https://nursingjobs.now/acls-practice-test/strip-al-22.svg"
+  },
+  {
+   "id": "al-23",
+   "question": "What is the most atropine you give in total for bradycardia?",
+   "options": [
+    "1 mg",
+    "2 mg",
+    "3 mg",
+    "6 mg"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "That is three doses of 1 mg, 3 to 5 minutes apart. If it still does not work, go on to pacing or a drip.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-24",
+   "question": "The monitor shows this. The patient is cold and drowsy, his blood pressure is 70/38, and atropine did not help. What is next?",
+   "options": [
+    "A shock without synchronizing",
+    "Atropine until 6 mg is in",
+    "An amiodarone drip",
+    "Transcutaneous pacing or a dopamine drip"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "This is third-degree heart block, and atropine often fails in it. Pace him, start a dopamine or epinephrine drip, or do both, and call an expert. Atropine stops at 3 mg.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ],
+   "picture": "https://nursingjobs.now/acls-practice-test/strip-al-24.svg"
+  },
+  {
+   "id": "al-25",
+   "question": "Atropine did not fix a patient's bradycardia. At what rate does a dopamine drip usually run?",
+   "options": [
+    "1 to 2 mcg/kg a minute",
+    "5 to 20 mcg/kg a minute",
+    "50 to 100 mcg/kg a minute",
+    "5 to 20 mg/kg a minute"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Dopamine runs in micrograms per kilogram, so check the unit on the pump. You raise it by what the patient's blood pressure and heart rate do.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-26",
+   "question": "Which patient with a heart rate of 44 needs treatment right now?",
+   "options": [
+    "The one who is suddenly confused",
+    "The runner who feels fine",
+    "The one with a PR interval of 0.22 seconds and no complaints",
+    "The one who is asleep and wakes easily"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Sudden confusion means the brain gets too little blood. That makes the slow rate an emergency.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-27",
+   "question": "The patient is alert, with a blood pressure of 118/74, and says her heart is racing. The monitor shows this. What do you try first?",
+   "options": [
+    "CPR",
+    "Vagal maneuvers",
+    "A shock without synchronizing",
+    "Amiodarone 300 mg as a bolus"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "This is a regular, narrow and very fast rhythm (SVT) in a stable patient. Bearing down or another vagal maneuver can stop it without any drug.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ],
+   "picture": "https://nursingjobs.now/acls-practice-test/strip-al-27.svg"
+  },
+  {
+   "id": "al-28",
+   "question": "A stable patient has a regular SVT, and vagal maneuvers did not stop it. How do you give the first dose of adenosine?",
+   "options": [
+    "6 mg over 10 minutes",
+    "12 mg in the muscle",
+    "1 mg every 3 to 5 minutes",
+    "6 mg as a fast IV push, then a saline flush"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Adenosine is gone from the blood within seconds. Push it fast and flush it at once, or it never reaches the heart.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-29",
+   "question": "A patient is still in SVT after 6 mg of adenosine. What is the second dose?",
+   "options": [
+    "3 mg",
+    "6 mg",
+    "12 mg",
+    "30 mg"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The second dose is double the first, given the same fast way.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-30",
+   "question": "The patient has a pulse, but he is gray and sweating and his blood pressure is 74/40. The monitor shows this. What do you do?",
+   "options": [
+    "Synchronized cardioversion",
+    "A procainamide drip over 30 minutes",
+    "CPR",
+    "Vagal maneuvers and wait"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "This is ventricular tachycardia with a pulse, and he is in shock from it. An unstable patient gets a synchronized shock, not a drug that needs time.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ],
+   "picture": "https://nursingjobs.now/acls-practice-test/strip-al-30.svg"
+  },
+  {
+   "id": "al-31",
+   "question": "The monitor shows this. The patient has a pulse, is awake and talking, and his blood pressure is 126/78. Which treatment fits?",
+   "options": [
+    "Epinephrine 1 mg as a push",
+    "Amiodarone 150 mg over 10 minutes",
+    "Atropine 1 mg",
+    "A shock without synchronizing"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A stable patient with a wide, fast rhythm can get a drug drip while you call an expert. Get ready for a synchronized shock in case he gets worse.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ],
+   "picture": "https://nursingjobs.now/acls-practice-test/strip-al-31.svg"
+  },
+  {
+   "id": "al-32",
+   "question": "The patient is alert, with a blood pressure of 132/80 and no history of heart failure. The monitor shows this. What do you give to slow the rate?",
+   "options": [
+    "Atropine 1 mg",
+    "Dopamine",
+    "Adenosine 6 mg",
+    "A beta blocker or a calcium channel blocker"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "This is atrial fibrillation: narrow and irregular. Adenosine is only for a regular rhythm, and atropine and dopamine make the heart faster.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ],
+   "picture": "https://nursingjobs.now/acls-practice-test/strip-al-32.svg"
+  },
+  {
+   "id": "al-33",
+   "question": "From what duration is a QRS complex called wide?",
+   "options": [
+    "0.04 seconds",
+    "0.08 seconds",
+    "0.12 seconds",
+    "0.20 seconds"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "That is 3 small boxes on the strip. Treat a wide, fast rhythm as ventricular tachycardia until an expert says it is not.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-34",
+   "question": "An awake patient is going to get a synchronized shock. What do you do first if there is time?",
+   "options": [
+    "Sedate the patient",
+    "Turn off the sync marker",
+    "Give epinephrine 1 mg",
+    "Take out the IV line"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A shock hurts. Give a sedative when you can, but do not let it hold up a patient who is getting worse.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-35",
+   "question": "A patient comes in with chest pressure. How soon should a 12-lead ECG be obtained and interpreted?",
+   "options": [
+    "Within 10 minutes",
+    "Within 30 minutes",
+    "Within 60 minutes",
+    "After the first troponin result"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The ECG decides whether the patient goes to the cath lab, so nothing comes before it.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-36",
+   "question": "A patient with a suspected heart attack had no aspirin yet. He has no allergy to it and is not bleeding. How much do you give?",
+   "options": [
+    "40 mg",
+    "162 to 325 mg",
+    "650 to 1,000 mg",
+    "None until the troponin is back"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "He chews it, so that it works fast. Always ask about allergy and bleeding first.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-37",
+   "question": "A patient with chest pain breathes comfortably. When do you start oxygen?",
+   "options": [
+    "When the saturation is below 90%",
+    "Right away, at 15 liters a minute",
+    "When the saturation is below 98%",
+    "When the ECG shows ST elevation"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Oxygen does not help a heart that has enough of it. Below 90%, start at 4 liters a minute and adjust.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-38",
+   "question": "The ECG shows a STEMI. What is the goal from the first medical contact to the balloon in the cath lab?",
+   "options": [
+    "30 minutes or less",
+    "90 minutes or less",
+    "3 hours or less",
+    "12 hours or less"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The 30 minutes is the other goal: from the door to the needle, when a clot-dissolving drug is used instead.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-39",
+   "question": "The ECG shows ST elevation in leads II, III and aVF. Which wall of the heart is it?",
+   "options": [
+    "Septal",
+    "Inferior",
+    "Anterior",
+    "Lateral"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "II, III and aVF look at the heart from below. The right coronary artery is most often the one that is blocked.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-40",
+   "question": "A patient suddenly cannot speak and her right arm is weak. Which bedside test do you do right away, to rule out something that looks like a stroke?",
+   "options": [
+    "Troponin",
+    "A D-dimer",
+    "A urine drug screen",
+    "Blood glucose"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Low blood sugar can cause the same signs, and you can fix it in minutes.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-41",
+   "question": "What do you need to know from the family of a patient with a suspected stroke, above all?",
+   "options": [
+    "When the patient was last known well",
+    "Which hand the patient writes with",
+    "Whether a parent had a stroke",
+    "What the patient ate today"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The time decides whether a clot-dissolving drug can still be given. For a patient who woke up like this, it is the time he or she was last seen well.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-42",
+   "question": "The patient has a pulse again. What is the lowest mean arterial pressure (MAP) you aim for?",
+   "options": [
+    "45 mm Hg",
+    "55 mm Hg",
+    "65 mm Hg",
+    "95 mm Hg"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Below 65 the brain and the heart get too little blood. Use fluids and a vasopressor to get there.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-43",
+   "question": "The patient has a pulse again and the pulse oximeter gives a reliable reading. Which oxygen saturation do you aim for?",
+   "options": [
+    "80% to 88%",
+    "85% to 90%",
+    "90% to 98%",
+    "100% at all times"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Start with 100% oxygen until you can measure, then turn it down. Too much oxygen does harm too. Until 2025 the goal was 92% to 98%.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)",
+    "American Heart Association, ACLS Science Summary Table, 2025 (posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-44",
+   "question": "Which PCO2 do you aim for with the ventilator after cardiac arrest?",
+   "options": [
+    "15 to 25 mm Hg",
+    "25 to 35 mm Hg",
+    "35 to 45 mm Hg",
+    "55 to 65 mm Hg"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "That is the normal range. Breathing too fast lowers CO2, and that narrows the blood vessels of the brain.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-45",
+   "question": "The pulse is back, but the patient does not follow commands. What do you do about body temperature?",
+   "options": [
+    "Treat it only above 39 °C",
+    "Cool to 30 °C",
+    "Warm to 38.5 °C",
+    "Keep it between 32 and 37.5 °C"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Choose a temperature in that range (89.6 to 99.5 °F) and hold it. The point is to prevent fever, which harms the brain.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-46",
+   "question": "The patient has a pulse again. Which test do you get early, to look for signs of a blocked coronary artery?",
+   "options": [
+    "An EEG",
+    "A 12-lead ECG",
+    "A lumbar puncture",
+    "A swallow test"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "ST elevation sends the patient to the cath lab. An EEG looks for seizures.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-47",
+   "question": "The family asks whether he will wake up. How long after the pulse came back does the team wait at least before it judges that?",
+   "options": [
+    "1 hour",
+    "12 hours",
+    "72 hours",
+    "30 days"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "When he was kept cool, the 72 hours start at a normal temperature. Sedatives and a cold body can make the brain look worse than it is.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-48",
+   "question": "A woman who is 34 weeks pregnant is in cardiac arrest. What do you add to CPR?",
+   "options": [
+    "You lower the energy of the shocks",
+    "You tilt her whole body onto her right side",
+    "One person pushes the uterus to her left the whole time",
+    "You press lower on the breastbone"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The uterus presses on the large vessels, so less blood gets back to the heart. She stays flat on her back, and the shocks and drugs stay the same.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-49",
+   "question": "A pregnant patient on a magnesium drip goes into cardiac arrest. What do you do with the drip?",
+   "options": [
+    "Stop it and give calcium",
+    "Double the rate",
+    "Keep it at the same rate",
+    "Stop it and give potassium"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Too much magnesium can stop the breathing and the heart. Calcium works against it.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "al-50",
+   "question": "A patient with a left ventricular assist device (LVAD) is unresponsive. You feel no pulse, but his skin is warm and pink and his MAP is 64. What do you do?",
+   "options": [
+    "Give a shock at once",
+    "Look for the cause, without compressions",
+    "Give epinephrine 1 mg",
+    "Start compressions at once"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The pump moves blood without a beat, so a missing pulse is normal. Warm skin and a MAP above 50 show that blood flows. Compress only when it does not.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  }
+ ]
+}

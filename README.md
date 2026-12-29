@@ -1,8 +1,16 @@
 # Nursing practice questions with answers
 
-616 free practice questions for nursing students and their instructors: 216 dosage calculation problems, 100 NCLEX-RN questions and 300 questions for the CNA written exam. Every answer is explained. Take them as a PDF, a Word file, a quiz for Canvas or Moodle, or flashcards for Anki.
+826 free practice questions for nursing students, nurses and their instructors: 216 dosage calculation problems, 100 NCLEX-RN questions, 300 questions for the CNA written exam, and 210 for the tests a job or a license asks for: Heart rhythms (dysrhythmia), ACLS (2025 guidelines), NIH Stroke Scale and Texas nursing jurisprudence. Every answer is explained. Take them as a PDF or, for most tests, as a Word file, a quiz for Canvas or Moodle, or flashcards for Anki.
 
-Answer them on screen, free and without signing up: [dosage calculation practice](https://nursingjobs.now/dosage-calculation-practice?utm_source=github&utm_medium=question-bank), [NCLEX-RN practice questions](https://nursingjobs.now/nclex-practice-questions?utm_source=github&utm_medium=question-bank), [CNA practice test](https://nursingjobs.now/cna-practice-test?utm_source=github&utm_medium=question-bank).
+Answer them on screen, free and without signing up:
+
+- [Dosage calculation practice questions](https://nursingjobs.now/dosage-calculation-practice?utm_source=github&utm_medium=question-bank)
+- [NCLEX-RN practice questions](https://nursingjobs.now/nclex-practice-questions?utm_source=github&utm_medium=question-bank)
+- [CNA practice test: 300 questions with answers](https://nursingjobs.now/cna-practice-test?utm_source=github&utm_medium=question-bank)
+- [Dysrhythmia practice test: 60 questions with rhythm strips and answers](https://nursingjobs.now/dysrhythmia-practice-test?utm_source=github&utm_medium=question-bank)
+- [ACLS practice test: 50 questions with answers](https://nursingjobs.now/acls-practice-test?utm_source=github&utm_medium=question-bank)
+- [NIH Stroke Scale practice test: 50 questions with answers](https://nursingjobs.now/nih-stroke-scale-practice-test?utm_source=github&utm_medium=question-bank)
+- [Texas nursing jurisprudence practice test: 50 questions with answers](https://nursingjobs.now/texas-nursing-jurisprudence-practice-test?utm_source=github&utm_medium=question-bank)
 
 ## Files
 
@@ -47,12 +55,43 @@ The same questions as an [Anki deck](files/nclex-rn/nclex-rn-practice-questions.
 | Set | Questions | PDF | Word | Canvas | Moodle |
 |---|---|---|---|---|---|
 | [Practice test 1](https://nursingjobs.now/cna-practice-test?utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-with-answers.pdf) | [Word](files/cna/cna-practice-test-with-answers.docx) | [Canvas](files/cna/cna-practice-test-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-with-answers-moodle.txt) |
-| [Practice test 2](https://nursingjobs.now/cna-practice-test?test=2?utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-2-with-answers.pdf) | [Word](files/cna/cna-practice-test-2-with-answers.docx) | [Canvas](files/cna/cna-practice-test-2-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-2-with-answers-moodle.txt) |
-| [Practice test 3](https://nursingjobs.now/cna-practice-test?test=3?utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-3-with-answers.pdf) | [Word](files/cna/cna-practice-test-3-with-answers.docx) | [Canvas](files/cna/cna-practice-test-3-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-3-with-answers-moodle.txt) |
-| [Practice test 4](https://nursingjobs.now/cna-practice-test?test=4?utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-4-with-answers.pdf) | [Word](files/cna/cna-practice-test-4-with-answers.docx) | [Canvas](files/cna/cna-practice-test-4-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-4-with-answers-moodle.txt) |
-| [Practice test 5](https://nursingjobs.now/cna-practice-test?test=5?utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-5-with-answers.pdf) | [Word](files/cna/cna-practice-test-5-with-answers.docx) | [Canvas](files/cna/cna-practice-test-5-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-5-with-answers-moodle.txt) |
+| [Practice test 2](https://nursingjobs.now/cna-practice-test?test=2&utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-2-with-answers.pdf) | [Word](files/cna/cna-practice-test-2-with-answers.docx) | [Canvas](files/cna/cna-practice-test-2-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-2-with-answers-moodle.txt) |
+| [Practice test 3](https://nursingjobs.now/cna-practice-test?test=3&utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-3-with-answers.pdf) | [Word](files/cna/cna-practice-test-3-with-answers.docx) | [Canvas](files/cna/cna-practice-test-3-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-3-with-answers-moodle.txt) |
+| [Practice test 4](https://nursingjobs.now/cna-practice-test?test=4&utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-4-with-answers.pdf) | [Word](files/cna/cna-practice-test-4-with-answers.docx) | [Canvas](files/cna/cna-practice-test-4-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-4-with-answers-moodle.txt) |
+| [Practice test 5](https://nursingjobs.now/cna-practice-test?test=5&utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/cna/cna-practice-test-5-with-answers.pdf) | [Word](files/cna/cna-practice-test-5-with-answers.docx) | [Canvas](files/cna/cna-practice-test-5-with-answers-canvas.zip) | [Moodle](files/cna/cna-practice-test-5-with-answers-moodle.txt) |
 
 The same questions as an [Anki deck](files/cna/cna-practice-test.apkg).
+
+### Heart rhythms (dysrhythmia)
+
+| Set | Questions | PDF |
+|---|---|---|
+| [Practice test 1](https://nursingjobs.now/dysrhythmia-practice-test?utm_source=github&utm_medium=question-bank) | 30 | [PDF](files/heart-rhythms/dysrhythmia-practice-test-with-answers.pdf) |
+| [Practice test 2](https://nursingjobs.now/dysrhythmia-practice-test?test=2&utm_source=github&utm_medium=question-bank) | 30 | [PDF](files/heart-rhythms/dysrhythmia-practice-test-2-with-answers.pdf) |
+
+Every rhythm with its strip on one sheet: [PDF](files/heart-rhythms/ekg-rhythm-cheat-sheet.pdf).
+
+### ACLS (2025 guidelines)
+
+| Set | Questions | PDF |
+|---|---|---|
+| [Practice test](https://nursingjobs.now/acls-practice-test?utm_source=github&utm_medium=question-bank) | 50 | [PDF](files/acls/acls-practice-test-with-answers.pdf) |
+
+The drugs, doses and numbers on one page: [PDF](files/acls/acls-drugs-and-doses.pdf).
+
+### NIH Stroke Scale
+
+| Set | Questions | PDF | Word | Canvas | Moodle |
+|---|---|---|---|---|---|
+| [Practice test](https://nursingjobs.now/nih-stroke-scale-practice-test?utm_source=github&utm_medium=question-bank) | 50 | [PDF](files/nih-stroke-scale/nih-stroke-scale-practice-test-with-answers.pdf) | [Word](files/nih-stroke-scale/nih-stroke-scale-practice-test-with-answers.docx) | [Canvas](files/nih-stroke-scale/nih-stroke-scale-practice-test-with-answers-canvas.zip) | [Moodle](files/nih-stroke-scale/nih-stroke-scale-practice-test-with-answers-moodle.txt) |
+
+A blank score sheet for the scale: [PDF](files/nih-stroke-scale/nihss-score-sheet.pdf).
+
+### Texas nursing jurisprudence
+
+| Set | Questions | PDF | Word | Canvas | Moodle |
+|---|---|---|---|---|---|
+| [Practice test](https://nursingjobs.now/texas-nursing-jurisprudence-practice-test?utm_source=github&utm_medium=question-bank) | 50 | [PDF](files/texas-jurisprudence/texas-nursing-jurisprudence-practice-test-with-answers.pdf) | [Word](files/texas-jurisprudence/texas-nursing-jurisprudence-practice-test-with-answers.docx) | [Canvas](files/texas-jurisprudence/texas-nursing-jurisprudence-practice-test-with-answers-canvas.zip) | [Moodle](files/texas-jurisprudence/texas-nursing-jurisprudence-practice-test-with-answers-moodle.txt) |
 
 ## Import them as a quiz
 
@@ -177,25 +216,76 @@ D. Rapid-acting insulin
 
 <details><summary>Answer</summary>C. Sugar by mouth is only for a client who is awake and able to swallow. For an unconscious client with severe low blood glucose and no IV access, glucagon is given by injection.<br>Source: CDC, Treatment of Low Blood Sugar (Hypoglycemia)</details>
 
-All of them, marked as you go: [dosage calculation](https://nursingjobs.now/dosage-calculation-practice?utm_source=github&utm_medium=question-bank), [NCLEX-RN](https://nursingjobs.now/nclex-practice-questions?utm_source=github&utm_medium=question-bank), [CNA](https://nursingjobs.now/cna-practice-test?utm_source=github&utm_medium=question-bank).
+### For a job or a license
+
+**1.** What does this strip show?
+
+![The rhythm strip of this question](files/heart-rhythms/strip-r-31.svg)
+
+A. Sinus rhythm with one premature atrial beat  
+B. Sinus rhythm with one premature ventricular beat  
+C. Ventricular fibrillation  
+D. A ventricular paced rhythm  
+
+<details><summary>Answer</summary>B. The fourth beat comes early, is wide and tall, and has no P wave. The rest is normal sinus rhythm.<br>Source: Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG</details>
+
+**2.** The patient has no pulse and the monitor shows this. The defibrillator is charged. What do you do now?
+
+![The rhythm strip of this question](files/acls/strip-al-09.svg)
+
+A. Give a shock  
+B. Look for a pulse for one more minute  
+C. Give epinephrine 1 mg and wait 3 minutes  
+D. Give atropine 1 mg  
+
+<details><summary>Answer</summary>A. This is ventricular fibrillation. A shock is what ends it, and every minute of waiting makes that less likely.<br>Source: American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)</details>
+
+**3.** The patient pushes your hand away, but only when you rub his breastbone hard, and you have to do it again and again. What is item 1a?
+
+A. 0  
+B. 1  
+C. 2  
+D. 3  
+
+<details><summary>Answer</summary>C. Strong or repeated stimulation is what separates a 2 from a 1. Pushing your hand away is no reflex, so it is not a 3.<br>Source: National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024</details>
+
+**4.** Which assessment may an LVN do under Texas rules?
+
+A. None, since only an RN may assess  
+B. A comprehensive assessment  
+C. A focused assessment  
+D. Any assessment, once two years are worked  
+
+<details><summary>Answer</summary>C. The LVN collects data and does focused assessments. The comprehensive assessment belongs to the RN.<br>Source: Texas Board of Nursing rules, 22 TAC section 217.11 (Standards of Nursing Practice)</details>
+
+All of them, marked as you go: [dosage calculation](https://nursingjobs.now/dosage-calculation-practice?utm_source=github&utm_medium=question-bank), [NCLEX-RN](https://nursingjobs.now/nclex-practice-questions?utm_source=github&utm_medium=question-bank), [CNA](https://nursingjobs.now/cna-practice-test?utm_source=github&utm_medium=question-bank), [Heart rhythms (dysrhythmia)](https://nursingjobs.now/dysrhythmia-practice-test?utm_source=github&utm_medium=question-bank), [ACLS (2025 guidelines)](https://nursingjobs.now/acls-practice-test?utm_source=github&utm_medium=question-bank), [NIH Stroke Scale](https://nursingjobs.now/nih-stroke-scale-practice-test?utm_source=github&utm_medium=question-bank), [Texas nursing jurisprudence](https://nursingjobs.now/texas-nursing-jurisprudence-practice-test?utm_source=github&utm_medium=question-bank).
 
 ## How they were made and checked
 
 The questions are our own, written with AI, and none is a real exam question. No nurse educator has reviewed them. What was checked:
 
 - **Dosage calculation:** each drug strength was found word for word in its FDA label, each answer is computed from the numbers in its problem, and a second AI reader who saw only the problems reached the same answers.
-- **NCLEX-RN and CNA:** each answer rests on a line quoted from a public source (CDC, FDA, NIH, federal rules, open textbooks), found word for word in that source, and a second AI reader answered every question without seeing the key.
+- **All the others:** each answer rests on a line quoted from a public source (CDC, FDA, NIH, the American Heart Association's 2025 algorithms, state and federal rules, open textbooks), found word for word in that source, and a second AI reader answered every question without seeing the key.
 
-For practice only. For a real patient, follow the order, the drug's current label and your facility's policy.
+Dosage calculation: For practice only. For a real patient, follow the order, the drug's current label and your facility's policy.
 
-NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your facility's policy, an order or a drug's current label.
+NCLEX-RN: NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your facility's policy, an order or a drug's current label.
 
-NNAAP® is a registered trademark of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your instructor, your facility's policy or the care plan.
+CNA written exam: NNAAP® is a registered trademark of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your instructor, your facility's policy or the care plan.
+
+Heart rhythms (dysrhythmia): These questions are for practice. They are not the test of any agency, hospital or testing company, and they never replace your facility's policy, an ACLS course or a provider's reading of a 12-lead ECG.
+
+ACLS (2025 guidelines): These questions are for practice. They are not the exam or the self-assessment of any course, they give no card, and the American Heart Association has no part in them. With a patient, follow your facility's protocol and the provider's orders.
+
+NIH Stroke Scale: These questions are for practice. They are not the certificate's own patients, they give no certificate, and the National Institutes of Health has no part in them. At the bedside, follow the full scale and your hospital's stroke protocol.
+
+Texas nursing jurisprudence: These questions are for practice. They are not the exam's own, the Texas Board of Nursing has no part in them, and they are no legal advice. The law and the board's rules decide, and both can change.
 
 Found a mistake? Open an issue here or write to hello@nursingjobs.now and we will correct it.
 
-## For nursing students
+## For nursing students and nurses
 
+- [Which tests travel nurse agencies ask for, agency by agency](https://nursingjobs.now/travel-nurse-skills-tests?utm_source=github&utm_medium=question-bank)
 - [Paid summer externships, with application dates](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=question-bank)
 - [New graduate nurse jobs and residencies](https://nursingjobs.now/new-grad-nurse-jobs?utm_source=github&utm_medium=question-bank)
 - [Compare 2027 new-grad & specialty sign-on bonuses and hospital clawbacks](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=question-bank)

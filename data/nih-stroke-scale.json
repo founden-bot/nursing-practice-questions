@@ -1,0 +1,858 @@
+{
+ "title": "NIH Stroke Scale practice test: 50 questions with answers",
+ "source": "https://nursingjobs.now/nih-stroke-scale-practice-test",
+ "license": "CC BY 4.0",
+ "notes": "These questions are for practice. They are not the certificate's own patients, they give no certificate, and the National Institutes of Health has no part in them. At the bedside, follow the full scale and your hospital's stroke protocol.",
+ "questions": [
+  {
+   "id": "ss-01",
+   "question": "The patient is asleep when you come in. She wakes when you say her name, answers you and does what you ask. What is item 1a?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "She is not alert on her own, but a light stimulus is enough to wake her and get an answer.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-02",
+   "question": "The patient pushes your hand away, but only when you rub his breastbone hard, and you have to do it again and again. What is item 1a?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Strong or repeated stimulation is what separates a 2 from a 1. Pushing your hand away is no reflex, so it is not a 3.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-03",
+   "question": "A painful stimulus brings only reflexive posturing. What is item 1a?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Posturing is a reflex and does not count as a movement of the patient's own, so this is the highest score.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-04",
+   "question": "You ask the month and the patient's age. She gives the right month, but an age that is one year off. What is item 1b?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Almost right is wrong here. One of her two answers is correct.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-05",
+   "question": "The patient first says it is November. Then he corrects himself to December, which is right. His age is right too. What is item 1b?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Only the first answer counts, so the month is wrong and the age is right.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-06",
+   "question": "The patient is awake and has a breathing tube, so he cannot speak. What is item 1b?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Someone who cannot speak for a reason other than aphasia gets a 1.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-07",
+   "question": "The patient has aphasia and does not understand when you ask the month and her age. What is item 1b?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A patient who does not grasp the questions because of aphasia or stupor gets the full score.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-08",
+   "question": "The patient closes and opens his eyes when you ask. He does not grip your hand, even after you show him how. What is item 1c?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "He carries out one of the two commands.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-09",
+   "question": "The patient opens and closes her eyes. She clearly tries to make a fist on request, but the hand is too weak to finish. What is item 1c?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The item tests whether she follows the command, so a clear attempt counts even when weakness stops it.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-10",
+   "question": "The patient does not react to your spoken commands. When you act them out, he copies both correctly on the first try. What is item 1c?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "You may show the task when words do not work, and the result is scored as usual. He does both.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-11",
+   "question": "Which eye movements does item 2, best gaze, test?",
+   "options": [
+    "Only horizontal ones",
+    "Only vertical ones",
+    "Horizontal and vertical ones",
+    "Those after cold water in the ear"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Only movement from side to side is scored. Moving the head to test the reflex is allowed, cold water (caloric testing) is not used.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-12",
+   "question": "Both eyes rest to the right. When you turn the patient's head, they move across to the left. What is item 2?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The deviation can be overcome by the reflex, so it is a partial gaze palsy.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-13",
+   "question": "Both eyes are pulled to the left and stay there, also when you turn the patient's head. What is item 2?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A deviation that the head-turning maneuver cannot overcome is a forced one.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-14",
+   "question": "The patient has a palsy of one eye nerve (CN VI) and nothing else wrong with his gaze. What is item 2?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A palsy of a single eye nerve has a fixed score.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-15",
+   "question": "The patient misses your fingers in the upper left quarter and sees them everywhere else. What is item 3?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Losing one quarter of the field is a clear asymmetry and scores as a partial loss.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-16",
+   "question": "The patient sees nothing in the right half of the field, upper and lower. The left half is normal. What is item 3?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The whole half is gone on one side, which is a complete hemianopia.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-17",
+   "question": "The patient has been blind in both eyes for years because of glaucoma. What is item 3?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The cause does not matter here, also when it is older than the stroke.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-18",
+   "question": "The patient sees fingers on the left and on the right. When you move both sides at once, she notices only the right. What do you do?",
+   "options": [
+    "Score item 3 as 1 and use it for item 11",
+    "Score item 3 as 0 and use it for item 11",
+    "Score item 3 as 2 and leave item 11 at 0",
+    "Score item 3 as UN and repeat it at the end"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Missing one side only when both are tested together is extinction. It counts here and again when you score item 11.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-19",
+   "question": "The fold beside the mouth is flatter on the right and the smile is slightly uneven. What is item 4?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A flatter fold and an uneven smile are the signs of a minor paralysis.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-20",
+   "question": "The lower left side of the face does not move at all. The forehead and the eye on that side do. What is item 4?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The lower face alone is paralyzed. When the upper face is still as well, it is a 3.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-21",
+   "question": "The right side of the face does not move at all, forehead and eyelid included. What is item 4?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Upper and lower face are both still on one side.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-22",
+   "question": "The left arm starts to sink after 6 seconds but does not touch the bed before the 10 seconds are over. What is item 5a?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "It drifts, but does not reach the bed or another support.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-23",
+   "question": "The patient fights to hold the right arm up, but it sinks to the bed within the 10 seconds. What is item 5b?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The arm reaches the bed, so it is more than drift. There is still effort against gravity, so it is less than a 3.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-24",
+   "question": "You raise the left arm and let go. It falls at once. On the bed the patient can still shift the arm a little. What is item 5a?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The arm cannot work against gravity at all, but it does move.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-25",
+   "question": "The right arm lies still. The patient cannot move any part of it. What is item 5b?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "No movement is the highest score for a limb.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-26",
+   "question": "How do you test a leg for item 6?",
+   "options": [
+    "Hold it at 30 degrees for 5 seconds, lying down",
+    "Hold it at 45 degrees for 10 seconds, lying down",
+    "Hold it at 90 degrees for 10 seconds, sitting up",
+    "Hold it at 30 degrees for 10 seconds, sitting up"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The leg is always tested lying down. The arm is held longer: 10 seconds, at 90 degrees sitting or 45 degrees lying.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-27",
+   "question": "The left leg falls to the bed after 3 seconds, though you see the patient trying to hold it. What is item 6a?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "It reaches the bed within the 5 seconds, with some effort against gravity.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-28",
+   "question": "The patient's left arm was amputated at the shoulder years ago. What is item 5a?",
+   "options": [
+    "0",
+    "3",
+    "4",
+    "UN, with the reason written down"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Untestable is allowed for an amputation or a joint fusion at the shoulder, and you write down why.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-29",
+   "question": "The right arm and leg are paralyzed, so the patient cannot touch her nose or slide her heel with them. Her left side does both well. What is item 7?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A paralyzed limb cannot show ataxia. The weakness was already scored under items 5 and 6.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-30",
+   "question": "Strength is normal. The left finger misses the nose again and again, and the left heel wobbles down the shin. What is item 7?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Two limbs are affected, the arm and the leg.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-31",
+   "question": "The right arm is weak. Its finger reaches the nose slowly and a little shakily, just as you would expect from the weakness. What is item 7?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Ataxia counts only when it is worse than the weakness explains.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-32",
+   "question": "A pin feels dull on the left arm and leg. The patient still knows when you touch him there. What is item 8?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "He feels less but is aware of the touch, which is a mild to moderate loss.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-33",
+   "question": "The patient does not notice when you touch her right face, arm or leg. What is item 8?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "She is not aware of being touched on that side, so the loss is total.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-34",
+   "question": "Both feet have been numb for years from diabetes. The rest of the patient's feeling is normal. What is item 8?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The numb feet come from the diabetes and not from this stroke, so they do not count.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-35",
+   "question": "A brainstem stroke has taken the feeling on both sides of the body. What is item 8?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A loss on both sides from a brainstem stroke has a fixed score.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-36",
+   "question": "The patient searches for words and makes mistakes, but from what he says you can tell which picture he means. What is item 9?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Talking is hard for him, yet the listener can still tell what he is describing.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-37",
+   "question": "The patient speaks in loose fragments. You have to guess, and you cannot tell which picture she means. What is item 9?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "When the listener has to do the work and still cannot tell, the aphasia is severe.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-38",
+   "question": "The patient says nothing and follows no command at all. He is awake. What is item 9?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A 3 is kept for someone who is mute and also follows no one-step commands.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-39",
+   "question": "The patient is awake and has a breathing tube. How do you test item 9, language?",
+   "options": [
+    "Ask the patient to write",
+    "Record it as UN",
+    "Score it as 3",
+    "Skip it until the tube is out"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Language is more than speech, so it is tested on paper. UN exists for item 10, the clarity of speech, and not for item 9.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-40",
+   "question": "The patient slurs some words, but you can understand him with a little effort. What is item 10?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Slurred speech that can still be understood is mild to moderate dysarthria.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-41",
+   "question": "The patient has a breathing tube. What is item 10, dysarthria?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN, with the reason written down"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A tube is a physical barrier to speech. This is one of the few items that can be untestable.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-42",
+   "question": "The patient feels a touch on either hand. When you touch both at once, she reports only the right. Sight and hearing are normal. What is item 11?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "This is extinction in one sense, touch. In more than one sense it would be a 2.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-43",
+   "question": "The patient does not recognize his own left hand and turns only to the right side of the room. What is item 11?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Not knowing your own hand, or turning to one side of space only, is the profound form.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-44",
+   "question": "The patient has aphasia and cannot tell you what she feels. She does look and turn to both sides. What is item 11?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "UN (untestable)"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "She attends to both sides, so the item is normal. This item is never untestable.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-45",
+   "question": "You scored the right arm as 2. Ten minutes later, before you finish, the patient lifts it well. What do you do with the score?",
+   "options": [
+    "Leave it at 2",
+    "Change it to 0",
+    "Change it to 1, the average",
+    "Cross it out and write UN"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Each score stays as it was when you tested the item. An improvement shows when the whole scale is done again.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-46",
+   "question": "You are sure the patient could hold the leg up if he paid attention, but it falls to the bed. What do you score?",
+   "options": [
+    "What the leg did",
+    "What you think the leg can do",
+    "The score halfway between the two",
+    "0, with a note about attention"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The scale records what you see and not what you expect.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-47",
+   "question": "The patient is alert, answers both questions and follows both commands. Gaze, vision and legs are normal. The right side of the smile is slightly flat. The right arm drifts but stays off the bed, and the left arm holds. A pin feels dull on the right arm. Some words are slurred, but you understand him. There is no ataxia, aphasia or neglect. What is the total?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Face 1, right arm 1, sensation 1, speech 1. That adds up to 4.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-48",
+   "question": "The patient is alert but mute. She understands neither question and follows neither command, also when you show them. Her eyes rest to the left but cross when you turn her head. She does not react to anything in the right half of the field. The lower right face is still. The right arm does not move. She can slide the right leg on the bed, but it falls at once when you lift it. She grimaces less when you prick the right side. The left arm and leg hold, and she turns to both sides. What is the total?",
+   "options": [
+    "16",
+    "19",
+    "22",
+    "25"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Questions 2, commands 2, gaze 1, vision 2, face 2, right arm 4, right leg 3, sensation 1, language 3, speech 2. That adds up to 22. Mute counts as a 2 for item 10 as well.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-49",
+   "question": "The patient wakes when you say his name. He answers both questions and follows both commands. His eyes are forced to the right and do not cross when you turn his head. The left half of his field is gone. The lower left face is still. The left arm does not move. The left leg sinks to the bed at 4 seconds, with effort. He does not feel touch on the left face, arm or leg. His words are slurred but clear enough, and his language is normal. He does not know his own left hand. The right side is normal, and there is no ataxia. What is the total?",
+   "options": [
+    "12",
+    "15",
+    "18",
+    "21"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Alertness 1, gaze 2, vision 2, face 2, left arm 4, left leg 2, sensation 2, speech 1, neglect 2. That adds up to 18.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  },
+  {
+   "id": "ss-50",
+   "question": "The patient is in a coma, and item 1a is 3. What do items 8 (sensory) and 9 (language) get?",
+   "options": [
+    "Sensory 2 and language 3",
+    "Sensory 0 and language 0",
+    "Sensory 1 and language 2",
+    "UN for both"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Both are given without testing: a patient in a coma gets the highest score on each.",
+   "sources": [
+    "National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1075 @@
+{
+ "title": "Dysrhythmia practice test: 60 questions with rhythm strips and answers",
+ "source": "https://nursingjobs.now/dysrhythmia-practice-test",
+ "license": "CC BY 4.0",
+ "notes": "These questions are for practice. They are not the test of any agency, hospital or testing company, and they never replace your facility's policy, an ACLS course or a provider's reading of a 12-lead ECG.",
+ "questions": [
+  {
+   "id": "r-31",
+   "question": "What does this strip show?",
+   "options": [
+    "Sinus rhythm with one premature atrial beat",
+    "Sinus rhythm with one premature ventricular beat",
+    "Ventricular fibrillation",
+    "A ventricular paced rhythm"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The fourth beat comes early, is wide and tall, and has no P wave. The rest is normal sinus rhythm.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-31.svg"
+  },
+  {
+   "id": "r-19",
+   "question": "What rhythm is this?",
+   "options": [
+    "Atrial flutter",
+    "Atrial fibrillation",
+    "Sinus arrhythmia",
+    "Second-degree heart block, type I"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The beats come at uneven distances with no pattern, and there is a wavy baseline where the P waves should be.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-19.svg"
+  },
+  {
+   "id": "r-01",
+   "question": "About what is the ventricular rate on this 6-second strip?",
+   "options": [
+    "60 a minute",
+    "80 a minute",
+    "100 a minute",
+    "120 a minute"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Count the QRS complexes on the 6 seconds and multiply by 10. There are 8, so the rate is about 80.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-01.svg"
+  },
+  {
+   "id": "r-45",
+   "question": "What does this strip show?",
+   "options": [
+    "Third-degree heart block",
+    "Normal sinus rhythm",
+    "First-degree heart block",
+    "Second-degree heart block, type I"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Every P wave is followed by a QRS complex, always at the same distance, but that distance is longer than 0.20 seconds.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-45.svg"
+  },
+  {
+   "id": "r-11",
+   "question": "What rhythm is this?",
+   "options": [
+    "Normal sinus rhythm",
+    "Junctional rhythm",
+    "First-degree heart block",
+    "Sinus bradycardia"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The rate is between 60 and 100, the beats are even, and each QRS complex has one upright P wave before it with a normal PR interval.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-11.svg"
+  },
+  {
+   "id": "r-55",
+   "question": "The monitor shows this strip, but the patient does not respond and has no pulse. What is this?",
+   "options": [
+    "Pulseless electrical activity: start CPR",
+    "Normal sinus rhythm: check again in 5 minutes",
+    "Asystole: give one shock",
+    "Ventricular fibrillation: give one shock"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The strip looks normal, but the heart is not pumping. Treat the patient and not the monitor: CPR and epinephrine, and no shock.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-55.svg"
+  },
+  {
+   "id": "r-32",
+   "question": "What rhythm is this?",
+   "options": [
+    "Atrial flutter",
+    "Ventricular tachycardia",
+    "Supraventricular tachycardia",
+    "Ventricular fibrillation"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The complexes are wide, fast and all alike, with no P or T waves. Check for a pulse and call for help.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-32.svg"
+  },
+  {
+   "id": "r-20",
+   "question": "What rhythm is this?",
+   "options": [
+    "Sinus rhythm with premature atrial beats",
+    "Atrial flutter",
+    "Third-degree heart block",
+    "Atrial fibrillation"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Sawtooth waves run between the QRS complexes, four for each one.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-20.svg"
+  },
+  {
+   "id": "r-02",
+   "question": "What is the PR interval on this strip?",
+   "options": [
+    "0.12 seconds",
+    "0.16 seconds",
+    "0.20 seconds",
+    "0.28 seconds"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Measure from the start of the P wave to the start of the QRS complex. That is 7 small boxes of 0.04 seconds, which is 0.28 seconds and longer than normal.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-02.svg"
+  },
+  {
+   "id": "r-46",
+   "question": "What rhythm is this?",
+   "options": [
+    "Second-degree heart block, type II",
+    "Third-degree heart block",
+    "Sinus arrhythmia",
+    "Second-degree heart block, type I (Wenckebach)"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The PR interval gets longer with each beat until one P wave has no QRS complex after it. Then the pattern starts again.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-46.svg"
+  },
+  {
+   "id": "r-33",
+   "question": "What rhythm is this?",
+   "options": [
+    "Ventricular fibrillation",
+    "Atrial fibrillation",
+    "Asystole",
+    "Torsades de pointes"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The line shakes with no pattern and there is no QRS complex to find. The heart pumps nothing: start CPR and get the defibrillator.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-33.svg"
+  },
+  {
+   "id": "r-12",
+   "question": "What rhythm is this?",
+   "options": [
+    "Second-degree heart block, type II",
+    "Sinus bradycardia",
+    "Third-degree heart block",
+    "Junctional rhythm"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Each QRS complex has its own P wave at the same distance, so the beats start in the SA node. Only the rate is off: it is under 60.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-12.svg"
+  },
+  {
+   "id": "r-21",
+   "question": "What rhythm is this?",
+   "options": [
+    "Supraventricular tachycardia",
+    "Ventricular tachycardia",
+    "Atrial fibrillation",
+    "Sinus tachycardia"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The rate is about 190, the beats are even and narrow, and no P waves can be made out.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-21.svg"
+  },
+  {
+   "id": "r-03",
+   "question": "How much time does one large box on ECG paper stand for?",
+   "options": [
+    "0.04 seconds",
+    "0.10 seconds",
+    "0.20 seconds",
+    "1 second"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Thirty large boxes make 6 seconds, so one large box is 0.20 seconds. It holds five small boxes of 0.04 seconds each.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-34",
+   "question": "What is this pattern called?",
+   "options": [
+    "A couplet",
+    "Trigeminy",
+    "Second-degree heart block",
+    "Bigeminy"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Every second beat is a premature ventricular beat.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-34.svg"
+  },
+  {
+   "id": "r-47",
+   "question": "What rhythm is this?",
+   "options": [
+    "Sinus bradycardia",
+    "Second-degree heart block, type II",
+    "Second-degree heart block, type I",
+    "Third-degree heart block"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The P waves march along at one rate and the QRS complexes at a slower one, with no link between them.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-47.svg"
+  },
+  {
+   "id": "r-56",
+   "question": "A rhythm you have not seen before in this patient comes up on the monitor. What do you do first?",
+   "options": [
+    "Silence the alarm and watch for 10 minutes",
+    "Print a strip for the chart",
+    "Assess the patient for signs of low cardiac output",
+    "Page the provider before going in"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Blood pressure, pulse, skin, breathing and alertness tell you how urgent it is.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-22",
+   "question": "What does this strip show?",
+   "options": [
+    "Sinus rhythm with premature atrial beats",
+    "Atrial fibrillation",
+    "Sinus rhythm with premature ventricular beats",
+    "Second-degree heart block, type I"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The third and the seventh beat come early. Each has an early P wave that touches the T wave before it, and a narrow QRS complex like the others.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-22.svg"
+  },
+  {
+   "id": "r-13",
+   "question": "What rhythm is this?",
+   "options": [
+    "Ventricular tachycardia",
+    "Atrial flutter",
+    "Sinus tachycardia",
+    "Supraventricular tachycardia"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The rate is above 100 and a P wave still stands before each narrow QRS complex.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-13.svg"
+  },
+  {
+   "id": "r-35",
+   "question": "What rhythm is this?",
+   "options": [
+    "Ventricular fibrillation",
+    "Torsades de pointes",
+    "Sinus tachycardia",
+    "Atrial flutter"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The wide complexes swell and shrink and their peaks turn around the line. It can become ventricular fibrillation within seconds.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-35.svg"
+  },
+  {
+   "id": "r-04",
+   "question": "How long is each QRS complex on this strip?",
+   "options": [
+    "0.04 seconds",
+    "0.08 seconds",
+    "0.10 seconds",
+    "0.16 seconds"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Each complex covers 4 small boxes, which is 0.16 seconds. Anything longer than 0.12 seconds is a wide QRS.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-04.svg"
+  },
+  {
+   "id": "r-48",
+   "question": "What does this strip show?",
+   "options": [
+    "A ventricular paced rhythm",
+    "An atrial paced rhythm",
+    "Third-degree heart block",
+    "Ventricular tachycardia"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A thin, straight pacer spike stands right before each wide QRS complex.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-48.svg"
+  },
+  {
+   "id": "r-23",
+   "question": "What rhythm is this?",
+   "options": [
+    "Junctional rhythm",
+    "Atrial fibrillation",
+    "Sinus bradycardia",
+    "Idioventricular rhythm"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The beats are even and narrow at 50 a minute with no P waves. The AV node has taken over, and it fires 40 to 60 times a minute.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG",
+    "Life in the Fast Lane, ECG Library, Junctional Escape Rhythm"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-23.svg"
+  },
+  {
+   "id": "r-36",
+   "question": "The patient has no pulse and all the leads are on. What is this?",
+   "options": [
+    "Pulseless electrical activity",
+    "Third-degree heart block",
+    "Asystole",
+    "Fine ventricular fibrillation"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The line is flat: there is no electrical activity at all. It is treated with CPR and epinephrine, and a shock does not help.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-36.svg"
+  },
+  {
+   "id": "r-57",
+   "question": "The monitor suddenly shows a flat line, but the patient is talking to you. What is the most likely problem?",
+   "options": [
+    "A lead has come loose",
+    "The patient is in fine ventricular fibrillation",
+    "The pacemaker has failed",
+    "The patient is in asystole"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Someone in asystole is unconscious and has no pulse. A patient who talks has a beating heart, so check the leads and the cable.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-14",
+   "question": "A patient has a temperature of 102.4°F and a heart rate of 124 in sinus tachycardia. What is the treatment aimed at?",
+   "options": [
+    "Nothing, since the rhythm is normal",
+    "The rate itself, with atropine",
+    "The rhythm itself, with a synchronized shock",
+    "The cause, here the fever"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Sinus tachycardia is usually the heart's answer to something else, such as fever, blood loss or low oxygen. Find and treat that.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-05",
+   "question": "This rhythm is irregular. About what is the ventricular rate?",
+   "options": [
+    "90 a minute",
+    "120 a minute",
+    "150 a minute",
+    "180 a minute"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Counting the QRS complexes over 6 seconds also works when the beats are uneven. There are 15, so the rate is about 150.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-05.svg"
+  },
+  {
+   "id": "r-49",
+   "question": "What rhythm is this?",
+   "options": [
+    "Second-degree heart block, type II",
+    "First-degree heart block",
+    "Second-degree heart block, type I",
+    "Third-degree heart block"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Some P waves have no QRS complex after them, and the PR interval of the beats that do get through never changes.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-49.svg"
+  },
+  {
+   "id": "r-24",
+   "question": "Why do many patients with atrial fibrillation take a blood thinner?",
+   "options": [
+    "The drug keeps the blood pressure from falling",
+    "The drug turns the rhythm back to normal",
+    "Blood pools in the atria and can clot, which can cause a stroke",
+    "The drug slows the ventricles to under 100 a minute"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The atria quiver and do not empty. A clot that forms there can travel to the brain.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-37",
+   "question": "Which of these is treated with defibrillation?",
+   "options": [
+    "Pulseless electrical activity",
+    "Sinus bradycardia",
+    "Asystole",
+    "Ventricular fibrillation"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A shock can stop the quivering so that the heart's own rhythm can return. Asystole and pulseless electrical activity are not shockable.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-38",
+   "question": "What is this pattern called?",
+   "options": [
+    "A couplet",
+    "Bigeminy",
+    "Trigeminy",
+    "Ventricular tachycardia"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Every third beat is a premature ventricular beat, after two normal ones.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-38.svg"
+  },
+  {
+   "id": "r-25",
+   "question": "What rhythm is this?",
+   "options": [
+    "Atrial fibrillation with a fast ventricular rate",
+    "Sinus tachycardia",
+    "Ventricular tachycardia",
+    "Supraventricular tachycardia"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "It is fast, but no two distances between the beats are the same and there are no P waves. The other three are even or nearly so.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-25.svg"
+  },
+  {
+   "id": "r-06",
+   "question": "About what is the ventricular rate on this 6-second strip?",
+   "options": [
+    "90 a minute",
+    "110 a minute",
+    "130 a minute",
+    "160 a minute"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "There are 13 QRS complexes in 6 seconds. Multiply by 10 and the rate is about 130.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-06.svg"
+  },
+  {
+   "id": "r-50",
+   "question": "The patient has this strip and no symptoms. What does it usually need?",
+   "options": [
+    "A permanent pacemaker",
+    "CPR",
+    "No treatment",
+    "A synchronized shock"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "This is first-degree heart block: the PR interval is 0.32 seconds, but every beat gets through. Note it, compare it with earlier strips and check which drugs may slow the AV node.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-50.svg"
+  },
+  {
+   "id": "r-15",
+   "question": "The patient is 22, resting and well. What does this strip show?",
+   "options": [
+    "Atrial fibrillation",
+    "Sinus arrhythmia",
+    "Second-degree heart block, type I",
+    "Sinus rhythm with premature atrial beats"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Every beat has the same P wave and the same PR interval. Only the spacing changes, and it changes with the breath: faster breathing in, slower breathing out. In a young, healthy person that is normal.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-15.svg"
+  },
+  {
+   "id": "r-58",
+   "question": "The patient with this rhythm has no pulse. What comes next?",
+   "options": [
+    "Synchronized cardioversion",
+    "Atropine",
+    "A 12-lead ECG before anything else",
+    "CPR and defibrillation"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Ventricular tachycardia without a pulse is treated like ventricular fibrillation: compressions, and a shock that is not synchronized.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-58.svg"
+  },
+  {
+   "id": "r-39",
+   "question": "What are the two wide beats together called?",
+   "options": [
+    "A couplet",
+    "Torsades de pointes",
+    "Trigeminy",
+    "Bigeminy"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Two premature ventricular beats in a row are a couplet.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-39.svg"
+  },
+  {
+   "id": "r-26",
+   "question": "The beats are not evenly spaced. What rhythm is this?",
+   "options": [
+    "Atrial fibrillation",
+    "Sinus rhythm with premature atrial beats",
+    "Second-degree heart block, type II",
+    "Atrial flutter with variable conduction"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The sawtooth waves never change. Only the number that passes before the next beat does, which is what variable conduction means. In atrial fibrillation there would be no regular waves at all.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-26.svg"
+  },
+  {
+   "id": "r-07",
+   "question": "What is the PR interval on this strip?",
+   "options": [
+    "0.08 seconds",
+    "0.16 seconds",
+    "0.24 seconds",
+    "0.32 seconds"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "From the start of the P wave to the start of the QRS complex is 4 small boxes, which is 0.16 seconds. Normal is 0.12 to 0.20 seconds.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-07.svg"
+  },
+  {
+   "id": "r-51",
+   "question": "Why is second-degree heart block type II taken more seriously than type I?",
+   "options": [
+    "It is a kind of ventricular fibrillation",
+    "It always comes with chest pain",
+    "It causes strokes, which type I does not",
+    "It can turn into third-degree heart block and usually needs a pacemaker"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Type I often gives no symptoms and needs nothing. Type II is a sign of severe heart disease lower in the conduction system.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-40",
+   "question": "The two early beats do not look alike. What does that tell you?",
+   "options": [
+    "They start in the atria",
+    "The patient has a pacemaker",
+    "They start in different places in the ventricles",
+    "They start in the same place in the ventricles"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Beats from one place look the same. When the shape differs, more than one area is firing, which is less predictable and more dangerous.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-40.svg"
+  },
+  {
+   "id": "r-16",
+   "question": "A marathon runner at rest shows this strip and feels well. What does it mean?",
+   "options": [
+    "Sinus bradycardia, which can be normal in an athlete",
+    "Sinus bradycardia, which always needs atropine",
+    "Third-degree heart block, because the rate is under 60",
+    "Junctional rhythm, because the rate is under 60"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A trained heart can beat this slowly without harm. Treatment is for patients whose slow rate gives them symptoms.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-16.svg"
+  },
+  {
+   "id": "r-27",
+   "question": "The patient is awake and stable in this rhythm. What is tried first?",
+   "options": [
+    "Chest compressions",
+    "A permanent pacemaker",
+    "Defibrillation",
+    "A vagal maneuver, such as bearing down, then medication"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "This is supraventricular tachycardia. A stable patient bears down (a Valsalva maneuver) and gets medication before any shock is considered.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-27.svg"
+  },
+  {
+   "id": "r-08",
+   "question": "The ventricles beat 75 times a minute here. What is the atrial rate?",
+   "options": [
+    "About 75 a minute",
+    "About 150 a minute",
+    "About 220 a minute",
+    "About 300 a minute"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "One sawtooth wave falls in each large box. Five large boxes make a second, so the atria fire 5 times a second, or 300 times a minute.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-08.svg"
+  },
+  {
+   "id": "r-41",
+   "question": "The patient has this rhythm and still has a pulse. Which kind of shock may be given?",
+   "options": [
+    "None, because this rhythm is never shocked",
+    "Synchronized cardioversion",
+    "None, because only drugs work while there is a pulse",
+    "Defibrillation without synchronizing"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "With a pulse, the shock is timed to the QRS complex. Without a pulse, the patient is defibrillated.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-41.svg"
+  },
+  {
+   "id": "r-52",
+   "question": "What does this strip show?",
+   "options": [
+    "Sinus rhythm with a bundle branch block",
+    "First-degree heart block",
+    "Ventricular tachycardia",
+    "A ventricular paced rhythm"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Each QRS complex is wide, but a P wave stands before it at a normal distance, so the beats start in the SA node and cross the ventricles slowly.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-52.svg"
+  },
+  {
+   "id": "r-59",
+   "question": "In cardiac arrest, which two rhythms are nonshockable?",
+   "options": [
+    "Asystole and pulseless electrical activity",
+    "Supraventricular tachycardia and torsades de pointes",
+    "Ventricular fibrillation and pulseless ventricular tachycardia",
+    "Atrial fibrillation and atrial flutter"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "In asystole there is nothing to reset, and in pulseless electrical activity the electricity is not the problem. Both get CPR, epinephrine and a search for the cause.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-28",
+   "question": "What shows that these beats start near the AV node and not in the SA node?",
+   "options": [
+    "Sawtooth waves run between the beats",
+    "The QRS complexes are wide",
+    "The P waves point down and stand close to the QRS complex",
+    "The PR interval is longer than 0.20 seconds"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The signal starts low and runs backward through the atria, so in lead II the P wave points down. It comes just before the QRS complex, or hides in it.",
+   "sources": [
+    "Life in the Fast Lane, ECG Library, Accelerated Junctional Rhythm"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-28.svg"
+  },
+  {
+   "id": "r-17",
+   "question": "What tells you this is sinus tachycardia and not supraventricular tachycardia?",
+   "options": [
+    "The beats are evenly spaced",
+    "The QRS complexes are narrow",
+    "A P wave can be seen before every QRS complex",
+    "The rate is above 100"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Both rhythms are fast, even and narrow. In supraventricular tachycardia the P waves usually cannot be made out; here each one is clear.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-17.svg"
+  },
+  {
+   "id": "r-42",
+   "question": "The patient has no pulse. What rhythm is this?",
+   "options": [
+    "Idioventricular rhythm",
+    "Asystole",
+    "Atrial fibrillation",
+    "Fine ventricular fibrillation"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The waves are low but the line still shakes. That makes it ventricular fibrillation, which can be shocked, and not a flat line, which cannot.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-42.svg"
+  },
+  {
+   "id": "r-09",
+   "question": "What makes a rhythm irregularly irregular?",
+   "options": [
+    "The distance between R waves changes in a pattern that repeats",
+    "The distance between R waves is equal except for one early beat",
+    "The distance between R waves keeps changing and no pattern repeats",
+    "The distance between R waves is equal but the rate is above 100"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "In an irregularly irregular rhythm no two R to R distances match and nothing repeats. Atrial fibrillation is the usual example.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-53",
+   "question": "Where does the pacemaker fire on this strip?",
+   "options": [
+    "Only in the atrium",
+    "Nowhere: these are the heart's own beats",
+    "Only in the ventricle",
+    "In both the atrium and the ventricle"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "There is one spike before each P wave and a second one before each QRS complex.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-53.svg"
+  },
+  {
+   "id": "r-29",
+   "question": "What sets atrial fibrillation apart from atrial flutter on a strip?",
+   "options": [
+    "A rate above 100, where flutter is always slower",
+    "No clear P waves, where flutter has regular sawtooth waves",
+    "Upright P waves, where flutter has upside-down ones",
+    "Wide QRS complexes, where flutter has narrow ones"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "In fibrillation the atria only quiver. In flutter they beat fast and evenly, which draws the sawtooth.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-43",
+   "question": "What rhythm is this?",
+   "options": [
+    "Junctional rhythm",
+    "Idioventricular rhythm",
+    "First-degree heart block",
+    "Sinus bradycardia"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "There are no P waves, the complexes are wide and the rate is about 30. The higher pacemakers have failed and the ventricles keep the beat.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-43.svg"
+  },
+  {
+   "id": "r-60",
+   "question": "A patient has been in atrial fibrillation for four days and is planned for cardioversion. Why is a transesophageal echocardiogram (TEE) done first?",
+   "options": [
+    "To check that the valves are not leaking",
+    "To look for blood clots in the heart",
+    "To measure the QT interval",
+    "To find the best place for the pads"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "After more than 48 hours a clot may have formed in the atria. Bringing back a normal rhythm could send it to the brain.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-18",
+   "question": "This is sinus rhythm at 80. What else stands out?",
+   "options": [
+    "The T waves are upside down",
+    "The PR interval is long",
+    "The QRS complex is wide",
+    "The ST segment is raised"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "After each QRS complex the line stays almost 3 small boxes above the baseline. A rise of 1 mm or more is abnormal and can mean a heart attack, so it is reported at once.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-18.svg"
+  },
+  {
+   "id": "r-10",
+   "question": "Which PR interval is normal?",
+   "options": [
+    "0.04 to 0.10 seconds",
+    "0.12 to 0.20 seconds",
+    "0.22 to 0.30 seconds",
+    "0.36 to 0.44 seconds"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A normal PR interval is 3 to 5 small boxes. A longer one means the signal is slow to pass from the SA node to the AV node.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-54",
+   "question": "Where does the pacemaker fire on this strip?",
+   "options": [
+    "Only in the atrium",
+    "Nowhere: these are the heart's own beats",
+    "Only in the ventricle",
+    "In both the atrium and the ventricle"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The spike stands before the P wave. The signal then takes the normal way down, so the QRS complex is narrow.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ],
+   "picture": "https://nursingjobs.now/dysrhythmia-practice-test/strip-r-54.svg"
+  },
+  {
+   "id": "r-30",
+   "question": "A patient with new atrial fibrillation suddenly has slurred speech and one side of the face droops. What should the nurse do?",
+   "options": [
+    "Take a new strip in an hour and compare the two",
+    "Give the next dose of the blood thinner early",
+    "Call a stroke alert or the rapid response team at once",
+    "Ask the patient to bear down, then check the pulse"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Slurred speech and a drooping face are signs of a stroke, the main danger of this rhythm. Every minute counts.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  },
+  {
+   "id": "r-44",
+   "question": "Torsades de pointes is linked to which interval being too long?",
+   "options": [
+    "The PR interval",
+    "The QT interval",
+    "The QRS interval",
+    "The P to P interval"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A beat that falls in a long QT interval can set it off. Know which of your patient's drugs lengthen it.",
+   "sources": [
+    "Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG"
+   ]
+  }
+ ]
+}

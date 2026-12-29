@@ -1,0 +1,865 @@
+{
+ "title": "PALS practice test: 50 questions with answers",
+ "source": "https://nursingjobs.now/pals-practice-test",
+ "license": "CC BY 4.0",
+ "notes": "These questions are for practice. They are not the exam or the self-assessment of any course, they give no card, and the American Heart Association has no part in them. With a patient, follow your facility's protocol and the provider's orders.",
+ "questions": [
+  {
+   "id": "pl-01",
+   "question": "A child breathes fast, takes a long time to breathe out, and wheezes. What kind of breathing problem is this?",
+   "options": [
+    "Upper airway obstruction, as in croup",
+    "Lung tissue disease, as in pneumonia",
+    "Disordered control of breathing, as after a seizure",
+    "Lower airway obstruction, as in asthma"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Narrow lower airways let air in more easily than out. That is why breathing out takes long and you hear a wheeze.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-02",
+   "question": "A 2-year-old has a barking cough, and you hear stridor when she breathes in, also at rest. What kind of breathing problem is this?",
+   "options": [
+    "Lung tissue disease, as in pneumonia",
+    "Disordered control of breathing, as after a seizure",
+    "Lower airway obstruction, as in asthma",
+    "Upper airway obstruction, as in croup"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Stridor on breathing in comes from a narrow place above the chest. At rest it means that the obstruction is serious.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-03",
+   "question": "An infant breathes fast and grunts. You hear crackles, and his oxygen saturation stays low on 100% oxygen. What kind of breathing problem is this?",
+   "options": [
+    "Lung tissue disease, as in pneumonia",
+    "Disordered control of breathing, as after a seizure",
+    "Lower airway obstruction, as in asthma",
+    "Upper airway obstruction, as in croup"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Fluid or collapse in the air sacs keeps the oxygen out of the blood. The grunt is the infant's way to hold them open.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-04",
+   "question": "After a seizure, an infant takes slow, shallow breaths and does not wake up. What do you do first?",
+   "options": [
+    "Give oxygen by nasal cannula and watch",
+    "Give nebulized albuterol",
+    "Start chest compressions",
+    "Open the airway and give bag-mask breaths with 100% oxygen"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Oxygen alone does not help an infant who hardly breathes. The breaths have to be given.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-05",
+   "question": "A child has a severe asthma attack and gets oxygen. Which drugs come first?",
+   "options": [
+    "Nebulized albuterol and ipratropium, and a corticosteroid",
+    "Magnesium sulfate alone",
+    "Adenosine and a fluid bolus",
+    "Nebulized epinephrine and an antibiotic"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Albuterol and ipratropium open the airways, and the corticosteroid brings the swelling down. Magnesium sulfate comes later, when these do not help enough.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-06",
+   "question": "A child with croup has stridor at rest and is tired. Which nebulized drug do you prepare?",
+   "options": [
+    "Tobramycin",
+    "Albuterol",
+    "Ipratropium",
+    "Epinephrine"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Epinephrine shrinks the swollen lining of the upper airway. Dexamethasone goes with it, because the effect of the epinephrine wears off.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-07",
+   "question": "A 5-year-old with an asthma attack is alert and wants to sit up and lean forward. What do you do?",
+   "options": [
+    "Let him sit the way he wants",
+    "Lay him flat on his back",
+    "Put him on his left side",
+    "Hold him still so that the mask stays on"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Children find the position in which they breathe best. Lying flat makes the work harder.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-08",
+   "question": "Which of these can make a child's breathing too slow and shallow, although nothing blocks the airway?",
+   "options": [
+    "An asthma attack",
+    "A swallowed coin in the windpipe",
+    "Croup",
+    "A drug overdose"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The brain no longer gives the signal to breathe. A seizure and pressure on the brain can do the same.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-09",
+   "question": "A child on a ventilator suddenly gets worse. What does DOPE tell you to check?",
+   "options": [
+    "Displacement, obstruction, pneumothorax, equipment",
+    "Drugs, output, pressure, epinephrine",
+    "Dose, oxygen, pulse, electrolytes",
+    "Dehydration, overdose, pain, exposure"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Is the tube still in the right place, is it blocked, has a lung collapsed, does the ventilator work? One of the four is often the cause.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-10",
+   "question": "Which bedside blood test does every critically ill child get as soon as possible?",
+   "options": [
+    "Hemoglobin",
+    "Potassium",
+    "Lactate",
+    "Glucose"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Sick infants and children use up their sugar quickly, and a low glucose is easy to treat.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-11",
+   "question": "A child has a fast heart rate, cool mottled skin and weak pulses. His blood pressure is still normal. What do you call this?",
+   "options": [
+    "Neurogenic shock",
+    "Compensated shock",
+    "No shock",
+    "Hypotensive shock"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The body still holds the pressure up with a fast heart and narrow vessels. In children the blood pressure falls late.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-12",
+   "question": "A child is in shock after losing blood in a fall. How large is one fluid bolus?",
+   "options": [
+    "2 mL/kg over 1 hour",
+    "5 mL/kg over 1 hour",
+    "20 mL/kg, given rapidly",
+    "60 mL/kg, given rapidly"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "It is an isotonic crystalloid, such as normal saline. Check the child during the bolus and after it, and repeat it if the shock goes on.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-13",
+   "question": "A child with blood loss is still in shock after 3 boluses of 20 mL/kg of saline. What do you consider now?",
+   "options": [
+    "Packed red blood cells, 10 mL/kg",
+    "5% dextrose in water, 20 mL/kg",
+    "Adenosine, 0.1 mg/kg",
+    "No more fluid of any kind"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Saline does not carry oxygen. Get a surgeon early, because the bleeding has to be stopped.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-14",
+   "question": "A teenager is in septic shock. How large is one fluid bolus under the 2025 course?",
+   "options": [
+    "1 to 2 mL/kg",
+    "3 to 5 mL/kg",
+    "10 to 20 mL/kg",
+    "40 to 60 mL/kg"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "You look for signs of heart failure during every bolus, and then decide on the next one.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-15",
+   "question": "How soon after you recognize septic shock does the child get antibiotics?",
+   "options": [
+    "Within 1 hour",
+    "Within 4 hours",
+    "Within 8 hours",
+    "After the culture result"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Draw the blood culture first if you can, but do not wait for it.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-16",
+   "question": "A child in septic shock got 3 fluid boluses and still has weak pulses. What comes next?",
+   "options": [
+    "A dose of atropine",
+    "Synchronized cardioversion",
+    "Furosemide",
+    "An epinephrine or norepinephrine drip"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "These drugs raise the blood pressure and help the heart. Start them within the first hour, if fluid is not enough.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-17",
+   "question": "An infant in shock has labored breathing, fine crackles and a large liver. Which kind of shock is most likely?",
+   "options": [
+    "Cardiogenic",
+    "Septic",
+    "Anaphylactic",
+    "Hypovolemic"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The heart cannot move the blood on, so it backs up into the lungs and the liver.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-18",
+   "question": "An infant with a weak heart muscle is in shock. Which fluid bolus is right?",
+   "options": [
+    "60 mL/kg over 1 hour",
+    "5 to 10 mL/kg over 10 to 20 minutes",
+    "20 mL/kg as fast as you can",
+    "40 mL/kg over 20 minutes"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A large, fast bolus is more than this heart can pump. The infant also needs drugs that help the heart.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-19",
+   "question": "During a fluid bolus, a child starts to have crackles and her liver gets larger. What do you do?",
+   "options": [
+    "Give the bolus faster",
+    "Finish it, and then listen again",
+    "Change to 5% dextrose",
+    "Stop the bolus"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "These are signs of heart failure. More fluid makes them worse.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-20",
+   "question": "A child on a ventilator has a sudden fall in blood pressure, full neck veins and no breath sounds on the right. What does the team do first?",
+   "options": [
+    "A fluid bolus of 20 mL/kg",
+    "A larger breathing tube",
+    "A chest x-ray",
+    "Needle decompression on the right"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "This is a tension pneumothorax. The child can go into arrest while you wait for the picture, so the x-ray comes after.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-21",
+   "question": "Two of you do CPR on a 6-year-old without an advanced airway. How many compressions and breaths do you give?",
+   "options": [
+    "5 compressions, then 1 breath",
+    "15 compressions, then 2 breaths",
+    "30 compressions, then 2 breaths",
+    "50 compressions, then 2 breaths"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "With two rescuers, children get breaths more often than adults. Alone it is 30 to 2.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "pl-22",
+   "question": "A child has no pulse, and the monitor shows this. How strong is the first shock?",
+   "options": [
+    "0.5 J/kg",
+    "1 J/kg",
+    "2 J/kg",
+    "6 J/kg"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "This is ventricular fibrillation. Start compressions again right after the shock.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ],
+   "picture": "https://nursingjobs.now/pals-practice-test/strip-pl-22.svg"
+  },
+  {
+   "id": "pl-23",
+   "question": "A child is still in ventricular fibrillation after a shock of 2 J/kg and 2 minutes of CPR. How strong is the second shock?",
+   "options": [
+    "1 J/kg",
+    "2 J/kg",
+    "4 J/kg",
+    "20 J/kg"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The second shock is twice as strong as the first one.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-24",
+   "question": "A child in cardiac arrest needs a fifth shock. What is the highest dose?",
+   "options": [
+    "2 J/kg",
+    "3 J/kg",
+    "10 J/kg or the adult dose",
+    "30 J/kg"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "From the third shock on, the dose is 4 J/kg or more, up to this limit.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-25",
+   "question": "An infant has no pulse, and the monitor shows this. CPR is going on, and she has an IV. What do you give?",
+   "options": [
+    "Epinephrine 0.01 mg/kg",
+    "Epinephrine 0.1 mg/kg",
+    "Atropine 0.02 mg/kg",
+    "Amiodarone 5 mg/kg"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "This is asystole, and a shock does not help it. The dose of 0.1 mg/kg is ten times too high for an IV.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ],
+   "picture": "https://nursingjobs.now/pals-practice-test/strip-pl-25.svg"
+  },
+  {
+   "id": "pl-26",
+   "question": "A child of 20 kg is in cardiac arrest. You have epinephrine 0.1 mg/mL. How much is one IV dose?",
+   "options": [
+    "0.2 mL",
+    "1 mL",
+    "2 mL",
+    "20 mL"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "0.01 mg/kg x 20 kg = 0.2 mg. 0.2 mg / 0.1 mg per mL = 2 mL. A quick check: 0.1 mL for each kilogram.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-27",
+   "question": "What is the highest single IV dose of epinephrine for a child in cardiac arrest?",
+   "options": [
+    "0.1 mg",
+    "0.5 mg",
+    "1 mg",
+    "5 mg"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "That is the adult dose. A child reaches it at 100 kg.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-28",
+   "question": "How often do you repeat epinephrine while a child is in cardiac arrest?",
+   "options": [
+    "Every minute",
+    "Every 3 to 5 minutes",
+    "Every 10 minutes",
+    "Never, one dose is enough"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "That is about every second time you check the rhythm.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-29",
+   "question": "A child in cardiac arrest has a rhythm that a shock cannot help. When does she get the first epinephrine?",
+   "options": [
+    "After the breathing tube is in",
+    "As early as possible",
+    "After the second pulse check",
+    "After 10 minutes of CPR"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Without a shock to give, epinephrine and CPR are the treatment, and each minute counts.",
+   "sources": [
+    "Heart and Stroke Foundation of Canada and American Heart Association, PALS provider manual changes, 2025"
+   ]
+  },
+  {
+   "id": "pl-30",
+   "question": "A child does not respond, does not breathe and has no pulse. The monitor shows this. What do you do?",
+   "options": [
+    "Nothing yet, because the rhythm is normal",
+    "CPR and epinephrine",
+    "A shock of 2 J/kg",
+    "Synchronized cardioversion"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "This is pulseless electrical activity (PEA). The heart has an electrical rhythm but does not pump.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ],
+   "picture": "https://nursingjobs.now/pals-practice-test/strip-pl-30.svg"
+  },
+  {
+   "id": "pl-31",
+   "question": "During CPR a child's glucose comes back as 18 mg/dL. What do you give?",
+   "options": [
+    "IV potassium",
+    "Insulin",
+    "IV dextrose",
+    "Sugar under the tongue"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A very low glucose is one of the causes of an arrest that you can take away.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-32",
+   "question": "A child is still in ventricular fibrillation at the third rhythm check, after shocks and epinephrine. Which drug can you add?",
+   "options": [
+    "Albuterol or ipratropium",
+    "Naloxone or dextrose",
+    "Adenosine or atropine",
+    "Amiodarone or lidocaine"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The 2025 course finds the two equally good. You give one of them during compressions.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-33",
+   "question": "Which child in cardiac arrest should not get amiodarone?",
+   "options": [
+    "One with long QT syndrome",
+    "One with diabetes",
+    "One with asthma",
+    "One with a fever"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Amiodarone makes the QT interval longer still. Lidocaine is the other choice.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-34",
+   "question": "How often do you change the person who does compressions and check the rhythm?",
+   "options": [
+    "Every 30 seconds",
+    "Every 2 minutes",
+    "Every 5 minutes",
+    "Every 10 minutes"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "People tire before they notice it. Keep the pause under 10 seconds.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-35",
+   "question": "An infant had trouble breathing for two days and is now in asystole. Which cause do you think of first?",
+   "options": [
+    "Too much potassium",
+    "A blood clot in the lung",
+    "Lack of oxygen",
+    "A heart attack"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "In children the breathing usually fails before the heart does. So give good breaths with 100% oxygen.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-36",
+   "question": "A child breathes 6 times a minute after a seizure. He has a pulse, and the monitor shows this. What do you do first?",
+   "options": [
+    "Prepare to pace the heart",
+    "Give epinephrine",
+    "Give atropine",
+    "Open the airway and give breaths with 100% oxygen"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The heart is slow because it lacks oxygen. With good breaths the rate often comes up within a minute.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ],
+   "picture": "https://nursingjobs.now/pals-practice-test/strip-pl-36.svg"
+  },
+  {
+   "id": "pl-37",
+   "question": "What is the most common cause of a slow heart rate with poor blood flow in a child?",
+   "options": [
+    "Lack of oxygen",
+    "A heart block",
+    "Too much sodium",
+    "A fever"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "So the first question is always whether the child breathes well enough.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-38",
+   "question": "A child gets good breaths with oxygen, but her heart rate stays at 45 with weak pulses and pale skin. What do you do?",
+   "options": [
+    "Wait 5 more minutes",
+    "Start chest compressions",
+    "Give a shock of 2 J/kg",
+    "Give adenosine"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Under 60 with poor blood flow, the heart moves too little blood. Do not wait until the pulse is gone.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-39",
+   "question": "A teenager is drowsy, with low blood pressure and a weak pulse. The monitor shows this. Which treatment works best?",
+   "options": [
+    "A fluid bolus of 20 mL/kg",
+    "A shock without synchronization",
+    "Synchronized cardioversion",
+    "Atropine"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "This is supraventricular tachycardia (SVT) with poor blood flow. Adenosine may go first only when an IV is ready and it is quicker.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ],
+   "picture": "https://nursingjobs.now/pals-practice-test/strip-pl-39.svg"
+  },
+  {
+   "id": "pl-40",
+   "question": "How strong is the first synchronized shock for a child with a fast rhythm and a pulse?",
+   "options": [
+    "0.5 to 1 J/kg",
+    "2 to 4 J/kg",
+    "5 to 6 J/kg",
+    "10 J/kg"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "It is less than for a child without a pulse, where you start with 2 J/kg.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-41",
+   "question": "The first synchronized shock changed nothing. How strong is the next one?",
+   "options": [
+    "0.5 J/kg",
+    "2 J/kg",
+    "6 J/kg",
+    "10 J/kg"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Press the sync button again before you shock, because many devices switch it off after each shock.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-42",
+   "question": "A child with SVT and a pulse has a good IV. What is the first dose of adenosine?",
+   "options": [
+    "0.01 mg/kg, up to 1 mg",
+    "0.1 mg/kg, up to 6 mg",
+    "1 mg/kg, up to 60 mg",
+    "5 mg/kg, up to 300 mg"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The highest first dose is the same as the first dose for an adult.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-43",
+   "question": "The first dose of adenosine did not help. What is the second dose?",
+   "options": [
+    "0.02 mg/kg, up to 1 mg",
+    "0.1 mg/kg, up to 3 mg",
+    "0.2 mg/kg, up to 12 mg",
+    "2 mg/kg, up to 100 mg"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The second dose is twice the first one, and so is its limit.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-44",
+   "question": "How do you give adenosine?",
+   "options": [
+    "As a drip over 1 hour",
+    "Into a muscle",
+    "Slowly over 5 minutes",
+    "As a rapid push with a rapid saline flush"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Adenosine is gone from the blood within seconds. An IV close to the heart, such as at the elbow, works best.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-45",
+   "question": "An infant is awake, with good pulses and a normal blood pressure. The monitor shows this. What do you do?",
+   "options": [
+    "Call a pediatric cardiologist",
+    "Give epinephrine",
+    "Start chest compressions",
+    "Give a shock of 2 J/kg"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "This is a wide-complex tachycardia, possibly from the ventricles. The infant is stable now, but this can change quickly.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ],
+   "picture": "https://nursingjobs.now/pals-practice-test/strip-pl-45.svg"
+  },
+  {
+   "id": "pl-46",
+   "question": "A child has a pulse, but he is confused and his blood pressure is low. The monitor shows this. What do you do?",
+   "options": [
+    "A shock without synchronization, 10 J/kg",
+    "Synchronized cardioversion, 0.5 to 1 J/kg",
+    "Atropine, 0.02 mg/kg",
+    "Oxygen, and a new check in 10 minutes"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A wide, fast rhythm with poor blood flow needs electricity at once. Do not lose time on a sedative.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ],
+   "picture": "https://nursingjobs.now/pals-practice-test/strip-pl-46.svg"
+  },
+  {
+   "id": "pl-47",
+   "question": "The pulse of a child is back after cardiac arrest. Which oxygen saturation do you aim for?",
+   "options": [
+    "80% to 85%",
+    "86% to 90%",
+    "94% to 99%",
+    "Always 100%"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Turn the oxygen down when the saturation is 100%. Too much oxygen can also do harm.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-48",
+   "question": "The pulse of a child is back after cardiac arrest. What do you do about her temperature?",
+   "options": [
+    "Nothing, until she is awake",
+    "Warm her to 38.5 °C (101.3 °F)",
+    "Measure it once a day",
+    "Prevent a fever, and treat one at once"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A fever makes the injury to the brain worse.",
+   "sources": [
+    "American Heart Association, PALS practice case scenarios, 2025"
+   ]
+  },
+  {
+   "id": "pl-49",
+   "question": "The pulse of a child is back. Which systolic and mean blood pressure do you aim for, under the 2025 guidelines?",
+   "options": [
+    "Above the 10th percentile for the age",
+    "Above the 95th percentile for the age",
+    "120/80 at every age",
+    "As low as possible"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Low blood pressure after an arrest leaves the brain and heart short of blood a second time.",
+   "sources": [
+    "Heart and Stroke Foundation of Canada and American Heart Association, PALS provider manual changes, 2025"
+   ]
+  },
+  {
+   "id": "pl-50",
+   "question": "A 5-year-old has an arterial line during CPR. What is the lowest diastolic pressure to aim for?",
+   "options": [
+    "10 mm Hg",
+    "30 mm Hg",
+    "60 mm Hg",
+    "90 mm Hg"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "For an infant it is 25 mm Hg or more. It shows that the compressions push enough blood to the heart.",
+   "sources": [
+    "Heart and Stroke Foundation of Canada and American Heart Association, PALS provider manual changes, 2025"
+   ]
+  }
+ ]
+}

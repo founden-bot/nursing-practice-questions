@@ -1,14 +1,19 @@
 # Nursing practice questions with answers
 
-826 free practice questions for nursing students, nurses and their instructors: 216 dosage calculation problems, 100 NCLEX-RN questions, 300 questions for the CNA written exam, and 210 for the tests a job or a license asks for: Heart rhythms (dysrhythmia), ACLS (2025 guidelines), NIH Stroke Scale and Texas nursing jurisprudence. Every answer is explained. Take them as a PDF or, for most tests, as a Word file, a quiz for Canvas or Moodle, or flashcards for Anki.
+1,121 free practice questions for nursing students, nurses and their instructors: 216 dosage calculation problems, 100 NCLEX-RN and 85 NCLEX-PN questions, 300 questions for the CNA written exam, and 420 for the tests a job or a license asks for: Heart rhythms (dysrhythmia), Medical-surgical nursing, Pharmacology, ACLS (2025 guidelines), PALS (2025 guidelines), BLS (2025 guidelines), NIH Stroke Scale and Texas nursing jurisprudence. Every answer is explained. Take them as a PDF or, for most tests, as a Word file, a quiz for Canvas or Moodle, or flashcards for Anki.
 
 Answer them on screen, free and without signing up:
 
 - [Dosage calculation practice questions](https://nursingjobs.now/dosage-calculation-practice?utm_source=github&utm_medium=question-bank)
 - [NCLEX-RN practice questions](https://nursingjobs.now/nclex-practice-questions?utm_source=github&utm_medium=question-bank)
+- [NCLEX-PN practice test: 85 questions with answers](https://nursingjobs.now/nclex-pn-practice-test?utm_source=github&utm_medium=question-bank)
 - [CNA practice test: 300 questions with answers](https://nursingjobs.now/cna-practice-test?utm_source=github&utm_medium=question-bank)
 - [Dysrhythmia practice test: 60 questions with rhythm strips and answers](https://nursingjobs.now/dysrhythmia-practice-test?utm_source=github&utm_medium=question-bank)
+- [Med-surg practice test: 60 questions with answers](https://nursingjobs.now/med-surg-practice-test?utm_source=github&utm_medium=question-bank)
+- [Nursing pharmacology practice test: 50 questions with answers](https://nursingjobs.now/nursing-pharmacology-practice-test?utm_source=github&utm_medium=question-bank)
 - [ACLS practice test: 50 questions with answers](https://nursingjobs.now/acls-practice-test?utm_source=github&utm_medium=question-bank)
+- [PALS practice test: 50 questions with answers](https://nursingjobs.now/pals-practice-test?utm_source=github&utm_medium=question-bank)
+- [BLS practice test: 50 questions with answers](https://nursingjobs.now/bls-practice-test?utm_source=github&utm_medium=question-bank)
 - [NIH Stroke Scale practice test: 50 questions with answers](https://nursingjobs.now/nih-stroke-scale-practice-test?utm_source=github&utm_medium=question-bank)
 - [Texas nursing jurisprudence practice test: 50 questions with answers](https://nursingjobs.now/texas-nursing-jurisprudence-practice-test?utm_source=github&utm_medium=question-bank)
 
@@ -50,6 +55,12 @@ The same questions as an [Anki deck](files/dosage-calculation/dosage-calculation
 
 The same questions as an [Anki deck](files/nclex-rn/nclex-rn-practice-questions.apkg).
 
+### NCLEX-PN (LPN and LVN)
+
+| Set | Questions | PDF | Word | Canvas | Moodle |
+|---|---|---|---|---|---|
+| [Practice test](https://nursingjobs.now/nclex-pn-practice-test?utm_source=github&utm_medium=question-bank) | 85 | [PDF](files/nclex-pn/nclex-pn-practice-test-with-answers.pdf) | [Word](files/nclex-pn/nclex-pn-practice-test-with-answers.docx) | [Canvas](files/nclex-pn/nclex-pn-practice-test-with-answers-canvas.zip) | [Moodle](files/nclex-pn/nclex-pn-practice-test-with-answers-moodle.txt) |
+
 ### CNA written exam
 
 | Set | Questions | PDF | Word | Canvas | Moodle |
@@ -71,6 +82,18 @@ The same questions as an [Anki deck](files/cna/cna-practice-test.apkg).
 
 Every rhythm with its strip on one sheet: [PDF](files/heart-rhythms/ekg-rhythm-cheat-sheet.pdf).
 
+### Medical-surgical nursing
+
+| Set | Questions | PDF | Word | Canvas | Moodle |
+|---|---|---|---|---|---|
+| [Practice test](https://nursingjobs.now/med-surg-practice-test?utm_source=github&utm_medium=question-bank) | 60 | [PDF](files/med-surg/med-surg-practice-test-with-answers.pdf) | [Word](files/med-surg/med-surg-practice-test-with-answers.docx) | [Canvas](files/med-surg/med-surg-practice-test-with-answers-canvas.zip) | [Moodle](files/med-surg/med-surg-practice-test-with-answers-moodle.txt) |
+
+### Pharmacology
+
+| Set | Questions | PDF | Word | Canvas | Moodle |
+|---|---|---|---|---|---|
+| [Practice test](https://nursingjobs.now/nursing-pharmacology-practice-test?utm_source=github&utm_medium=question-bank) | 50 | [PDF](files/pharmacology/nursing-pharmacology-practice-test-with-answers.pdf) | [Word](files/pharmacology/nursing-pharmacology-practice-test-with-answers.docx) | [Canvas](files/pharmacology/nursing-pharmacology-practice-test-with-answers-canvas.zip) | [Moodle](files/pharmacology/nursing-pharmacology-practice-test-with-answers-moodle.txt) |
+
 ### ACLS (2025 guidelines)
 
 | Set | Questions | PDF |
@@ -78,6 +101,22 @@ Every rhythm with its strip on one sheet: [PDF](files/heart-rhythms/ekg-rhythm-c
 | [Practice test](https://nursingjobs.now/acls-practice-test?utm_source=github&utm_medium=question-bank) | 50 | [PDF](files/acls/acls-practice-test-with-answers.pdf) |
 
 The drugs, doses and numbers on one page: [PDF](files/acls/acls-drugs-and-doses.pdf).
+
+### PALS (2025 guidelines)
+
+| Set | Questions | PDF |
+|---|---|---|
+| [Practice test](https://nursingjobs.now/pals-practice-test?utm_source=github&utm_medium=question-bank) | 50 | [PDF](files/pals/pals-practice-test-with-answers.pdf) |
+
+The drugs and doses by weight on one page: [PDF](files/pals/pals-drugs-and-doses.pdf).
+
+### BLS (2025 guidelines)
+
+| Set | Questions | PDF | Word | Canvas | Moodle |
+|---|---|---|---|---|---|
+| [Practice test](https://nursingjobs.now/bls-practice-test?utm_source=github&utm_medium=question-bank) | 50 | [PDF](files/bls/bls-practice-test-with-answers.pdf) | [Word](files/bls/bls-practice-test-with-answers.docx) | [Canvas](files/bls/bls-practice-test-with-answers-canvas.zip) | [Moodle](files/bls/bls-practice-test-with-answers-moodle.txt) |
+
+The rates, depths and ratios on one page: [PDF](files/bls/bls-rates-depths-and-ratios.pdf).
 
 ### NIH Stroke Scale
 
@@ -216,6 +255,17 @@ D. Rapid-acting insulin
 
 <details><summary>Answer</summary>C. Sugar by mouth is only for a client who is awake and able to swallow. For an unconscious client with severe low blood glucose and no IV access, glucagon is given by injection.<br>Source: CDC, Treatment of Low Blood Sugar (Hypoglycemia)</details>
 
+### NCLEX-PN
+
+**1.** You leave the room of a client with C. difficile. How do you clean your hands?
+
+A. With alcohol hand rub  
+B. With a dry paper towel  
+C. With soap and water  
+D. With new gloves over the old ones  
+
+<details><summary>Answer</summary>C. Alcohol does not kill the spores of C. difficile. Soap and running water wash them off.<br>Source: Open RN, Nursing Fundamentals 2e, chapter 9, Infection</details>
+
 ### For a job or a license
 
 **1.** What does this strip show?
@@ -229,7 +279,25 @@ D. A ventricular paced rhythm
 
 <details><summary>Answer</summary>B. The fourth beat comes early, is wide and tall, and has no P wave. The rest is normal sinus rhythm.<br>Source: Open RN, Nursing Advanced Skills, chapter 7, Interpret Basic ECG</details>
 
-**2.** The patient has no pulse and the monitor shows this. The defibrillator is charged. What do you do now?
+**2.** You ask a client questions before surgery. Which answer goes to the anesthesia team at once?
+
+A. “My brother got a very high fever from anesthesia.”  
+B. “I take a vitamin every day.”  
+C. “I am afraid of needles.”  
+D. “I had my tonsils out as a child.”  
+
+<details><summary>Answer</summary>A. Malignant hyperthermia runs in families and can kill. The team can choose drugs that do not set it off.<br>Source: Open RN, Health Alterations, chapter 2, Perioperative Care</details>
+
+**3.** A patient has had a dry cough since she started lisinopril. What is the most likely cause?
+
+A. Too little potassium  
+B. The change of season  
+C. The lisinopril  
+D. A clot in the leg  
+
+<details><summary>Answer</summary>C. It is an ACE inhibitor, and this is a known effect. The provider can choose another kind of drug.<br>Source: Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems</details>
+
+**4.** The patient has no pulse and the monitor shows this. The defibrillator is charged. What do you do now?
 
 ![The rhythm strip of this question](files/acls/strip-al-09.svg)
 
@@ -240,7 +308,27 @@ D. Give atropine 1 mg
 
 <details><summary>Answer</summary>A. This is ventricular fibrillation. A shock is what ends it, and every minute of waiting makes that less likely.<br>Source: American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)</details>
 
-**3.** The patient pushes your hand away, but only when you rub his breastbone hard, and you have to do it again and again. What is item 1a?
+**5.** A child has no pulse, and the monitor shows this. How strong is the first shock?
+
+![The rhythm strip of this question](files/pals/strip-pl-22.svg)
+
+A. 0.5 J/kg  
+B. 1 J/kg  
+C. 2 J/kg  
+D. 6 J/kg  
+
+<details><summary>Answer</summary>C. This is ventricular fibrillation. Start compressions again right after the shock.<br>Source: American Heart Association, PALS practice case scenarios, 2025</details>
+
+**6.** How long do you take to check the pulse and breathing of an unresponsive adult?
+
+A. Up to 3 seconds  
+B. 5 to 10 seconds  
+C. 15 to 20 seconds  
+D. 30 seconds  
+
+<details><summary>Answer</summary>B. You check both at the same time. If you are not sure you feel a pulse within 10 seconds, start CPR.<br>Source: American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)</details>
+
+**7.** The patient pushes your hand away, but only when you rub his breastbone hard, and you have to do it again and again. What is item 1a?
 
 A. 0  
 B. 1  
@@ -249,7 +337,7 @@ D. 3
 
 <details><summary>Answer</summary>C. Strong or repeated stimulation is what separates a 2 from a 1. Pushing your hand away is no reflex, so it is not a 3.<br>Source: National Institute of Neurological Disorders and Stroke, NIH Stroke Scale, February 2024</details>
 
-**4.** Which assessment may an LVN do under Texas rules?
+**8.** Which assessment may an LVN do under Texas rules?
 
 A. None, since only an RN may assess  
 B. A comprehensive assessment  
@@ -258,7 +346,7 @@ D. Any assessment, once two years are worked
 
 <details><summary>Answer</summary>C. The LVN collects data and does focused assessments. The comprehensive assessment belongs to the RN.<br>Source: Texas Board of Nursing rules, 22 TAC section 217.11 (Standards of Nursing Practice)</details>
 
-All of them, marked as you go: [dosage calculation](https://nursingjobs.now/dosage-calculation-practice?utm_source=github&utm_medium=question-bank), [NCLEX-RN](https://nursingjobs.now/nclex-practice-questions?utm_source=github&utm_medium=question-bank), [CNA](https://nursingjobs.now/cna-practice-test?utm_source=github&utm_medium=question-bank), [Heart rhythms (dysrhythmia)](https://nursingjobs.now/dysrhythmia-practice-test?utm_source=github&utm_medium=question-bank), [ACLS (2025 guidelines)](https://nursingjobs.now/acls-practice-test?utm_source=github&utm_medium=question-bank), [NIH Stroke Scale](https://nursingjobs.now/nih-stroke-scale-practice-test?utm_source=github&utm_medium=question-bank), [Texas nursing jurisprudence](https://nursingjobs.now/texas-nursing-jurisprudence-practice-test?utm_source=github&utm_medium=question-bank).
+All of them, marked as you go: [dosage calculation](https://nursingjobs.now/dosage-calculation-practice?utm_source=github&utm_medium=question-bank), [NCLEX-RN](https://nursingjobs.now/nclex-practice-questions?utm_source=github&utm_medium=question-bank), [NCLEX-PN](https://nursingjobs.now/nclex-pn-practice-test?utm_source=github&utm_medium=question-bank), [CNA](https://nursingjobs.now/cna-practice-test?utm_source=github&utm_medium=question-bank), [Heart rhythms (dysrhythmia)](https://nursingjobs.now/dysrhythmia-practice-test?utm_source=github&utm_medium=question-bank), [Medical-surgical nursing](https://nursingjobs.now/med-surg-practice-test?utm_source=github&utm_medium=question-bank), [Pharmacology](https://nursingjobs.now/nursing-pharmacology-practice-test?utm_source=github&utm_medium=question-bank), [ACLS (2025 guidelines)](https://nursingjobs.now/acls-practice-test?utm_source=github&utm_medium=question-bank), [PALS (2025 guidelines)](https://nursingjobs.now/pals-practice-test?utm_source=github&utm_medium=question-bank), [BLS (2025 guidelines)](https://nursingjobs.now/bls-practice-test?utm_source=github&utm_medium=question-bank), [NIH Stroke Scale](https://nursingjobs.now/nih-stroke-scale-practice-test?utm_source=github&utm_medium=question-bank), [Texas nursing jurisprudence](https://nursingjobs.now/texas-nursing-jurisprudence-practice-test?utm_source=github&utm_medium=question-bank).
 
 ## How they were made and checked
 
@@ -271,11 +359,21 @@ Dosage calculation: For practice only. For a real patient, follow the order, the
 
 NCLEX-RN: NCLEX® and NCLEX-RN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your facility's policy, an order or a drug's current label.
 
+NCLEX-PN (LPN and LVN): NCLEX® and NCLEX-PN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your instructor, your facility's policy or a provider's order.
+
 CNA written exam: NNAAP® is a registered trademark of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your instructor, your facility's policy or the care plan.
 
 Heart rhythms (dysrhythmia): These questions are for practice. They are not the test of any agency, hospital or testing company, and they never replace your facility's policy, an ACLS course or a provider's reading of a 12-lead ECG.
 
+Medical-surgical nursing: This is not the exam of an agency, a hospital, Relias or Prophecy, none of which has a part in it. The questions are for practice and never replace your facility's policy or a provider's order.
+
+Pharmacology: This is not the exam of an agency, a hospital, Relias or Prophecy, none of which has a part in it. The questions are for practice and never replace the drug's label, your facility's policy or a provider's order.
+
 ACLS (2025 guidelines): These questions are for practice. They are not the exam or the self-assessment of any course, they give no card, and the American Heart Association has no part in them. With a patient, follow your facility's protocol and the provider's orders.
+
+PALS (2025 guidelines): These questions are for practice. They are not the exam or the self-assessment of any course, they give no card, and the American Heart Association has no part in them. With a patient, follow your facility's protocol and the provider's orders.
+
+BLS (2025 guidelines): These questions are for practice. They are not the exam of any course, they give no card, and the American Heart Association has no part in them. In an emergency, follow your training and your facility's protocol.
 
 NIH Stroke Scale: These questions are for practice. They are not the certificate's own patients, they give no certificate, and the National Institutes of Health has no part in them. At the bedside, follow the full scale and your hospital's stroke protocol.
 
@@ -292,6 +390,7 @@ Found a mistake? Open an issue here or write to hello@nursingjobs.now and we wil
 - [What the NCLEX and a license cost in each state](https://nursingjobs.now/nclex-cost?utm_source=github&utm_medium=question-bank)
 - [Report sheets, care plan and drug card templates](https://nursingjobs.now/nursing-templates?utm_source=github&utm_medium=question-bank)
 - [Nursing note examples with blank versions: SBAR, DAR, SOAP, admission, head to toe assessment](https://nursingjobs.now/nursing-note-examples?utm_source=github&utm_medium=question-bank)
+- Open jobs by state, read every day: [registered nurse](https://github.com/founden-bot/Registered-Nurse-Jobs-2027), [LPN and LVN](https://github.com/founden-bot/LPN-LVN-Jobs-2027), [CNA and patient care tech](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027), [nurse practitioner](https://github.com/founden-bot/Nurse-Practitioner-Jobs-2027), [travel nurse](https://github.com/founden-bot/Travel-Nurse-Jobs-2027)
 - Open lists and datasets on GitHub: [summer 2027 externships](https://github.com/founden-bot/Summer-2027-Nurse-Externships), [2027 new grad jobs](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs), [2027 US nursing sign-on bonuses & clawbacks](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027), [jobs with a visa for nurses from abroad](https://github.com/founden-bot/USA-Nurse-Jobs-Visa-Sponsorship)
 
 ## License

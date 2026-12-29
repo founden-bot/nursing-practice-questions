@@ -1,0 +1,1462 @@
+{
+ "title": "NCLEX-PN practice test: 85 questions with answers",
+ "source": "https://nursingjobs.now/nclex-pn-practice-test",
+ "license": "CC BY 4.0",
+ "notes": "NCLEX® and NCLEX-PN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your instructor, your facility's policy or a provider's order.",
+ "questions": [
+  {
+   "id": "pn-01",
+   "question": "Which part of the nursing process stays with the RN and not with the LPN?",
+   "options": [
+    "Carrying out ordered care",
+    "Taking vital signs",
+    "Reporting a change in a client",
+    "Making the nursing diagnosis"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The LPN collects data, gives care and reports. The RN analyzes the data and names the nursing diagnosis.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 4, Nursing Process"
+   ]
+  },
+  {
+   "id": "pn-19",
+   "question": "You leave the room of a client with C. difficile. How do you clean your hands?",
+   "options": [
+    "With alcohol hand rub",
+    "With a dry paper towel",
+    "With soap and water",
+    "With new gloves over the old ones"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Alcohol does not kill the spores of C. difficile. Soap and running water wash them off.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 9, Infection"
+   ]
+  },
+  {
+   "id": "pn-56",
+   "question": "How do you hold the ear of an adult when you give ear drops?",
+   "options": [
+    "Push it forward",
+    "Leave it as it is",
+    "Pull it down and back",
+    "Pull it up and back"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "This straightens the ear canal of an adult. For a child under 3 you pull down and back.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 16, Administration of Medications via Other Routes"
+   ]
+  },
+  {
+   "id": "pn-38",
+   "question": "A client says: “I am afraid of the surgery.” What is the best answer?",
+   "options": [
+    "“Your surgeon is the best one here.”",
+    "“Why would you be afraid?”",
+    "“Everything will be fine.”",
+    "“Tell me more about what worries you.”"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "An open question lets the client say what is wrong. A promise closes the talk, and “why” sounds like blame.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 2, Communication"
+   ]
+  },
+  {
+   "id": "pn-67",
+   "question": "A feeding tube was just put in through a client’s nose. What has to happen before the first feeding?",
+   "options": [
+    "The client drinks a glass of water",
+    "You hear air in the stomach",
+    "An X-ray shows where the tube ends",
+    "The client says that it feels right"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A tube can slip into the lung without a cough. Listening for air is not a safe way to check it.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications"
+   ]
+  },
+  {
+   "id": "pn-77",
+   "question": "You suction a client’s tracheostomy. How long may one pass take at most?",
+   "options": [
+    "15 seconds",
+    "30 seconds",
+    "45 seconds",
+    "60 seconds"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Suction takes oxygen out together with the mucus. Let the client get oxygen between two passes.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 22, Tracheostomy Care & Suctioning"
+   ]
+  },
+  {
+   "id": "pn-30",
+   "question": "When does a newborn get an Apgar score?",
+   "options": [
+    "At 1 and 2 days after birth",
+    "At 1 and 5 minutes after birth",
+    "At 30 and 60 minutes after birth",
+    "Once, before the cord is cut"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The score rates heart rate, breathing, muscle tone, response and color. It shows how the baby copes with the first minutes.",
+   "sources": [
+    "Open RN, Nursing Health Promotion, chapter 10, Labor & Delivery Care"
+   ]
+  },
+  {
+   "id": "pn-48",
+   "question": "The skin over a client’s tailbone is intact and red, and it does not turn white when you press on it. What is this?",
+   "options": [
+    "Normal skin after lying down",
+    "A Stage 2 pressure injury",
+    "A Stage 3 pressure injury",
+    "A Stage 1 pressure injury"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "In Stage 2 the skin is open or blistered. Take the pressure off now, and it can still heal without a wound.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 10, Integumentary"
+   ]
+  },
+  {
+   "id": "pn-02",
+   "question": "During the evening shift, the LPN sees that a client’s blood pressure is much lower than at noon. What should the LPN do with this finding?",
+   "options": [
+    "Tell the next shift in the morning",
+    "Report it to the RN right away",
+    "Ask the nursing assistant to watch the client",
+    "Chart it and measure it again tomorrow"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "New data that worries you goes to the RN at once, who decides what to do next.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 4, Nursing Process"
+   ]
+  },
+  {
+   "id": "pn-20",
+   "question": "What do you wear on your face before you enter the room of a client with tuberculosis of the lungs?",
+   "options": [
+    "A face shield alone",
+    "Nothing, if you stay 6 feet away",
+    "A surgical mask",
+    "A fitted N95 respirator"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Tuberculosis floats in the air on very small particles, and a surgical mask does not stop those.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 4, Aseptic Technique"
+   ]
+  },
+  {
+   "id": "pn-57",
+   "question": "You are about to give metoprolol, a beta-blocker. The client’s heart rate is 52. What do you do?",
+   "options": [
+    "Hold the dose and report the heart rate",
+    "Give the dose with food",
+    "Give the dose as planned",
+    "Give half of the dose"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A beta-blocker slows the heart further. Most orders say to hold it below 60 and call.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems"
+   ]
+  },
+  {
+   "id": "pn-03",
+   "question": "The RN taught a client how to care for her wound at home. The client asks the LPN to go over it once more. What can the LPN do?",
+   "options": [
+    "Ask a nursing assistant to teach it",
+    "Write a new teaching plan",
+    "Go over the steps the RN taught",
+    "Tell the client that only the RN may speak about it"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The RN plans the teaching and gives it first. The LPN repeats and strengthens it.",
+   "sources": [
+    "Open RN, Nursing Health Promotion, chapter 1, Teaching & Learning"
+   ]
+  },
+  {
+   "id": "pn-39",
+   "question": "A client tells you that he hears voices. What do you need to know first?",
+   "options": [
+    "Whether his family believes him",
+    "Whether the voices are of men or women",
+    "Whether the voices tell him to hurt himself or someone else",
+    "How many years he has been hearing them"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Voices that give orders can make a client act on them, so safety comes before everything else.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 2, Communication"
+   ]
+  },
+  {
+   "id": "pn-68",
+   "question": "How do you position a client during a tube feeding?",
+   "options": [
+    "Flat on the left side",
+    "With the feet higher than the head",
+    "Flat on the back",
+    "With the head of the bed at 30 to 45 degrees"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "This keeps the feeding in the stomach and out of the lungs.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 17, Enteral Tube Management"
+   ]
+  },
+  {
+   "id": "pn-78",
+   "question": "Which are early signs that a client gets too little oxygen? Select all that apply.",
+   "options": [
+    "New confusion",
+    "Pink nail beds",
+    "Anxiety",
+    "A dry mouth",
+    "Restlessness"
+   ],
+   "right": [
+    0,
+    2,
+    4
+   ],
+   "reason": "The brain notices a lack of oxygen first. A client who suddenly pulls at the sheets needs an oxygen check before a sleeping pill.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 11, Oxygen Therapy"
+   ]
+  },
+  {
+   "id": "pn-31",
+   "question": "Where do you give a vaccine into the muscle of a 6-month-old?",
+   "options": [
+    "In the upper arm",
+    "In the buttock",
+    "In the outer thigh",
+    "In the belly"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The muscle of the outer thigh, the vastus lateralis, is the largest one at this age. The arm muscle is still too small.",
+   "sources": [
+    "Open RN, Nursing Health Promotion, chapter 13, Nursing Care for Infancy through Adolescence"
+   ]
+  },
+  {
+   "id": "pn-49",
+   "question": "A client’s left leg is weak. In which hand does the client hold the cane?",
+   "options": [
+    "The right hand",
+    "The left hand",
+    "The hand that is easiest to reach with",
+    "Both hands"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The cane goes on the strong side. It moves together with the weak leg and takes weight off it.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "pn-04",
+   "question": "The RN divides the clients of the unit. Which client fits an LPN best?",
+   "options": [
+    "A new client who needs the admission assessment",
+    "A client with chest pain that started now",
+    "A client whose blood pressure keeps falling after surgery",
+    "A client with stable heart failure"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Stable clients with an expected course fit the LPN’s scope. New or unstable clients need the RN’s assessment.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision"
+   ]
+  },
+  {
+   "id": "pn-21",
+   "question": "A client is admitted with influenza. Which precautions do you add to standard precautions?",
+   "options": [
+    "Droplet precautions",
+    "No others",
+    "Airborne precautions",
+    "Protective isolation"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Influenza travels in large drops from coughs and sneezes. A surgical mask near the client stops them.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 4, Aseptic Technique"
+   ]
+  },
+  {
+   "id": "pn-58",
+   "question": "A client cannot swallow her extended-release capsule. What do you do?",
+   "options": [
+    "Crush what is in it and mix it with applesauce",
+    "Ask for another form of the drug",
+    "Cut it in two",
+    "Let her chew it"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Crushing or chewing lets the whole day’s dose free at once.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 8, Central Nervous System"
+   ]
+  },
+  {
+   "id": "pn-05",
+   "question": "Who or what decides which tasks an LPN may do?",
+   "options": [
+    "The LPN’s years of experience",
+    "The nurse who works beside the LPN",
+    "The client’s family",
+    "The state’s Nurse Practice Act and the facility"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The law of the state sets the limits. A facility can allow less than the law, but never more.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 4, Nursing Process"
+   ]
+  },
+  {
+   "id": "pn-40",
+   "question": "A client believes that the kitchen poisons his food. What do you do?",
+   "options": [
+    "Prove to him that he is wrong",
+    "Agree with him so that he calms down",
+    "Laugh and change the subject",
+    "Say that this must be frightening, without agreeing that it is true"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The fear is real, even when the belief is not. Arguing makes him trust you less.",
+   "sources": [
+    "Open RN, Nursing: Mental Health and Community Concepts, chapter 11, Psychosis and Schizophrenia"
+   ]
+  },
+  {
+   "id": "pn-69",
+   "question": "You need a urine sample for culture from a client with a urinary catheter. Where do you take it from?",
+   "options": [
+    "From the sample port, with a syringe",
+    "From the bedpan",
+    "From the drainage bag",
+    "From the place where the tubing meets the bag"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Germs grow in the bag, so urine from the bag gives a false result. Clean the port with alcohol first.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 21, Facilitation of Elimination"
+   ]
+  },
+  {
+   "id": "pn-79",
+   "question": "Which oxygen saturation do you usually aim for in a client with COPD?",
+   "options": [
+    "70% to 75%",
+    "78% to 82%",
+    "88% to 92%",
+    "98% to 100%"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "These clients live with a lower level. The provider sets the range, and too much oxygen can slow their breathing.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 8, Oxygenation"
+   ]
+  },
+  {
+   "id": "pn-06",
+   "question": "Which task may a nurse never give to a nursing assistant?",
+   "options": [
+    "Weighing a client",
+    "Assessing a client’s skin",
+    "Measuring urine output",
+    "Helping a stable client walk"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Assessment takes nursing judgment. The assistant can measure, help and report what he or she sees.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision"
+   ]
+  },
+  {
+   "id": "pn-32",
+   "question": "Why does a woman who may become pregnant take 400 mcg of folic acid each day?",
+   "options": [
+    "To stop nausea in the morning",
+    "To make labor shorter",
+    "To prevent high blood pressure",
+    "To lower the risk of spine and brain defects in the baby"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The neural tube closes in the first weeks, often before a woman knows that she is pregnant.",
+   "sources": [
+    "Open RN, Nursing Health Promotion, chapter 9, Antepartum Care"
+   ]
+  },
+  {
+   "id": "pn-50",
+   "question": "How often do you turn a client who cannot move in bed?",
+   "options": [
+    "At least every 2 hours",
+    "At least every 6 hours",
+    "Once a shift",
+    "Only when the client asks"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Pressure closes the small blood vessels in the skin, and damage can start within hours.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 10, Integumentary"
+   ]
+  },
+  {
+   "id": "pn-22",
+   "question": "A wastebasket burns in a client’s room, and the client is in bed. What do you do first?",
+   "options": [
+    "Pull the fire alarm",
+    "Get the client out of the room",
+    "Close the door",
+    "Fetch the fire extinguisher"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "RACE gives the order: rescue, activate the alarm, confine the fire, extinguish it.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 5, Safety"
+   ]
+  },
+  {
+   "id": "pn-59",
+   "question": "A client uses a corticosteroid inhaler. What does he do after each use?",
+   "options": [
+    "Lie down for 30 minutes",
+    "Hold the inhaler under his tongue",
+    "Rinse his mouth with water",
+    "Drink a glass of milk"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "What stays in the mouth can cause thrush, a yeast infection. He spits the water out.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 5, Respiratory System"
+   ]
+  },
+  {
+   "id": "pn-41",
+   "question": "An older client is confused. What makes you think of delirium and not of dementia?",
+   "options": [
+    "The confusion started today",
+    "The client is older than 80",
+    "The client forgets names",
+    "The confusion grew over several years"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Delirium starts within hours or days and has a cause that can be treated, such as an infection. Dementia comes on slowly.",
+   "sources": [
+    "Open RN, Nursing: Mental Health and Community Concepts, chapter 11, Psychosis and Schizophrenia"
+   ]
+  },
+  {
+   "id": "pn-70",
+   "question": "After surgery, a client’s catheter drained only 20 mL of urine in each of the last 2 hours. The tubing has no kinks. What do you do?",
+   "options": [
+    "Write it down and look again at the end of the shift",
+    "Report it now",
+    "Take the catheter out",
+    "Tell the client to walk"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Less than 30 mL an hour can mean that too little blood reaches the kidneys.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems"
+   ]
+  },
+  {
+   "id": "pn-07",
+   "question": "Four clients need a bath. Which one can you leave to a nursing assistant?",
+   "options": [
+    "A client whose breathing got worse this morning",
+    "A client who came back from surgery 10 minutes ago",
+    "A stable client who goes home tomorrow",
+    "A client with a new irregular heartbeat"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "One of the five rights of delegation is the right circumstance. A client who may change at any moment stays with the nurse.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision"
+   ]
+  },
+  {
+   "id": "pn-80",
+   "question": "A client with diabetes is awake, shaky, sweaty and hungry. What do you do first?",
+   "options": [
+    "Let the client take a nap",
+    "Call the family",
+    "Check the blood sugar",
+    "Give the next dose of insulin"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "These are signs of low blood sugar. If it is low, give juice and check again. More insulin could be deadly.",
+   "sources": [
+    "Open RN, Nursing Health Promotion, chapter 1, Teaching & Learning",
+    "Open RN, Nursing Fundamentals 2e, chapter 1, Scope of Practice"
+   ]
+  },
+  {
+   "id": "pn-23",
+   "question": "You have pulled the pin of a fire extinguisher. What do you do next?",
+   "options": [
+    "Sweep from side to side",
+    "Aim at the top of the flames",
+    "Aim at the base of the fire",
+    "Squeeze the handle"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "PASS gives the order: pull, aim, squeeze, sweep. You aim low, at what is burning.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 5, Safety"
+   ]
+  },
+  {
+   "id": "pn-60",
+   "question": "At which angle do you give an injection into the muscle?",
+   "options": [
+    "15 degrees",
+    "30 degrees",
+    "45 degrees",
+    "90 degrees"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A straight needle goes through the fat and into the muscle. An injection under the skin takes 45 or 90 degrees.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 18, Administration of Parenteral Medications"
+   ]
+  },
+  {
+   "id": "pn-08",
+   "question": "You start your shift with four clients. Whom do you see first?",
+   "options": [
+    "A client who asks for fresh water",
+    "A client who waits for her discharge papers",
+    "A client with knee pain from arthritis, 4 out of 10",
+    "A client who became short of breath in the last hour"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A sudden problem comes before one that has been there for a long time, and breathing comes first of all.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 4, Nursing Process"
+   ]
+  },
+  {
+   "id": "pn-33",
+   "question": "New parents ask how to lay their baby down to sleep. What do you tell them?",
+   "options": [
+    "On the back",
+    "In any position the baby likes",
+    "On the belly",
+    "On the side"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Sleeping on the back lowers the risk of sudden infant death. It holds for every nap and every night.",
+   "sources": [
+    "Open RN, Nursing Health Promotion, chapter 12, Healthy Newborn Care"
+   ]
+  },
+  {
+   "id": "pn-51",
+   "question": "A client with a urinary catheter goes for a walk. Where do you keep the drainage bag?",
+   "options": [
+    "On the floor beside the feet",
+    "At the height of the waist",
+    "Below the level of the bladder",
+    "Over the shoulder"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Urine that flows back into the bladder carries germs with it.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 21, Facilitation of Elimination"
+   ]
+  },
+  {
+   "id": "pn-42",
+   "question": "A client with Alzheimer’s disease gets restless every day when it grows dark. What is this called?",
+   "options": [
+    "A panic attack",
+    "Sundowning",
+    "Delirium",
+    "Aphasia"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Light in the room, a fixed routine and a quiet evening can help.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 6, Cognitive Impairments"
+   ]
+  },
+  {
+   "id": "pn-71",
+   "question": "A pulse oximeter shows 82%. The client breathes calmly, has pink lips and wears dark nail polish. What do you do first?",
+   "options": [
+    "Write down 82% and go on",
+    "Turn the alarm off",
+    "Take the polish off and measure again",
+    "Start CPR"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Look at the client before you trust the number. Dark polish and cold hands can both give a false reading.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 11, Oxygen Therapy"
+   ]
+  },
+  {
+   "id": "pn-09",
+   "question": "A client fell, and you filled in an incident report. What do you write about that report in the client’s chart?",
+   "options": [
+    "Nothing, since the chart holds only the facts of the fall and the care",
+    "A copy of the whole report",
+    "That a report was made, and its number",
+    "The names of the staff who are to blame"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The report helps the facility prevent the next fall. The chart says what you saw, what you did and whom you told.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 2, Communication"
+   ]
+  },
+  {
+   "id": "pn-24",
+   "question": "You stick your finger with a used needle. What do you do first?",
+   "options": [
+    "Ask the client about HIV",
+    "Fill in the report",
+    "Finish your round of medicines",
+    "Wash the finger"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "You wash first and report right after. Treatment against HIV works best when it starts within hours.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 9, Infection"
+   ]
+  },
+  {
+   "id": "pn-61",
+   "question": "A client gets morphine after surgery. Which side effect is the most dangerous?",
+   "options": [
+    "Slow, shallow breathing",
+    "Constipation",
+    "Itching",
+    "Nausea"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Count the breathing and see how easily the client wakes up before each dose. Naloxone reverses an opioid.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 11, Comfort"
+   ]
+  },
+  {
+   "id": "pn-81",
+   "question": "Which signs fit a blood sugar that is too high? Select all that apply.",
+   "options": [
+    "Great thirst",
+    "A cold sweat",
+    "Sudden trembling",
+    "Frequent urination"
+   ],
+   "right": [
+    0,
+    3
+   ],
+   "reason": "Sugar in the urine draws water with it, so the client passes a lot and gets thirsty. Trembling and sweating fit a low blood sugar.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 19, Specimen Collection",
+    "Open RN, Nursing Health Promotion, chapter 1, Teaching & Learning"
+   ]
+  },
+  {
+   "id": "pn-10",
+   "question": "You wrote a wrong number in a paper chart. How do you correct it?",
+   "options": [
+    "Cover it with correction fluid",
+    "Draw one line through it, write “mistaken entry” and add your initials",
+    "Erase it and write the right number",
+    "Take out the page and write it again"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Everyone must still be able to read what stood there first. Hidden changes make a chart look dishonest.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 2, Communication"
+   ]
+  },
+  {
+   "id": "pn-43",
+   "question": "A client hears that his illness cannot be cured and says: “This can’t be happening.” Which stage of grief is this?",
+   "options": [
+    "Anger",
+    "Bargaining",
+    "Denial",
+    "Acceptance"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Denial gives the mind time. You stay near, listen, and do not force the facts on the client.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "pn-72",
+   "question": "A client’s blood pressure is 132/80 lying down and 108/74 after 2 minutes of standing. What does this show?",
+   "options": [
+    "A mistake with the cuff",
+    "A normal change",
+    "High blood pressure",
+    "Orthostatic hypotension"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The upper number fell by 24. The client can faint, so let him sit on the edge of the bed before he stands.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 3, Blood Pressure"
+   ]
+  },
+  {
+   "id": "pn-34",
+   "question": "One hour after a birth, the mother’s uterus feels soft. It sits above the navel and off to one side. What do you do first?",
+   "options": [
+    "Give her a cold drink",
+    "Help her empty her bladder",
+    "Let her sleep and look again in 4 hours",
+    "Lay her on her belly"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A full bladder pushes the uterus up and aside, so it cannot get firm and stop the bleeding. After that you massage it.",
+   "sources": [
+    "Open RN, Nursing Health Promotion, chapter 11, Postpartum Care"
+   ]
+  },
+  {
+   "id": "pn-52",
+   "question": "A client with a swallowing problem gets thickened liquids and asks for ice in her drink. What do you tell her?",
+   "options": [
+    "Ice is fine if the pieces are small",
+    "The ice melts and makes the drink too thin",
+    "She can have ice when she drinks through a straw",
+    "She has to thicken the drink herself after that"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A thin liquid runs down too fast and can get into her lungs. You can chill the drink in the refrigerator.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs"
+   ]
+  },
+  {
+   "id": "pn-11",
+   "question": "You believe that the route of a prescribed drug is not safe for your client. What do you do?",
+   "options": [
+    "Give it as written, since the prescriber signed it",
+    "Skip the dose and tell no one",
+    "Clarify it with the prescriber before you give the drug",
+    "Give the drug by the route you think is safer"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "You are responsible for what you give. You may not change the route yourself, so you ask first.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications"
+   ]
+  },
+  {
+   "id": "pn-25",
+   "question": "You gave an injection. The needle has no safety cover. What do you do with it?",
+   "options": [
+    "Put it in the sharps container without recapping it by hand",
+    "Put the cap back on with both hands",
+    "Bend the needle and put it in the trash",
+    "Lay it on the tray until your round is done"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Most sticks happen between the injection and the container, and above all when someone puts the cap back on.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 18, Administration of Parenteral Medications"
+   ]
+  },
+  {
+   "id": "pn-62",
+   "question": "A client takes furosemide each day. Which blood value do you watch most?",
+   "options": [
+    "Cholesterol",
+    "Vitamin D",
+    "Hemoglobin",
+    "Potassium"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The drug takes water out of the body, and potassium goes with it. Too little potassium disturbs the heartbeat.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems"
+   ]
+  },
+  {
+   "id": "pn-82",
+   "question": "You change the ostomy bags of four clients. Which stoma do you report?",
+   "options": [
+    "One that is moist and pink",
+    "One that is purple",
+    "One that is moist and bright red",
+    "One that does not hurt when you touch it"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Purple, black or pale means that too little blood gets there. A stoma has no nerves for pain, so it does not hurt.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 21, Facilitation of Elimination"
+   ]
+  },
+  {
+   "id": "pn-12",
+   "question": "You call the provider and say: “I think the client is bleeding.” Which part of SBAR is this?",
+   "options": [
+    "Recommendation",
+    "Situation",
+    "Background",
+    "Assessment"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Situation is what happens now, and background is the history. Assessment is what you think the problem is.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 7, Collaboration within the Interprofessional Team"
+   ]
+  },
+  {
+   "id": "pn-44",
+   "question": "A client with mania does not sit down long enough to eat. What do you offer?",
+   "options": [
+    "Clear liquids only",
+    "Nothing until the client asks",
+    "A hot meal with a knife and fork",
+    "High-calorie finger foods"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The client burns a lot and does not feel hunger. Food to eat while walking works.",
+   "sources": [
+    "Open RN, Nursing: Mental Health and Community Concepts, chapter 8, Bipolar Disorders"
+   ]
+  },
+  {
+   "id": "pn-73",
+   "question": "Three days after hip surgery, one of a client’s calves is painful, red and swollen. What do you do?",
+   "options": [
+    "Report it at once",
+    "Rub the calf",
+    "Put a hot pack on it and wait a day",
+    "Have the client climb stairs"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "This can be a blood clot. Rubbing or exercise can break it loose, and then it travels to the lungs.",
+   "sources": [
+    "Open RN, Nursing Health Promotion, chapter 9, Antepartum Care"
+   ]
+  },
+  {
+   "id": "pn-26",
+   "question": "How do you fasten a wrist restraint to the bed?",
+   "options": [
+    "With a quick-release knot on the side rail",
+    "With a quick-release knot on the bed frame",
+    "With tape around the mattress",
+    "With a double knot on the bed frame"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "In a fire or a code you must free the client in one pull. A side rail moves and can hurt the arm.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "pn-63",
+   "question": "A client who takes lisinopril wants to use a salt substitute. What do you tell her?",
+   "options": [
+    "To stop the lisinopril first",
+    "To use as much as she likes",
+    "Not to use it, because most salt substitutes contain potassium",
+    "To take it only in the evening"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Lisinopril is an ACE inhibitor and makes the body keep potassium. Together they can raise it to a dangerous level.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems"
+   ]
+  },
+  {
+   "id": "pn-35",
+   "question": "At what age should an adult with an average risk start screening for colorectal cancer?",
+   "options": [
+    "30",
+    "45",
+    "60",
+    "75"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Someone whose parent had colon cancer may start earlier.",
+   "sources": [
+    "Open RN, Nursing Health Promotion, chapter 2, Healthy Lifestyle"
+   ]
+  },
+  {
+   "id": "pn-53",
+   "question": "At breakfast a client drinks 4 ounces of juice and 8 ounces of milk. How much intake do you record?",
+   "options": [
+    "120 mL",
+    "240 mL",
+    "360 mL",
+    "480 mL"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "4 and 8 make 12 ounces, and 12 times 30 mL is 360 mL.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients"
+   ]
+  },
+  {
+   "id": "pn-13",
+   "question": "A client signed the consent form for surgery. Now she tells you that she did not understand the risks. What do you do?",
+   "options": [
+    "Tell the provider before the surgery starts",
+    "Explain the risks yourself and go on",
+    "Remind her that she already signed",
+    "Ask her family to talk with her"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A signature counts only when the client understands. Explaining the surgery and its risks is the provider’s task.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 1, Scope of Practice"
+   ]
+  },
+  {
+   "id": "pn-83",
+   "question": "Why do you weigh a client with heart failure every morning?",
+   "options": [
+    "Weight gain is often the first sign that fluid builds up",
+    "To choose the size of the gown",
+    "Because the heart gets heavier",
+    "To see whether the client eats enough"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The weight goes up before the legs swell or the breath gets short. Use the same scale at the same time.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data"
+   ]
+  },
+  {
+   "id": "pn-14",
+   "question": "A client has a do-not-resuscitate (DNR) order. What does it tell the staff?",
+   "options": [
+    "To give no pain medicine",
+    "Not to do CPR if the heart or the breathing stops",
+    "To move the client to hospice",
+    "To stop all treatment"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "A DNR order is about CPR only. The client still gets every other treatment and all comfort care.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 17, Grief and Loss"
+   ]
+  },
+  {
+   "id": "pn-45",
+   "question": "A client has a panic attack. What do you do?",
+   "options": [
+    "Stay with the client and speak in short, calm sentences",
+    "Bring the client to a busy day room",
+    "Leave the client alone in the dark",
+    "Explain the client’s test results"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Being alone makes panic worse, and in a panic nobody can take in long explanations.",
+   "sources": [
+    "Open RN, Nursing: Mental Health and Community Concepts, chapter 9, Anxiety Disorders"
+   ]
+  },
+  {
+   "id": "pn-74",
+   "question": "The skin around a client’s IV is swollen and cool, and it hurts. What is this?",
+   "options": [
+    "An infection",
+    "Infiltration",
+    "What you expect on the second day",
+    "Phlebitis"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Fluid runs into the tissue. Stop the IV. With phlebitis or an infection the skin is warm and red.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 23, IV Therapy Management"
+   ]
+  },
+  {
+   "id": "pn-27",
+   "question": "How often do you take a restraint off to move the joints and look at the skin?",
+   "options": [
+    "Every 1 to 2 hours",
+    "Every 4 to 6 hours",
+    "Once a shift",
+    "Once a day"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Without movement and air, the skin breaks down and the joints get stiff within hours.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients"
+   ]
+  },
+  {
+   "id": "pn-64",
+   "question": "A client with chest pain is about to get nitroglycerin. Which drug, if he took it today, makes this dangerous?",
+   "options": [
+    "Acetaminophen",
+    "Omeprazole",
+    "Loratadine",
+    "Sildenafil"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Both drugs widen the blood vessels. Together they can drop the blood pressure to a level that kills.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems"
+   ]
+  },
+  {
+   "id": "pn-15",
+   "question": "A client who thinks clearly does not want his morning tablet. What do you do?",
+   "options": [
+    "Leave the tablet on his table for later",
+    "Hide the tablet in his breakfast",
+    "Ask why, respect his choice, and report and chart it",
+    "Tell him that he has to take it"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A competent client may say no. His reason, for example nausea, can be something the provider can solve.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications"
+   ]
+  },
+  {
+   "id": "pn-36",
+   "question": "According to the CDC, how much moderate activity, such as fast walking, do adults need each week at the least?",
+   "options": [
+    "30 minutes",
+    "150 minutes",
+    "300 minutes",
+    "600 minutes"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "That is 30 minutes on 5 days. Two days of muscle training come on top of it.",
+   "sources": [
+    "Open RN, Nursing Health Promotion, chapter 2, Healthy Lifestyle"
+   ]
+  },
+  {
+   "id": "pn-54",
+   "question": "A client says that his pain is 8 out of 10, but he laughs with his visitor. What do you chart?",
+   "options": [
+    "That he does not tell the truth",
+    "Pain 8 out of 10",
+    "Pain 2 out of 10",
+    "No pain while he has visitors"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The client’s own word is the measure. Some people smile or joke to get through the pain.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 11, Comfort"
+   ]
+  },
+  {
+   "id": "pn-84",
+   "question": "One side of a client’s face hangs down, and his speech is slurred. It started 10 minutes ago. What do you do?",
+   "options": [
+    "Ask him to walk to the bathroom",
+    "Let him rest and look again in an hour",
+    "Give him water to see how he swallows",
+    "Call for emergency help and note the time it started"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "These are signs of a stroke. The treatment that opens the blood vessel works only in the first hours.",
+   "sources": [
+    "Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment"
+   ]
+  },
+  {
+   "id": "pn-46",
+   "question": "A client drank a lot every day until his admission this morning. When can the first signs of alcohol withdrawal start?",
+   "options": [
+    "After 5 to 7 days",
+    "Within 6 to 36 hours after the last drink",
+    "After 2 weeks",
+    "Only when he drinks again"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Watch for shaking, sweating, nausea and a fast heartbeat. Seizures can follow within 2 days.",
+   "sources": [
+    "Open RN, Nursing: Mental Health and Community Concepts, chapter 14, Substance Use Disorders"
+   ]
+  },
+  {
+   "id": "pn-75",
+   "question": "Four potassium results come in. Which one do you report first?",
+   "options": [
+    "2.9 mEq/L",
+    "3.7 mEq/L",
+    "4.2 mEq/L",
+    "4.9 mEq/L"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Normal is about 3.5 to 5.0. At 2.9 the client can get a dangerous heart rhythm.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems"
+   ]
+  },
+  {
+   "id": "pn-16",
+   "question": "You see bruises that make you think a resident is being hurt by someone. What does the law ask of you?",
+   "options": [
+    "To wait until you have proof",
+    "To ask the family to keep it private",
+    "To move the resident to another room and say nothing",
+    "To report what you suspect"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Nurses must report suspected abuse or neglect. Proving it is the task of the agency that looks into it.",
+   "sources": [
+    "Open RN, Nursing: Mental Health and Community Concepts, chapter 17, Vulnerable Populations"
+   ]
+  },
+  {
+   "id": "pn-28",
+   "question": "Which two facts do you check to be sure you have the right client before you give a drug?",
+   "options": [
+    "Name and room number",
+    "Room number and bed number",
+    "Name and date of birth",
+    "Diagnosis and room number"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Clients change rooms and beds, so a room number never identifies a person.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications"
+   ]
+  },
+  {
+   "id": "pn-65",
+   "question": "In which way may potassium chloride never be given?",
+   "options": [
+    "As a fast IV push",
+    "As a liquid mixed with juice",
+    "As a slow, diluted IV infusion",
+    "As a tablet with food"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A sudden rise in potassium can stop the heart within seconds.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes"
+   ]
+  },
+  {
+   "id": "pn-17",
+   "question": "What does a durable power of attorney for health care let a client do?",
+   "options": [
+    "Choose a person to make health care decisions when the client cannot",
+    "Leave money to a relative",
+    "Agree to one surgery",
+    "Refuse CPR"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The person speaks for the client only while the client cannot decide. A DNR order and a will are other papers.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 5, Legal Implications"
+   ]
+  },
+  {
+   "id": "pn-37",
+   "question": "A 2-year-old wants to do everything alone and says “no” all day. Which of Erikson’s stages is this?",
+   "options": [
+    "Autonomy versus shame and doubt",
+    "Trust versus mistrust",
+    "Identity versus role confusion",
+    "Integrity versus despair"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Toddlers practice doing things themselves. Small choices, such as the red cup or the blue one, help them.",
+   "sources": [
+    "Open RN, Nursing Health Promotion, chapter 13, Nursing Care for Infancy through Adolescence"
+   ]
+  },
+  {
+   "id": "pn-55",
+   "question": "A client has had no bowel movement for 6 days. Now liquid stool leaks out. What do you think of?",
+   "options": [
+    "A stomach virus",
+    "Too many vegetables",
+    "Fecal impaction",
+    "A full bladder"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Liquid stool can pass around a hard mass. A drug against diarrhea would make it worse, so report it first.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 16, Elimination"
+   ]
+  },
+  {
+   "id": "pn-85",
+   "question": "A client coughs a week after abdominal surgery, and bowel comes out through the wound. What is this called?",
+   "options": [
+    "Evisceration",
+    "Dehiscence",
+    "A hernia",
+    "An abscess"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Dehiscence means that only the edges come apart. Here you stay with the client, cover the bowel with sterile dressings wet with saline, and call for help.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 20, Wound Care"
+   ]
+  },
+  {
+   "id": "pn-47",
+   "question": "A client with depression says that she no longer wants to live. What do you ask?",
+   "options": [
+    "“Shall we talk about something nicer?”",
+    "“Did you sleep badly?”",
+    "“Do you have a plan to end your life?”",
+    "“How could you do that to your family?”"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Asking does not put the idea in her head. A plan makes the danger greater, and someone stays with her while you report it.",
+   "sources": [
+    "Open RN, Nursing: Mental Health and Community Concepts, chapter 1, Foundational Mental Health Concepts",
+    "Open RN, Nursing: Mental Health and Community Concepts, chapter 7, Depressive Disorders"
+   ]
+  },
+  {
+   "id": "pn-76",
+   "question": "How does a client collect a clean-catch urine sample?",
+   "options": [
+    "Fill the cup with the first drops",
+    "Fill the cup with the last drops",
+    "Pour it from the bedpan into the cup",
+    "Clean the area, start to urinate into the toilet, stop, and then fill the cup"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The first urine washes germs of the skin away, and they would spoil the test.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 16, Elimination"
+   ]
+  },
+  {
+   "id": "pn-29",
+   "question": "A client may have a seizure. What do you do to keep the client safe? Select all that apply.",
+   "options": [
+    "Keep the bed in the lowest position",
+    "Hold the arms and legs down during a seizure",
+    "Put a spoon between the teeth during a seizure",
+    "Pad the side rails"
+   ],
+   "right": [
+    0,
+    3
+   ],
+   "reason": "A low bed and soft rails prevent injuries. Things in the mouth break teeth, and holding someone down can break bones.",
+   "sources": [
+    "Open RN, Nursing: Mental Health and Community Concepts, chapter 14, Substance Use Disorders",
+    "Open RN, Nursing Health Promotion, chapter 16, Other Childhood Disorders"
+   ]
+  },
+  {
+   "id": "pn-66",
+   "question": "A client has taken prednisone every day for a year. He feels well and wants to stop today. What do you tell him?",
+   "options": [
+    "To take it only when he feels ill",
+    "Not to stop at once, and to ask the provider",
+    "To stop today, since he feels well",
+    "To take a double dose today and then stop"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "After a long time on the drug, the body has stopped making enough of its own hormone. The dose goes down in steps.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 5, Respiratory System"
+   ]
+  },
+  {
+   "id": "pn-18",
+   "question": "Which of these breaks a client’s privacy under HIPAA?",
+   "options": [
+    "Reading the chart of a client in your care",
+    "Walking away from a computer that shows a chart",
+    "Giving report to the next nurse in a closed room",
+    "Telling the RN about a change in your client"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Anyone who walks past can read the screen. Sharing what the care team needs for the care is allowed.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 1, Scope of Practice"
+   ]
+  }
+ ]
+}

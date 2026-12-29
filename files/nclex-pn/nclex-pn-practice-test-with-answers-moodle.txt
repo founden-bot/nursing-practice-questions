@@ -1,0 +1,685 @@
+// NCLEX-PN practice test: 85 questions with answers
+// From https://nursingjobs.now/nclex-pn-practice-test, CC BY 4.0: free to use and change for your class with this line. NCLEX® and NCLEX-PN® are registered trademarks of the National Council of State Boards of Nursing (NCSBN), which has no part in these questions and does not endorse them. They are for exam practice and never replace your instructor, your facility's policy or a provider's order. Written and checked with AI; no nurse educator has reviewed the questions.
+
+$CATEGORY: NCLEX-PN practice test: 85 questions with answers
+
+::pn-01::Which part of the nursing process stays with the RN and not with the LPN?{
+~Carrying out ordered care
+~Taking vital signs
+~Reporting a change in a client
+=Making the nursing diagnosis
+####The LPN collects data, gives care and reports. The RN analyzes the data and names the nursing diagnosis. Source\: Open RN, Nursing Fundamentals 2e, chapter 4, Nursing Process
+}
+
+::pn-19::You leave the room of a client with C. difficile. How do you clean your hands?{
+~With alcohol hand rub
+~With a dry paper towel
+=With soap and water
+~With new gloves over the old ones
+####Alcohol does not kill the spores of C. difficile. Soap and running water wash them off. Source\: Open RN, Nursing Fundamentals 2e, chapter 9, Infection
+}
+
+::pn-56::How do you hold the ear of an adult when you give ear drops?{
+~Push it forward
+~Leave it as it is
+~Pull it down and back
+=Pull it up and back
+####This straightens the ear canal of an adult. For a child under 3 you pull down and back. Source\: Open RN, Nursing Skills 2e, chapter 16, Administration of Medications via Other Routes
+}
+
+::pn-38::A client says\: “I am afraid of the surgery.” What is the best answer?{
+~“Your surgeon is the best one here.”
+~“Why would you be afraid?”
+~“Everything will be fine.”
+=“Tell me more about what worries you.”
+####An open question lets the client say what is wrong. A promise closes the talk, and “why” sounds like blame. Source\: Open RN, Nursing Fundamentals 2e, chapter 2, Communication
+}
+
+::pn-67::A feeding tube was just put in through a client’s nose. What has to happen before the first feeding?{
+~The client drinks a glass of water
+~You hear air in the stomach
+=An X-ray shows where the tube ends
+~The client says that it feels right
+####A tube can slip into the lung without a cough. Listening for air is not a safe way to check it. Source\: Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications
+}
+
+::pn-77::You suction a client’s tracheostomy. How long may one pass take at most?{
+=15 seconds
+~30 seconds
+~45 seconds
+~60 seconds
+####Suction takes oxygen out together with the mucus. Let the client get oxygen between two passes. Source\: Open RN, Nursing Skills 2e, chapter 22, Tracheostomy Care & Suctioning
+}
+
+::pn-30::When does a newborn get an Apgar score?{
+~At 1 and 2 days after birth
+=At 1 and 5 minutes after birth
+~At 30 and 60 minutes after birth
+~Once, before the cord is cut
+####The score rates heart rate, breathing, muscle tone, response and color. It shows how the baby copes with the first minutes. Source\: Open RN, Nursing Health Promotion, chapter 10, Labor & Delivery Care
+}
+
+::pn-48::The skin over a client’s tailbone is intact and red, and it does not turn white when you press on it. What is this?{
+~Normal skin after lying down
+~A Stage 2 pressure injury
+~A Stage 3 pressure injury
+=A Stage 1 pressure injury
+####In Stage 2 the skin is open or blistered. Take the pressure off now, and it can still heal without a wound. Source\: Open RN, Nursing Fundamentals 2e, chapter 10, Integumentary
+}
+
+::pn-02::During the evening shift, the LPN sees that a client’s blood pressure is much lower than at noon. What should the LPN do with this finding?{
+~Tell the next shift in the morning
+=Report it to the RN right away
+~Ask the nursing assistant to watch the client
+~Chart it and measure it again tomorrow
+####New data that worries you goes to the RN at once, who decides what to do next. Source\: Open RN, Nursing Fundamentals 2e, chapter 4, Nursing Process
+}
+
+::pn-20::What do you wear on your face before you enter the room of a client with tuberculosis of the lungs?{
+~A face shield alone
+~Nothing, if you stay 6 feet away
+~A surgical mask
+=A fitted N95 respirator
+####Tuberculosis floats in the air on very small particles, and a surgical mask does not stop those. Source\: Open RN, Nursing Skills 2e, chapter 4, Aseptic Technique
+}
+
+::pn-57::You are about to give metoprolol, a beta-blocker. The client’s heart rate is 52. What do you do?{
+=Hold the dose and report the heart rate
+~Give the dose with food
+~Give the dose as planned
+~Give half of the dose
+####A beta-blocker slows the heart further. Most orders say to hold it below 60 and call. Source\: Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems
+}
+
+::pn-03::The RN taught a client how to care for her wound at home. The client asks the LPN to go over it once more. What can the LPN do?{
+~Ask a nursing assistant to teach it
+~Write a new teaching plan
+=Go over the steps the RN taught
+~Tell the client that only the RN may speak about it
+####The RN plans the teaching and gives it first. The LPN repeats and strengthens it. Source\: Open RN, Nursing Health Promotion, chapter 1, Teaching & Learning
+}
+
+::pn-39::A client tells you that he hears voices. What do you need to know first?{
+~Whether his family believes him
+~Whether the voices are of men or women
+=Whether the voices tell him to hurt himself or someone else
+~How many years he has been hearing them
+####Voices that give orders can make a client act on them, so safety comes before everything else. Source\: Open RN, Nursing Fundamentals 2e, chapter 2, Communication
+}
+
+::pn-68::How do you position a client during a tube feeding?{
+~Flat on the left side
+~With the feet higher than the head
+~Flat on the back
+=With the head of the bed at 30 to 45 degrees
+####This keeps the feeding in the stomach and out of the lungs. Source\: Open RN, Nursing Skills 2e, chapter 17, Enteral Tube Management
+}
+
+::pn-78::Which are early signs that a client gets too little oxygen? Select all that apply.{
+~%33.33333%New confusion
+~%-50%Pink nail beds
+~%33.33333%Anxiety
+~%-50%A dry mouth
+~%33.33333%Restlessness
+####The brain notices a lack of oxygen first. A client who suddenly pulls at the sheets needs an oxygen check before a sleeping pill. Source\: Open RN, Nursing Skills 2e, chapter 11, Oxygen Therapy
+}
+
+::pn-31::Where do you give a vaccine into the muscle of a 6-month-old?{
+~In the upper arm
+~In the buttock
+=In the outer thigh
+~In the belly
+####The muscle of the outer thigh, the vastus lateralis, is the largest one at this age. The arm muscle is still too small. Source\: Open RN, Nursing Health Promotion, chapter 13, Nursing Care for Infancy through Adolescence
+}
+
+::pn-49::A client’s left leg is weak. In which hand does the client hold the cane?{
+=The right hand
+~The left hand
+~The hand that is easiest to reach with
+~Both hands
+####The cane goes on the strong side. It moves together with the weak leg and takes weight off it. Source\: Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients
+}
+
+::pn-04::The RN divides the clients of the unit. Which client fits an LPN best?{
+~A new client who needs the admission assessment
+~A client with chest pain that started now
+~A client whose blood pressure keeps falling after surgery
+=A client with stable heart failure
+####Stable clients with an expected course fit the LPN’s scope. New or unstable clients need the RN’s assessment. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision
+}
+
+::pn-21::A client is admitted with influenza. Which precautions do you add to standard precautions?{
+=Droplet precautions
+~No others
+~Airborne precautions
+~Protective isolation
+####Influenza travels in large drops from coughs and sneezes. A surgical mask near the client stops them. Source\: Open RN, Nursing Skills 2e, chapter 4, Aseptic Technique
+}
+
+::pn-58::A client cannot swallow her extended-release capsule. What do you do?{
+~Crush what is in it and mix it with applesauce
+=Ask for another form of the drug
+~Cut it in two
+~Let her chew it
+####Crushing or chewing lets the whole day’s dose free at once. Source\: Open RN, Nursing Pharmacology 2e, chapter 8, Central Nervous System
+}
+
+::pn-05::Who or what decides which tasks an LPN may do?{
+~The LPN’s years of experience
+~The nurse who works beside the LPN
+~The client’s family
+=The state’s Nurse Practice Act and the facility
+####The law of the state sets the limits. A facility can allow less than the law, but never more. Source\: Open RN, Nursing Fundamentals 2e, chapter 4, Nursing Process
+}
+
+::pn-40::A client believes that the kitchen poisons his food. What do you do?{
+~Prove to him that he is wrong
+~Agree with him so that he calms down
+~Laugh and change the subject
+=Say that this must be frightening, without agreeing that it is true
+####The fear is real, even when the belief is not. Arguing makes him trust you less. Source\: Open RN, Nursing\: Mental Health and Community Concepts, chapter 11, Psychosis and Schizophrenia
+}
+
+::pn-69::You need a urine sample for culture from a client with a urinary catheter. Where do you take it from?{
+=From the sample port, with a syringe
+~From the bedpan
+~From the drainage bag
+~From the place where the tubing meets the bag
+####Germs grow in the bag, so urine from the bag gives a false result. Clean the port with alcohol first. Source\: Open RN, Nursing Skills 2e, chapter 21, Facilitation of Elimination
+}
+
+::pn-79::Which oxygen saturation do you usually aim for in a client with COPD?{
+~70% to 75%
+~78% to 82%
+=88% to 92%
+~98% to 100%
+####These clients live with a lower level. The provider sets the range, and too much oxygen can slow their breathing. Source\: Open RN, Nursing Fundamentals 2e, chapter 8, Oxygenation
+}
+
+::pn-06::Which task may a nurse never give to a nursing assistant?{
+~Weighing a client
+=Assessing a client’s skin
+~Measuring urine output
+~Helping a stable client walk
+####Assessment takes nursing judgment. The assistant can measure, help and report what he or she sees. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision
+}
+
+::pn-32::Why does a woman who may become pregnant take 400 mcg of folic acid each day?{
+~To stop nausea in the morning
+~To make labor shorter
+~To prevent high blood pressure
+=To lower the risk of spine and brain defects in the baby
+####The neural tube closes in the first weeks, often before a woman knows that she is pregnant. Source\: Open RN, Nursing Health Promotion, chapter 9, Antepartum Care
+}
+
+::pn-50::How often do you turn a client who cannot move in bed?{
+=At least every 2 hours
+~At least every 6 hours
+~Once a shift
+~Only when the client asks
+####Pressure closes the small blood vessels in the skin, and damage can start within hours. Source\: Open RN, Nursing Fundamentals 2e, chapter 10, Integumentary
+}
+
+::pn-22::A wastebasket burns in a client’s room, and the client is in bed. What do you do first?{
+~Pull the fire alarm
+=Get the client out of the room
+~Close the door
+~Fetch the fire extinguisher
+####RACE gives the order\: rescue, activate the alarm, confine the fire, extinguish it. Source\: Open RN, Nursing Fundamentals 2e, chapter 5, Safety
+}
+
+::pn-59::A client uses a corticosteroid inhaler. What does he do after each use?{
+~Lie down for 30 minutes
+~Hold the inhaler under his tongue
+=Rinse his mouth with water
+~Drink a glass of milk
+####What stays in the mouth can cause thrush, a yeast infection. He spits the water out. Source\: Open RN, Nursing Pharmacology 2e, chapter 5, Respiratory System
+}
+
+::pn-41::An older client is confused. What makes you think of delirium and not of dementia?{
+=The confusion started today
+~The client is older than 80
+~The client forgets names
+~The confusion grew over several years
+####Delirium starts within hours or days and has a cause that can be treated, such as an infection. Dementia comes on slowly. Source\: Open RN, Nursing\: Mental Health and Community Concepts, chapter 11, Psychosis and Schizophrenia
+}
+
+::pn-70::After surgery, a client’s catheter drained only 20 mL of urine in each of the last 2 hours. The tubing has no kinks. What do you do?{
+~Write it down and look again at the end of the shift
+=Report it now
+~Take the catheter out
+~Tell the client to walk
+####Less than 30 mL an hour can mean that too little blood reaches the kidneys. Source\: Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems
+}
+
+::pn-07::Four clients need a bath. Which one can you leave to a nursing assistant?{
+~A client whose breathing got worse this morning
+~A client who came back from surgery 10 minutes ago
+=A stable client who goes home tomorrow
+~A client with a new irregular heartbeat
+####One of the five rights of delegation is the right circumstance. A client who may change at any moment stays with the nurse. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 3, Delegation and Supervision
+}
+
+::pn-80::A client with diabetes is awake, shaky, sweaty and hungry. What do you do first?{
+~Let the client take a nap
+~Call the family
+=Check the blood sugar
+~Give the next dose of insulin
+####These are signs of low blood sugar. If it is low, give juice and check again. More insulin could be deadly. Source\: Open RN, Nursing Health Promotion, chapter 1, Teaching & Learning; Open RN, Nursing Fundamentals 2e, chapter 1, Scope of Practice
+}
+
+::pn-23::You have pulled the pin of a fire extinguisher. What do you do next?{
+~Sweep from side to side
+~Aim at the top of the flames
+=Aim at the base of the fire
+~Squeeze the handle
+####PASS gives the order\: pull, aim, squeeze, sweep. You aim low, at what is burning. Source\: Open RN, Nursing Fundamentals 2e, chapter 5, Safety
+}
+
+::pn-60::At which angle do you give an injection into the muscle?{
+~15 degrees
+~30 degrees
+~45 degrees
+=90 degrees
+####A straight needle goes through the fat and into the muscle. An injection under the skin takes 45 or 90 degrees. Source\: Open RN, Nursing Skills 2e, chapter 18, Administration of Parenteral Medications
+}
+
+::pn-08::You start your shift with four clients. Whom do you see first?{
+~A client who asks for fresh water
+~A client who waits for her discharge papers
+~A client with knee pain from arthritis, 4 out of 10
+=A client who became short of breath in the last hour
+####A sudden problem comes before one that has been there for a long time, and breathing comes first of all. Source\: Open RN, Nursing Fundamentals 2e, chapter 4, Nursing Process
+}
+
+::pn-33::New parents ask how to lay their baby down to sleep. What do you tell them?{
+=On the back
+~In any position the baby likes
+~On the belly
+~On the side
+####Sleeping on the back lowers the risk of sudden infant death. It holds for every nap and every night. Source\: Open RN, Nursing Health Promotion, chapter 12, Healthy Newborn Care
+}
+
+::pn-51::A client with a urinary catheter goes for a walk. Where do you keep the drainage bag?{
+~On the floor beside the feet
+~At the height of the waist
+=Below the level of the bladder
+~Over the shoulder
+####Urine that flows back into the bladder carries germs with it. Source\: Open RN, Nursing Skills 2e, chapter 21, Facilitation of Elimination
+}
+
+::pn-42::A client with Alzheimer’s disease gets restless every day when it grows dark. What is this called?{
+~A panic attack
+=Sundowning
+~Delirium
+~Aphasia
+####Light in the room, a fixed routine and a quiet evening can help. Source\: Open RN, Nursing Fundamentals 2e, chapter 6, Cognitive Impairments
+}
+
+::pn-71::A pulse oximeter shows 82%. The client breathes calmly, has pink lips and wears dark nail polish. What do you do first?{
+~Write down 82% and go on
+~Turn the alarm off
+=Take the polish off and measure again
+~Start CPR
+####Look at the client before you trust the number. Dark polish and cold hands can both give a false reading. Source\: Open RN, Nursing Skills 2e, chapter 11, Oxygen Therapy
+}
+
+::pn-09::A client fell, and you filled in an incident report. What do you write about that report in the client’s chart?{
+=Nothing, since the chart holds only the facts of the fall and the care
+~A copy of the whole report
+~That a report was made, and its number
+~The names of the staff who are to blame
+####The report helps the facility prevent the next fall. The chart says what you saw, what you did and whom you told. Source\: Open RN, Nursing Fundamentals 2e, chapter 2, Communication
+}
+
+::pn-24::You stick your finger with a used needle. What do you do first?{
+~Ask the client about HIV
+~Fill in the report
+~Finish your round of medicines
+=Wash the finger
+####You wash first and report right after. Treatment against HIV works best when it starts within hours. Source\: Open RN, Nursing Fundamentals 2e, chapter 9, Infection
+}
+
+::pn-61::A client gets morphine after surgery. Which side effect is the most dangerous?{
+=Slow, shallow breathing
+~Constipation
+~Itching
+~Nausea
+####Count the breathing and see how easily the client wakes up before each dose. Naloxone reverses an opioid. Source\: Open RN, Nursing Fundamentals 2e, chapter 11, Comfort
+}
+
+::pn-81::Which signs fit a blood sugar that is too high? Select all that apply.{
+~%50%Great thirst
+~%-50%A cold sweat
+~%-50%Sudden trembling
+~%50%Frequent urination
+####Sugar in the urine draws water with it, so the client passes a lot and gets thirsty. Trembling and sweating fit a low blood sugar. Source\: Open RN, Nursing Skills 2e, chapter 19, Specimen Collection; Open RN, Nursing Health Promotion, chapter 1, Teaching & Learning
+}
+
+::pn-10::You wrote a wrong number in a paper chart. How do you correct it?{
+~Cover it with correction fluid
+=Draw one line through it, write “mistaken entry” and add your initials
+~Erase it and write the right number
+~Take out the page and write it again
+####Everyone must still be able to read what stood there first. Hidden changes make a chart look dishonest. Source\: Open RN, Nursing Fundamentals 2e, chapter 2, Communication
+}
+
+::pn-43::A client hears that his illness cannot be cured and says\: “This can’t be happening.” Which stage of grief is this?{
+~Anger
+~Bargaining
+=Denial
+~Acceptance
+####Denial gives the mind time. You stay near, listen, and do not force the facts on the client. Source\: Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs
+}
+
+::pn-72::A client’s blood pressure is 132/80 lying down and 108/74 after 2 minutes of standing. What does this show?{
+~A mistake with the cuff
+~A normal change
+~High blood pressure
+=Orthostatic hypotension
+####The upper number fell by 24. The client can faint, so let him sit on the edge of the bed before he stands. Source\: Open RN, Nursing Skills 2e, chapter 3, Blood Pressure
+}
+
+::pn-34::One hour after a birth, the mother’s uterus feels soft. It sits above the navel and off to one side. What do you do first?{
+~Give her a cold drink
+=Help her empty her bladder
+~Let her sleep and look again in 4 hours
+~Lay her on her belly
+####A full bladder pushes the uterus up and aside, so it cannot get firm and stop the bleeding. After that you massage it. Source\: Open RN, Nursing Health Promotion, chapter 11, Postpartum Care
+}
+
+::pn-52::A client with a swallowing problem gets thickened liquids and asks for ice in her drink. What do you tell her?{
+~Ice is fine if the pieces are small
+=The ice melts and makes the drink too thin
+~She can have ice when she drinks through a straw
+~She has to thicken the drink herself after that
+####A thin liquid runs down too fast and can get into her lungs. You can chill the drink in the refrigerator. Source\: Open RN, Nursing Assistant, chapter 6, Provide for Basic Nursing Care Needs
+}
+
+::pn-11::You believe that the route of a prescribed drug is not safe for your client. What do you do?{
+~Give it as written, since the prescriber signed it
+~Skip the dose and tell no one
+=Clarify it with the prescriber before you give the drug
+~Give the drug by the route you think is safer
+####You are responsible for what you give. You may not change the route yourself, so you ask first. Source\: Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications
+}
+
+::pn-25::You gave an injection. The needle has no safety cover. What do you do with it?{
+=Put it in the sharps container without recapping it by hand
+~Put the cap back on with both hands
+~Bend the needle and put it in the trash
+~Lay it on the tray until your round is done
+####Most sticks happen between the injection and the container, and above all when someone puts the cap back on. Source\: Open RN, Nursing Skills 2e, chapter 18, Administration of Parenteral Medications
+}
+
+::pn-62::A client takes furosemide each day. Which blood value do you watch most?{
+~Cholesterol
+~Vitamin D
+~Hemoglobin
+=Potassium
+####The drug takes water out of the body, and potassium goes with it. Too little potassium disturbs the heartbeat. Source\: Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems
+}
+
+::pn-82::You change the ostomy bags of four clients. Which stoma do you report?{
+~One that is moist and pink
+=One that is purple
+~One that is moist and bright red
+~One that does not hurt when you touch it
+####Purple, black or pale means that too little blood gets there. A stoma has no nerves for pain, so it does not hurt. Source\: Open RN, Nursing Skills 2e, chapter 21, Facilitation of Elimination
+}
+
+::pn-12::You call the provider and say\: “I think the client is bleeding.” Which part of SBAR is this?{
+~Recommendation
+~Situation
+~Background
+=Assessment
+####Situation is what happens now, and background is the history. Assessment is what you think the problem is. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 7, Collaboration within the Interprofessional Team
+}
+
+::pn-44::A client with mania does not sit down long enough to eat. What do you offer?{
+~Clear liquids only
+~Nothing until the client asks
+~A hot meal with a knife and fork
+=High-calorie finger foods
+####The client burns a lot and does not feel hunger. Food to eat while walking works. Source\: Open RN, Nursing\: Mental Health and Community Concepts, chapter 8, Bipolar Disorders
+}
+
+::pn-73::Three days after hip surgery, one of a client’s calves is painful, red and swollen. What do you do?{
+=Report it at once
+~Rub the calf
+~Put a hot pack on it and wait a day
+~Have the client climb stairs
+####This can be a blood clot. Rubbing or exercise can break it loose, and then it travels to the lungs. Source\: Open RN, Nursing Health Promotion, chapter 9, Antepartum Care
+}
+
+::pn-26::How do you fasten a wrist restraint to the bed?{
+~With a quick-release knot on the side rail
+=With a quick-release knot on the bed frame
+~With tape around the mattress
+~With a double knot on the bed frame
+####In a fire or a code you must free the client in one pull. A side rail moves and can hurt the arm. Source\: Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients
+}
+
+::pn-63::A client who takes lisinopril wants to use a salt substitute. What do you tell her?{
+~To stop the lisinopril first
+~To use as much as she likes
+=Not to use it, because most salt substitutes contain potassium
+~To take it only in the evening
+####Lisinopril is an ACE inhibitor and makes the body keep potassium. Together they can raise it to a dangerous level. Source\: Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems
+}
+
+::pn-35::At what age should an adult with an average risk start screening for colorectal cancer?{
+~30
+=45
+~60
+~75
+####Someone whose parent had colon cancer may start earlier. Source\: Open RN, Nursing Health Promotion, chapter 2, Healthy Lifestyle
+}
+
+::pn-53::At breakfast a client drinks 4 ounces of juice and 8 ounces of milk. How much intake do you record?{
+~120 mL
+~240 mL
+=360 mL
+~480 mL
+####4 and 8 make 12 ounces, and 12 times 30 mL is 360 mL. Source\: Open RN, Nursing Assistant, chapter 5, Provide for Personal Care Needs of Clients
+}
+
+::pn-13::A client signed the consent form for surgery. Now she tells you that she did not understand the risks. What do you do?{
+=Tell the provider before the surgery starts
+~Explain the risks yourself and go on
+~Remind her that she already signed
+~Ask her family to talk with her
+####A signature counts only when the client understands. Explaining the surgery and its risks is the provider’s task. Source\: Open RN, Nursing Fundamentals 2e, chapter 1, Scope of Practice
+}
+
+::pn-83::Why do you weigh a client with heart failure every morning?{
+=Weight gain is often the first sign that fluid builds up
+~To choose the size of the gown
+~Because the heart gets heavier
+~To see whether the client eats enough
+####The weight goes up before the legs swell or the breath gets short. Use the same scale at the same time. Source\: Open RN, Nursing Assistant, chapter 7, Demonstrate Reporting and Documentation of Client Data
+}
+
+::pn-14::A client has a do-not-resuscitate (DNR) order. What does it tell the staff?{
+~To give no pain medicine
+=Not to do CPR if the heart or the breathing stops
+~To move the client to hospice
+~To stop all treatment
+####A DNR order is about CPR only. The client still gets every other treatment and all comfort care. Source\: Open RN, Nursing Fundamentals 2e, chapter 17, Grief and Loss
+}
+
+::pn-45::A client has a panic attack. What do you do?{
+=Stay with the client and speak in short, calm sentences
+~Bring the client to a busy day room
+~Leave the client alone in the dark
+~Explain the client’s test results
+####Being alone makes panic worse, and in a panic nobody can take in long explanations. Source\: Open RN, Nursing\: Mental Health and Community Concepts, chapter 9, Anxiety Disorders
+}
+
+::pn-74::The skin around a client’s IV is swollen and cool, and it hurts. What is this?{
+~An infection
+=Infiltration
+~What you expect on the second day
+~Phlebitis
+####Fluid runs into the tissue. Stop the IV. With phlebitis or an infection the skin is warm and red. Source\: Open RN, Nursing Skills 2e, chapter 23, IV Therapy Management
+}
+
+::pn-27::How often do you take a restraint off to move the joints and look at the skin?{
+=Every 1 to 2 hours
+~Every 4 to 6 hours
+~Once a shift
+~Once a day
+####Without movement and air, the skin breaks down and the joints get stiff within hours. Source\: Open RN, Nursing Assistant, chapter 8, Utilize Principles of Mobility to Assist Clients
+}
+
+::pn-64::A client with chest pain is about to get nitroglycerin. Which drug, if he took it today, makes this dangerous?{
+~Acetaminophen
+~Omeprazole
+~Loratadine
+=Sildenafil
+####Both drugs widen the blood vessels. Together they can drop the blood pressure to a level that kills. Source\: Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems
+}
+
+::pn-15::A client who thinks clearly does not want his morning tablet. What do you do?{
+~Leave the tablet on his table for later
+~Hide the tablet in his breakfast
+=Ask why, respect his choice, and report and chart it
+~Tell him that he has to take it
+####A competent client may say no. His reason, for example nausea, can be something the provider can solve. Source\: Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications
+}
+
+::pn-36::According to the CDC, how much moderate activity, such as fast walking, do adults need each week at the least?{
+~30 minutes
+=150 minutes
+~300 minutes
+~600 minutes
+####That is 30 minutes on 5 days. Two days of muscle training come on top of it. Source\: Open RN, Nursing Health Promotion, chapter 2, Healthy Lifestyle
+}
+
+::pn-54::A client says that his pain is 8 out of 10, but he laughs with his visitor. What do you chart?{
+~That he does not tell the truth
+=Pain 8 out of 10
+~Pain 2 out of 10
+~No pain while he has visitors
+####The client’s own word is the measure. Some people smile or joke to get through the pain. Source\: Open RN, Nursing Fundamentals 2e, chapter 11, Comfort
+}
+
+::pn-84::One side of a client’s face hangs down, and his speech is slurred. It started 10 minutes ago. What do you do?{
+~Ask him to walk to the bathroom
+~Let him rest and look again in an hour
+~Give him water to see how he swallows
+=Call for emergency help and note the time it started
+####These are signs of a stroke. The treatment that opens the blood vessel works only in the first hours. Source\: Open RN, Nursing Assistant, chapter 3, Maintain a Safe Health Care Environment
+}
+
+::pn-46::A client drank a lot every day until his admission this morning. When can the first signs of alcohol withdrawal start?{
+~After 5 to 7 days
+=Within 6 to 36 hours after the last drink
+~After 2 weeks
+~Only when he drinks again
+####Watch for shaking, sweating, nausea and a fast heartbeat. Seizures can follow within 2 days. Source\: Open RN, Nursing\: Mental Health and Community Concepts, chapter 14, Substance Use Disorders
+}
+
+::pn-75::Four potassium results come in. Which one do you report first?{
+=2.9 mEq/L
+~3.7 mEq/L
+~4.2 mEq/L
+~4.9 mEq/L
+####Normal is about 3.5 to 5.0. At 2.9 the client can get a dangerous heart rhythm. Source\: Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems
+}
+
+::pn-16::You see bruises that make you think a resident is being hurt by someone. What does the law ask of you?{
+~To wait until you have proof
+~To ask the family to keep it private
+~To move the resident to another room and say nothing
+=To report what you suspect
+####Nurses must report suspected abuse or neglect. Proving it is the task of the agency that looks into it. Source\: Open RN, Nursing\: Mental Health and Community Concepts, chapter 17, Vulnerable Populations
+}
+
+::pn-28::Which two facts do you check to be sure you have the right client before you give a drug?{
+~Name and room number
+~Room number and bed number
+=Name and date of birth
+~Diagnosis and room number
+####Clients change rooms and beds, so a room number never identifies a person. Source\: Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications
+}
+
+::pn-65::In which way may potassium chloride never be given?{
+=As a fast IV push
+~As a liquid mixed with juice
+~As a slow, diluted IV infusion
+~As a tablet with food
+####A sudden rise in potassium can stop the heart within seconds. Source\: Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes
+}
+
+::pn-17::What does a durable power of attorney for health care let a client do?{
+=Choose a person to make health care decisions when the client cannot
+~Leave money to a relative
+~Agree to one surgery
+~Refuse CPR
+####The person speaks for the client only while the client cannot decide. A DNR order and a will are other papers. Source\: Open RN, Nursing Management and Professional Concepts 2e, chapter 5, Legal Implications
+}
+
+::pn-37::A 2-year-old wants to do everything alone and says “no” all day. Which of Erikson’s stages is this?{
+=Autonomy versus shame and doubt
+~Trust versus mistrust
+~Identity versus role confusion
+~Integrity versus despair
+####Toddlers practice doing things themselves. Small choices, such as the red cup or the blue one, help them. Source\: Open RN, Nursing Health Promotion, chapter 13, Nursing Care for Infancy through Adolescence
+}
+
+::pn-55::A client has had no bowel movement for 6 days. Now liquid stool leaks out. What do you think of?{
+~A stomach virus
+~Too many vegetables
+=Fecal impaction
+~A full bladder
+####Liquid stool can pass around a hard mass. A drug against diarrhea would make it worse, so report it first. Source\: Open RN, Nursing Fundamentals 2e, chapter 16, Elimination
+}
+
+::pn-85::A client coughs a week after abdominal surgery, and bowel comes out through the wound. What is this called?{
+=Evisceration
+~Dehiscence
+~A hernia
+~An abscess
+####Dehiscence means that only the edges come apart. Here you stay with the client, cover the bowel with sterile dressings wet with saline, and call for help. Source\: Open RN, Nursing Skills 2e, chapter 20, Wound Care
+}
+
+::pn-47::A client with depression says that she no longer wants to live. What do you ask?{
+~“Shall we talk about something nicer?”
+~“Did you sleep badly?”
+=“Do you have a plan to end your life?”
+~“How could you do that to your family?”
+####Asking does not put the idea in her head. A plan makes the danger greater, and someone stays with her while you report it. Source\: Open RN, Nursing\: Mental Health and Community Concepts, chapter 1, Foundational Mental Health Concepts; Open RN, Nursing\: Mental Health and Community Concepts, chapter 7, Depressive Disorders
+}
+
+::pn-76::How does a client collect a clean-catch urine sample?{
+~Fill the cup with the first drops
+~Fill the cup with the last drops
+~Pour it from the bedpan into the cup
+=Clean the area, start to urinate into the toilet, stop, and then fill the cup
+####The first urine washes germs of the skin away, and they would spoil the test. Source\: Open RN, Nursing Fundamentals 2e, chapter 16, Elimination
+}
+
+::pn-29::A client may have a seizure. What do you do to keep the client safe? Select all that apply.{
+~%50%Keep the bed in the lowest position
+~%-50%Hold the arms and legs down during a seizure
+~%-50%Put a spoon between the teeth during a seizure
+~%50%Pad the side rails
+####A low bed and soft rails prevent injuries. Things in the mouth break teeth, and holding someone down can break bones. Source\: Open RN, Nursing\: Mental Health and Community Concepts, chapter 14, Substance Use Disorders; Open RN, Nursing Health Promotion, chapter 16, Other Childhood Disorders
+}
+
+::pn-66::A client has taken prednisone every day for a year. He feels well and wants to stop today. What do you tell him?{
+~To take it only when he feels ill
+=Not to stop at once, and to ask the provider
+~To stop today, since he feels well
+~To take a double dose today and then stop
+####After a long time on the drug, the body has stopped making enough of its own hormone. The dose goes down in steps. Source\: Open RN, Nursing Pharmacology 2e, chapter 5, Respiratory System
+}
+
+::pn-18::Which of these breaks a client’s privacy under HIPAA?{
+~Reading the chart of a client in your care
+=Walking away from a computer that shows a chart
+~Giving report to the next nurse in a closed room
+~Telling the RN about a change in your client
+####Anyone who walks past can read the screen. Sharing what the care team needs for the care is allowed. Source\: Open RN, Nursing Fundamentals 2e, chapter 1, Scope of Practice
+}

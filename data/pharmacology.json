@@ -1,0 +1,858 @@
+{
+ "title": "Nursing pharmacology practice test: 50 questions with answers",
+ "source": "https://nursingjobs.now/nursing-pharmacology-practice-test",
+ "license": "CC BY 4.0",
+ "notes": "This is not the exam of an agency, a hospital, Relias or Prophecy, none of which has a part in it. The questions are for practice and never replace the drug's label, your facility's policy or a provider's order.",
+ "questions": [
+  {
+   "id": "rx-01",
+   "question": "The barcode scanner says that the medicine matches the patient. Do you still check who the patient is?",
+   "options": [
+    "No, the scan is enough",
+    "Only before you give an opioid",
+    "Only on the first day",
+    "Yes, with two identifiers"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Ask for the name and date of birth and compare them with the wristband. A wristband can be on the wrong arm.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications"
+   ]
+  },
+  {
+   "id": "rx-11",
+   "question": "A patient has had a dry cough since she started lisinopril. What is the most likely cause?",
+   "options": [
+    "Too little potassium",
+    "The change of season",
+    "The lisinopril",
+    "A clot in the leg"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "It is an ACE inhibitor, and this is a known effect. The provider can choose another kind of drug.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems"
+   ]
+  },
+  {
+   "id": "rx-19",
+   "question": "You draw up regular and NPH insulin in one syringe. Which one goes in first?",
+   "options": [
+    "The NPH insulin",
+    "It makes no difference",
+    "The regular insulin",
+    "Neither, since they may not be mixed"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Clear before cloudy. That way no NPH gets into the vial of regular insulin.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 9, Endocrine System"
+   ]
+  },
+  {
+   "id": "rx-26",
+   "question": "A patient with a fever has orders for a blood culture and an antibiotic. Which comes first?",
+   "options": [
+    "Whichever is ready first",
+    "The antibiotic, if the fever is high",
+    "The blood culture",
+    "The antibiotic"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The antibiotic can hide the germ. Draw the culture at once, so that it does not hold up the first dose.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 3, Antimicrobials"
+   ]
+  },
+  {
+   "id": "rx-33",
+   "question": "What is the most acetaminophen that a healthy adult may take in 24 hours?",
+   "options": [
+    "1,000 mg",
+    "2,000 mg",
+    "4,000 mg",
+    "8,000 mg"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Too much destroys the liver. Older adults and people who drink a lot have a lower limit.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-39",
+   "question": "What is the usual target for the level of phenytoin in the blood?",
+   "options": [
+    "1 to 2 mcg/mL",
+    "10 to 20 mcg/mL",
+    "50 to 60 mcg/mL",
+    "100 to 200 mcg/mL"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The step from helpful to harmful is small. Unsteady walking and jerking eyes can mean too much.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 8, Central Nervous System"
+   ]
+  },
+  {
+   "id": "rx-45",
+   "question": "A patient’s heart beats faster after an albuterol treatment. What is this, most likely?",
+   "options": [
+    "A common side effect of albuterol",
+    "A sign of too little oxygen",
+    "A sign that it did not work",
+    "An allergy to albuterol"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "It usually passes soon. Listen to the lungs and count the pulse before and after each treatment.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 5, Respiratory System"
+   ]
+  },
+  {
+   "id": "rx-02",
+   "question": "Under most facilities’ policy, how far from the scheduled time may you give a time-critical medicine?",
+   "options": [
+    "30 minutes before or after",
+    "Only at the exact minute",
+    "At any time during your shift",
+    "2 hours before or after"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Your facility lists which medicines are time-critical. A medicine given once a day often has a wider window.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications"
+   ]
+  },
+  {
+   "id": "rx-12",
+   "question": "A patient’s lips and tongue swell after his first dose of enalapril. What do you do?",
+   "options": [
+    "Tell him that it goes away by itself",
+    "Give the next dose with food",
+    "Put a cold cloth on and wait an hour",
+    "Call for help and watch the airway"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "This is angioedema. It can close the airway, and he may never take an ACE inhibitor again.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems"
+   ]
+  },
+  {
+   "id": "rx-20",
+   "question": "Which diabetes medicine is often stopped for a scan with iodine contrast in the vein?",
+   "options": [
+    "Insulin glargine",
+    "Glucagon",
+    "Insulin lispro",
+    "Metformin"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "If the contrast harms the kidneys, metformin builds up and can make the blood dangerously acidic. Many hospitals do this only when the kidneys are weak.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 9, Endocrine System"
+   ]
+  },
+  {
+   "id": "rx-27",
+   "question": "A patient once had a severe reaction to penicillin. Which new order do you question before you give it?",
+   "options": [
+    "Doxycycline",
+    "Azithromycin",
+    "Cephalexin",
+    "Vancomycin"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Cephalosporins are related to penicillin. The risk is small, but the provider must know how bad the old reaction was.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 3, Antimicrobials"
+   ]
+  },
+  {
+   "id": "rx-03",
+   "question": "A patient is in the shower when you bring her tablets. What do you do?",
+   "options": [
+    "Chart them as given and leave them there",
+    "Leave them on the table beside her bed",
+    "Keep them with you and come back later",
+    "Ask her roommate to hand them over"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "You must see her take them. Tablets left on a table can be lost, forgotten or taken by somebody else.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications"
+   ]
+  },
+  {
+   "id": "rx-34",
+   "question": "A patient takes Percocet and asks for Tylenol as well. What do you add up first?",
+   "options": [
+    "All the caffeine he had today",
+    "All the acetaminophen he had today",
+    "The hours that he slept",
+    "The glasses of water he drank"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Percocet is oxycodone with acetaminophen, and Tylenol is acetaminophen too.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 10, Analgesics & Musculoskeletal System"
+   ]
+  },
+  {
+   "id": "rx-40",
+   "question": "A 19-year-old starts an antidepressant. What should her family report at once?",
+   "options": [
+    "A dry mouth in the morning",
+    "A better appetite",
+    "A sudden change in mood or behavior",
+    "A few nights of good sleep"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The risk of suicide can rise in young people, above all in the first weeks and after a change of dose.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 8, Central Nervous System"
+   ]
+  },
+  {
+   "id": "rx-46",
+   "question": "A patient with severe high blood pressure has a stuffy nose. Which medicine should he not take?",
+   "options": [
+    "Saline nose spray",
+    "Pseudoephedrine",
+    "Loratadine",
+    "Cough drops"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "It narrows blood vessels everywhere, not only in the nose. Many cold medicines contain it.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 5, Respiratory System"
+   ]
+  },
+  {
+   "id": "rx-13",
+   "question": "Which medicine reverses warfarin?",
+   "options": [
+    "Vitamin K",
+    "Protamine sulfate",
+    "Naloxone",
+    "Flumazenil"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Protamine is for heparin, naloxone for opioids and flumazenil for benzodiazepines.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-04",
+   "question": "A patient has trouble with large tablets. Which one may you crush?",
+   "options": [
+    "An enteric-coated tablet",
+    "An extended-release tablet",
+    "A long-acting tablet",
+    "A plain tablet without a coating"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Crushing the others changes how the medicine works, and a whole day’s dose can come at once. Look at the “do not crush” list first.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications"
+   ]
+  },
+  {
+   "id": "rx-21",
+   "question": "When does a patient take regular (not extended-release) glipizide?",
+   "options": [
+    "30 minutes before a meal",
+    "Only when the blood sugar is high",
+    "At bedtime, without food",
+    "2 hours after a meal"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "It makes the body release insulin. Without the meal, the blood sugar can fall too low. The extended-release kind goes with breakfast.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 9, Endocrine System"
+   ]
+  },
+  {
+   "id": "rx-28",
+   "question": "Which parts of the body can gentamicin harm most?",
+   "options": [
+    "The skin and the hair",
+    "The eyes and the teeth",
+    "The joints and the bones",
+    "The kidneys and the ears"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Watch the creatinine and the amount of urine, and ask about ringing in the ears.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 3, Antimicrobials"
+   ]
+  },
+  {
+   "id": "rx-35",
+   "question": "Who may press the button of a PCA pump?",
+   "options": [
+    "Only the patient",
+    "The nurse, while she sleeps",
+    "Anyone who sees that she is in pain",
+    "The patient or her family"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A patient who gets too sleepy stops pressing. That protection is gone when somebody else does it for her.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 10, Analgesics & Musculoskeletal System"
+   ]
+  },
+  {
+   "id": "rx-41",
+   "question": "A patient on fluoxetine gets a second drug that raises serotonin. Hours later he is confused, shaking and hot. What do you suspect?",
+   "options": [
+    "Serotonin syndrome",
+    "An infection of the lungs",
+    "Withdrawal from caffeine",
+    "A low blood sugar"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Stop both drugs and call the provider now. It can become deadly within hours.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-47",
+   "question": "When does a patient take sucralfate?",
+   "options": [
+    "Right after a meal",
+    "Together with an antacid",
+    "1 hour before a meal",
+    "During a meal"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "It lays a coat over the ulcer before the food comes.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 7, Gastrointestinal System"
+   ]
+  },
+  {
+   "id": "rx-14",
+   "question": "What is the usual target INR for a patient on warfarin?",
+   "options": [
+    "0.5 to 1.0",
+    "2.0 to 3.0",
+    "4.0 to 5.0",
+    "6.0 to 7.0"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Below the target a clot forms more easily, and above it the patient bleeds more easily. Some heart valves need a higher target.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-05",
+   "question": "You give three medicines through a feeding tube. How?",
+   "options": [
+    "One at a time, with water in between",
+    "Mixed into the feeding",
+    "All at once, and then water",
+    "Mixed together in one syringe"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Mixed medicines can react with each other and block the tube.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 15, Administration of Enteral Medications"
+   ]
+  },
+  {
+   "id": "rx-22",
+   "question": "A patient with a blood sugar of 42 is confused and cannot swallow. She has no IV line. What do you give?",
+   "options": [
+    "Orange juice",
+    "Glucagon",
+    "Insulin",
+    "A glucose tablet"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Never put food or drink in the mouth of someone who cannot swallow. Turn her on her side, since glucagon can make her vomit.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-29",
+   "question": "During a vancomycin infusion, a patient’s face and chest turn red and itch. He breathes well, and his blood pressure is normal. What is the most likely cause?",
+   "options": [
+    "The infusion runs too fast",
+    "The infection is getting worse",
+    "The vein is too small",
+    "The dose is too low"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Stop it and call the provider, who may order it again at a slower rate. Wheezing or a falling blood pressure points to an allergy.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 3, Antimicrobials"
+   ]
+  },
+  {
+   "id": "rx-06",
+   "question": "You have to put the cap back on a clean needle. How?",
+   "options": [
+    "Use both hands and thick gloves",
+    "Scoop the cap up with one hand",
+    "Hold the cap in your other hand",
+    "Ask a colleague to hold the cap"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Two hands are how people stick themselves. A used needle goes straight into the sharps container.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 18, Administration of Parenteral Medications"
+   ]
+  },
+  {
+   "id": "rx-15",
+   "question": "A patient on warfarin loves spinach. What do you tell her?",
+   "options": [
+    "Eat it only on the day of your blood test",
+    "Never eat it again",
+    "Eat about the same amount each week",
+    "Eat as much of it as you can"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Spinach is rich in vitamin K, which works against warfarin. A steady amount keeps the INR steady.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-36",
+   "question": "Which medicine can reverse a benzodiazepine such as lorazepam?",
+   "options": [
+    "Atropine",
+    "Naloxone",
+    "Vitamin K",
+    "Flumazenil"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "It can cause a seizure in a patient who has taken benzodiazepines for a long time.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 8, Central Nervous System"
+   ]
+  },
+  {
+   "id": "rx-42",
+   "question": "A patient on haloperidol has a high fever, stiff muscles and a changing blood pressure. What do you suspect?",
+   "options": [
+    "An ordinary flu",
+    "Neuroleptic malignant syndrome",
+    "Tardive dyskinesia",
+    "A panic attack"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "This is an emergency. Hold the haloperidol and call the provider at once.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 8, Central Nervous System"
+   ]
+  },
+  {
+   "id": "rx-48",
+   "question": "Why should a patient not take an antacid together with ciprofloxacin?",
+   "options": [
+    "The antacid stops working",
+    "The two together cause a fever",
+    "The antibiotic works too fast",
+    "Less of the antibiotic is absorbed"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Then the infection is treated with too little. Ask the pharmacist how many hours to leave between them.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 3, Antimicrobials"
+   ]
+  },
+  {
+   "id": "rx-23",
+   "question": "How soon does insulin lispro (Humalog) start to work?",
+   "options": [
+    "In 15 to 30 minutes",
+    "In 2 to 4 hours",
+    "In 6 to 8 hours",
+    "After a full day"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The meal must be there. A patient who gets it and does not eat can become hypoglycemic.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-30",
+   "question": "What do you tell a patient who starts tetracycline?",
+   "options": [
+    "Stop as soon as you feel better",
+    "Protect your skin from the sun",
+    "Take it with a glass of milk",
+    "Take it with an antacid"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The skin burns faster on this drug. Milk and antacids keep it from being absorbed.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 3, Antimicrobials"
+   ]
+  },
+  {
+   "id": "rx-07",
+   "question": "Which of these is a high-alert medicine?",
+   "options": [
+    "Docusate",
+    "Loratadine",
+    "Insulin",
+    "Vitamin D"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "High-alert medicines do the most harm when something goes wrong. Heparin and opioids belong to them too.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-16",
+   "question": "Which blood test guides the rate of a heparin drip?",
+   "options": [
+    "The INR",
+    "The A1c",
+    "The troponin",
+    "The aPTT"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Some hospitals use the anti-Xa level instead. The INR belongs to warfarin.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems"
+   ]
+  },
+  {
+   "id": "rx-08",
+   "question": "You gave a patient the wrong dose. You have checked on her, and she is stable. What do you do next?",
+   "options": [
+    "Give less at the next dose",
+    "Tell nobody, because she is stable",
+    "Wait and see whether anything happens",
+    "Tell the provider and file a report"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The provider decides what to watch for. The report helps to keep the same mistake from happening again.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-37",
+   "question": "A patient goes home with lorazepam. What must he avoid?",
+   "options": [
+    "Alcohol",
+    "Milk",
+    "Green vegetables",
+    "Salt"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Both slow the brain and the breathing. Together they can stop it. The same goes for opioids.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-43",
+   "question": "When does a child take methylphenidate for ADHD?",
+   "options": [
+    "At bedtime",
+    "After dinner",
+    "In the morning",
+    "Whenever he feels restless"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Taken late in the day, it keeps him awake.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-49",
+   "question": "What do you tell a patient who takes diphenhydramine for an allergy?",
+   "options": [
+    "Do not drive, since it can make you sleepy",
+    "Take it before work to stay awake",
+    "Drink a glass of wine with it",
+    "Expect your blood sugar to rise"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Older adults can also become confused and fall.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 5, Respiratory System"
+   ]
+  },
+  {
+   "id": "rx-24",
+   "question": "Which insulin works evenly for about 24 hours, without a clear peak?",
+   "options": [
+    "Insulin lispro",
+    "NPH insulin",
+    "Regular insulin",
+    "Insulin glargine"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "It covers the time between meals and the night. A patient may still need rapid-acting insulin with food.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 9, Endocrine System"
+   ]
+  },
+  {
+   "id": "rx-31",
+   "question": "A patient on ciprofloxacin suddenly has pain above her heel. What do you do?",
+   "options": [
+    "Have her stretch the leg",
+    "Give the next dose with food",
+    "Hold the next dose and call the provider",
+    "Put a heating pad on it and wait"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "This class of drugs can tear a tendon, most often the Achilles tendon. She rests the leg until it has been looked at.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 1, Pharmacokinetics & Pharmacodynamics"
+   ]
+  },
+  {
+   "id": "rx-17",
+   "question": "A patient with diabetes starts a beta-blocker. What do you warn him about?",
+   "options": [
+    "It works only when taken with milk",
+    "It can hide the signs of low blood sugar",
+    "It makes the heart beat faster",
+    "It makes his insulin unnecessary"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "He may not feel the shaking and the racing heart. He should check his blood sugar more often, and take sweating as a sign.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 4, Autonomic Nervous System"
+   ]
+  },
+  {
+   "id": "rx-09",
+   "question": "Which site is recommended for an injection into the muscle of an adult, when it is not a vaccine?",
+   "options": [
+    "The side of the hip (ventrogluteal)",
+    "The inside of the forearm",
+    "The upper arm (deltoid)",
+    "The belly"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The muscle is thick there, away from large nerves and vessels. The upper arm is for vaccines and small amounts.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 18, Administration of Parenteral Medications"
+   ]
+  },
+  {
+   "id": "rx-38",
+   "question": "Why does a teenager with the flu not get aspirin?",
+   "options": [
+    "It stains the teeth",
+    "It can lead to Reye’s syndrome",
+    "It works only in adults",
+    "It makes the flu last longer"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "This is rare, and it swells the liver and the brain. Acetaminophen or ibuprofen is the usual choice.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 10, Analgesics & Musculoskeletal System"
+   ]
+  },
+  {
+   "id": "rx-44",
+   "question": "A patient with Parkinson’s disease takes carbidopa with levodopa. What does the carbidopa do?",
+   "options": [
+    "It helps the patient sleep at night",
+    "It keeps the blood pressure up",
+    "It protects the lining of the stomach",
+    "It lets more levodopa reach the brain"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Without it, much of the levodopa is broken down on the way.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-50",
+   "question": "A patient starts an opioid for pain after surgery. Which side effect do you work against from the first day?",
+   "options": [
+    "Ringing in the ears",
+    "Constipation",
+    "Weight gain",
+    "Hair loss"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Water, walking and fiber help, and most patients also need a laxative. The body does not get used to this effect.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-25",
+   "question": "From which part of the body is insulin absorbed fastest?",
+   "options": [
+    "The abdomen",
+    "The thigh",
+    "The buttock",
+    "The upper arm"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Stay in one region, so that it works the same each day, and move the spot a little every time.",
+   "sources": [
+    "Open RN, Nursing Skills 2e, chapter 18, Administration of Parenteral Medications"
+   ]
+  },
+  {
+   "id": "rx-32",
+   "question": "A patient feels well after four of ten days on an antibiotic and wants to stop. Why should he ask his provider first?",
+   "options": [
+    "He would become allergic to it",
+    "The next antibiotic would cost more",
+    "The pills cannot go back to the pharmacy",
+    "The infection may not be cured yet"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Feeling well comes before the last germs are gone. The provider may shorten the course, but should be the one to decide.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 3, Antimicrobials"
+   ]
+  },
+  {
+   "id": "rx-18",
+   "question": "Which blood value can rise too high in a patient on spironolactone?",
+   "options": [
+    "Albumin",
+    "Potassium",
+    "Calcium",
+    "Hemoglobin"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Unlike furosemide, it keeps potassium in the body. ACE inhibitors and salt substitutes add to it.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "rx-10",
+   "question": "What is the point of writing drug names as predniSONE and prednisoLONE?",
+   "options": [
+    "To show which one costs more",
+    "To tell names that look alike apart",
+    "To show which one is for children",
+    "To mark drugs that need a second nurse"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "This is called tall man lettering. Read the whole name, and check it against the order.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 2, Legal/Ethical"
+   ]
+  }
+ ]
+}

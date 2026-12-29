@@ -1,0 +1,1033 @@
+{
+ "title": "Med-surg practice test: 60 questions with answers",
+ "source": "https://nursingjobs.now/med-surg-practice-test",
+ "license": "CC BY 4.0",
+ "notes": "This is not the exam of an agency, a hospital, Relias or Prophecy, none of which has a part in it. The questions are for practice and never replace your facility's policy or a provider's order.",
+ "questions": [
+  {
+   "id": "ms-01",
+   "question": "A client with heart failure weighs 5 pounds more than three days ago. What does this most likely mean?",
+   "options": [
+    "The client is eating too much",
+    "The scale needs a new battery",
+    "The heart failure is getting better",
+    "The body is holding on to fluid"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Weight shows fluid sooner than swollen legs do. Weigh at the same time each day, and report a sudden gain.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 5, Cardiovascular Alterations"
+   ]
+  },
+  {
+   "id": "ms-17",
+   "question": "You ask a client questions before surgery. Which answer goes to the anesthesia team at once?",
+   "options": [
+    "“My brother got a very high fever from anesthesia.”",
+    "“I take a vitamin every day.”",
+    "“I am afraid of needles.”",
+    "“I had my tonsils out as a child.”"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Malignant hyperthermia runs in families and can kill. The team can choose drugs that do not set it off.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 2, Perioperative Care"
+   ]
+  },
+  {
+   "id": "ms-30",
+   "question": "A client’s blood sugar is 58, and he is awake and can swallow. What do you do?",
+   "options": [
+    "Give the next dose of insulin",
+    "Give 15 grams of sugar and check again after 15 minutes",
+    "Give 15 grams of sugar and check again before the next meal",
+    "Give a sandwich with cheese and check again in 2 hours"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Half a cup of juice holds about 15 grams. Fat in food slows the sugar down.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 7, Endocrine Alterations"
+   ]
+  },
+  {
+   "id": "ms-11",
+   "question": "Which blood gas do you expect in a client with severe COPD?",
+   "options": [
+    "High oxygen and high carbon dioxide",
+    "Low oxygen and low carbon dioxide",
+    "Low oxygen and high carbon dioxide",
+    "High oxygen and low carbon dioxide"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Air gets trapped in the lungs, so carbon dioxide stays behind. Compare each result with the client’s own usual values.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 6, Respiratory Alterations"
+   ]
+  },
+  {
+   "id": "ms-24",
+   "question": "You start a blood transfusion. How long do you stay with the client at the least?",
+   "options": [
+    "The first 5 minutes",
+    "The first 15 minutes",
+    "The first hour",
+    "Until the bag is empty"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Most reactions start then, while the blood still runs slowly.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 3, Hematological Alterations"
+   ]
+  },
+  {
+   "id": "ms-37",
+   "question": "A client has an AV fistula for dialysis in his left arm. Where do you take his blood pressure?",
+   "options": [
+    "On the right arm",
+    "On the left arm, above the fistula",
+    "On the left arm, below the fistula",
+    "On either arm, if you are quick"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Pressure on that arm can make the fistula clot. The same goes for blood draws and IV lines.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 8, Renal and Urinary System Alterations"
+   ]
+  },
+  {
+   "id": "ms-43",
+   "question": "A client has a head injury and rising pressure in the skull. How do you place the bed?",
+   "options": [
+    "Flat, without a pillow",
+    "Feet higher than the head",
+    "Head up about 30 degrees",
+    "Flat on the injured side"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "This helps blood drain from the brain. Keep the neck straight, the room quiet and the light low.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 9, Nervous System Alterations"
+   ]
+  },
+  {
+   "id": "ms-49",
+   "question": "A client waits for surgery for appendicitis. Now his whole belly is hard, and his fever is 39.6 °C (103.3 °F). What do you suspect?",
+   "options": [
+    "The appendix has burst",
+    "The appendicitis is healing",
+    "He is constipated",
+    "He is nervous about the surgery"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The pain may even ease for a short time when it bursts. Call the surgeon now, and give nothing by mouth.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 11, Gastrointestinal System Alterations"
+   ]
+  },
+  {
+   "id": "ms-57",
+   "question": "A client got morphine an hour ago. You can hardly wake her, and she breathes 8 times a minute. What do you do about the next dose?",
+   "options": [
+    "Hold it, call for help and have naloxone ready",
+    "Give it with a sleeping pill",
+    "Give half of it",
+    "Give it, because pain needs treatment"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Sleepiness comes before slow breathing, so check both before every dose.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 11, Comfort"
+   ]
+  },
+  {
+   "id": "ms-02",
+   "question": "You count the pulse for a full minute before you give digoxin. Below which rate do you hold it and call the provider, unless the order says otherwise?",
+   "options": [
+    "50",
+    "60",
+    "70",
+    "80"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Digoxin slows the heart further.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "ms-54",
+   "question": "A client has a new cast on his lower leg. His pain gets worse in spite of the medicine, and his toes tingle. What do you do?",
+   "options": [
+    "Tell him that this is normal on the first day",
+    "Call the provider now",
+    "Give the next dose early and wait",
+    "Raise the leg on three pillows"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Pressure inside the muscle may be cutting off the blood. Within hours the damage can become permanent.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 10, Musculoskeletal System Alterations"
+   ]
+  },
+  {
+   "id": "ms-18",
+   "question": "What is the nurse’s part when a client signs the consent form for surgery?",
+   "options": [
+    "Signing for a client who hesitates",
+    "Witnessing the signature",
+    "Explaining the risks of the operation",
+    "Deciding whether the client needs surgery"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Explaining the operation and getting consent is the surgeon’s job. If the client still has questions, call the surgeon before anything is signed.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 2, Perioperative Care"
+   ]
+  },
+  {
+   "id": "ms-31",
+   "question": "Which client with type 1 diabetes most likely has ketoacidosis?",
+   "options": [
+    "One who is sweaty and shaky, with a blood sugar of 52",
+    "One with sore feet and a blood sugar of 140",
+    "One with deep, fast breathing, a fruity breath and a blood sugar of 480",
+    "One who sleeps well, with a blood sugar of 110"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The deep breathing blows off acid. Sweating and shaking fit a low blood sugar.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 7, Endocrine Alterations"
+   ]
+  },
+  {
+   "id": "ms-03",
+   "question": "A client takes digoxin and furosemide. Which lab value makes digoxin poisoning more likely?",
+   "options": [
+    "A low white blood cell count",
+    "A high potassium",
+    "A low potassium",
+    "A high sodium"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Furosemide washes potassium out with the urine. Nausea and seeing yellow or blurred can be the first signs of too much digoxin.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "ms-12",
+   "question": "A client with COPD gets short of breath while he dresses. Which way of breathing do you teach him?",
+   "options": [
+    "In through the mouth and out through the nose, as fast as he can",
+    "Fast and shallow through the mouth",
+    "In deeply, then hold it as long as he can",
+    "In through the nose, then slowly out through pursed lips"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Pursed lips keep the small airways open longer, so more of the trapped air gets out.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 6, Respiratory Alterations"
+   ]
+  },
+  {
+   "id": "ms-25",
+   "question": "Ten minutes into a transfusion, the client shivers and says that his chest feels tight. What do you do first?",
+   "options": [
+    "Stop the transfusion",
+    "Slow the transfusion down",
+    "Give a warm blanket and wait",
+    "Call the blood bank"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Every drop more can make a reaction worse. Then change the tubing, keep the vein open, and call the provider and the blood bank.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 3, Hematological Alterations"
+   ]
+  },
+  {
+   "id": "ms-38",
+   "question": "What do you feel and hear over an AV fistula that works?",
+   "options": [
+    "A cold, hard lump and silence",
+    "A vibration and a whooshing sound",
+    "A pulse that comes and goes with breathing",
+    "Nothing at all"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "They are called the thrill and the bruit. If they are gone, the fistula may have clotted, so report it at once.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 8, Renal and Urinary System Alterations"
+   ]
+  },
+  {
+   "id": "ms-44",
+   "question": "A client whose spinal cord is injured at T4 has a pounding headache and a blood pressure of 220/118. What do you do first?",
+   "options": [
+    "Give a pain tablet and come back in an hour",
+    "Close the curtains and let him sleep",
+    "Lay him flat and raise his legs",
+    "Sit him up and look for a full bladder"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "This is autonomic dysreflexia. Something below the injury sets it off, most often a full bladder or bowel, and it can cause a stroke.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 9, Nervous System Alterations"
+   ]
+  },
+  {
+   "id": "ms-50",
+   "question": "A client with cirrhosis vomits bright red blood. Where does it most likely come from?",
+   "options": [
+    "The appendix",
+    "Swollen veins in the esophagus",
+    "The gallbladder",
+    "The gums"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Blood backs up behind the scarred liver and swells these veins, called varices. Protect the airway and call for help.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 11, Gastrointestinal System Alterations"
+   ]
+  },
+  {
+   "id": "ms-04",
+   "question": "A client came in with chest pain. Which lab value tells you most clearly that heart muscle has died?",
+   "options": [
+    "Myoglobin",
+    "LDL cholesterol",
+    "BNP",
+    "Troponin"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Myoglobin also comes from other muscles. BNP points to heart failure.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 5, Cardiovascular Alterations"
+   ]
+  },
+  {
+   "id": "ms-19",
+   "question": "Until how long before surgery may most clients drink clear liquids?",
+   "options": [
+    "2 hours",
+    "4 hours",
+    "8 hours",
+    "12 hours"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Food takes longer to leave the stomach, 6 to 8 hours or more. The order for this client decides.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 2, Perioperative Care"
+   ]
+  },
+  {
+   "id": "ms-32",
+   "question": "A client with ketoacidosis gets IV insulin and fluids. Which electrolyte needs the closest watch, because it can stop the heart?",
+   "options": [
+    "Calcium",
+    "Phosphorus",
+    "Chloride",
+    "Potassium"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "It is often high at the start and falls quickly once insulin moves it into the cells.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 7, Endocrine Alterations"
+   ]
+  },
+  {
+   "id": "ms-58",
+   "question": "The lab has not yet drawn the vancomycin trough, and the next dose is due now. What do you do?",
+   "options": [
+    "Give the dose, then have the trough drawn",
+    "Have the trough drawn, then give the dose",
+    "Skip the dose for today",
+    "Give half of the dose"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The trough shows the lowest level in the blood. Too much vancomycin harms the kidneys and the hearing.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, answer key",
+    "Open RN, Nursing Pharmacology 2e, chapter 3, Antimicrobials"
+   ]
+  },
+  {
+   "id": "ms-13",
+   "question": "Which inhaler does a client use during an asthma attack?",
+   "options": [
+    "Albuterol",
+    "Fluticasone",
+    "Budesonide",
+    "Salmeterol"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Albuterol opens the airways within minutes. The others are taken every day to prevent attacks.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 6, Respiratory Alterations"
+   ]
+  },
+  {
+   "id": "ms-26",
+   "question": "Which fluid may run through the same line as red blood cells?",
+   "options": [
+    "Lactated Ringer’s",
+    "0.9% normal saline",
+    "Any clear fluid",
+    "Dextrose 5% in water"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Dextrose makes red cells burst, and the calcium in lactated Ringer’s can make the blood clot.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 3, Hematological Alterations"
+   ]
+  },
+  {
+   "id": "ms-39",
+   "question": "A client’s kidneys failed this week, and her potassium is 6.9. What is the greatest danger?",
+   "options": [
+    "Weak bones",
+    "A fever",
+    "A deadly heart rhythm",
+    "A stroke"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Put her on a heart monitor and call the provider. Tall, narrow T waves can be the first sign.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 8, Renal and Urinary System Alterations"
+   ]
+  },
+  {
+   "id": "ms-45",
+   "question": "From how long on is a seizure an emergency that needs medicine right away?",
+   "options": [
+    "More than 1 minute",
+    "More than 5 minutes",
+    "More than 15 minutes",
+    "More than 30 minutes"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "It is unlikely to stop on its own by then. Keep the client on the side, and note when it started.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 9, Nervous System Alterations"
+   ]
+  },
+  {
+   "id": "ms-05",
+   "question": "Which client has unstable angina?",
+   "options": [
+    "One whose chest pain goes on after rest and nitroglycerin",
+    "One whose chest hurts when you press on a rib",
+    "One whose chest burns after a large meal",
+    "One whose chest hurts on the stairs and stops when he sits down"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Pain that rest does not end can be the start of a heart attack. Get help now.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 5, Cardiovascular Alterations"
+   ]
+  },
+  {
+   "id": "ms-20",
+   "question": "You take out a client’s urinary catheter after surgery. Within how many hours at the latest should she urinate?",
+   "options": [
+    "2 hours",
+    "8 hours",
+    "16 hours",
+    "24 hours"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "After that, look for a full bladder with a scan and call the provider.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 2, Perioperative Care"
+   ]
+  },
+  {
+   "id": "ms-33",
+   "question": "A client with Graves’ disease has a temperature of 40.4 °C (104.7 °F), a pulse of 156, and is confused. What do you suspect?",
+   "options": [
+    "Thyroid storm",
+    "A side effect of a flu shot",
+    "Myxedema coma",
+    "Low blood sugar"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "This is an emergency. Myxedema coma comes from too little thyroid hormone and makes the client cold and slow.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 7, Endocrine Alterations"
+   ]
+  },
+  {
+   "id": "ms-51",
+   "question": "A client with severe liver disease becomes confused, and his hands flap when he stretches out his arms. Which lab value is likely high?",
+   "options": [
+    "Glucose",
+    "Albumin",
+    "Ammonia",
+    "Platelets"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A sick liver does not clear ammonia, and it reaches the brain. Keep the client safe from falls.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 11, Gastrointestinal System Alterations"
+   ]
+  },
+  {
+   "id": "ms-55",
+   "question": "Which broken bone carries the highest risk of a fat embolism?",
+   "options": [
+    "A finger",
+    "The nose",
+    "The thigh bone",
+    "A bone in the wrist"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Fat from the marrow of a large bone gets into the blood. Watch for short breath, confusion and tiny red spots on the chest in the first three days.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 10, Musculoskeletal System Alterations"
+   ]
+  },
+  {
+   "id": "ms-06",
+   "question": "Which lab value do you use to adjust an IV heparin drip?",
+   "options": [
+    "Potassium",
+    "INR",
+    "aPTT",
+    "Hemoglobin"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The INR is for warfarin. Follow your facility’s heparin protocol for each change.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems"
+   ]
+  },
+  {
+   "id": "ms-14",
+   "question": "You hear a high-pitched sound each time a client breathes in, and none when she breathes out. What is it?",
+   "options": [
+    "Fine crackles",
+    "Stridor",
+    "A pleural rub",
+    "A wheeze"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Stridor comes from a narrow upper airway. That airway can close, so call for help at once.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 6, Respiratory Alterations"
+   ]
+  },
+  {
+   "id": "ms-27",
+   "question": "Which vital signs are an early warning of sepsis?",
+   "options": [
+    "Temperature 37.2 °C (99.0 °F), pulse 80, 18 breaths a minute",
+    "Temperature 37.0 °C (98.6 °F), pulse 72, 16 breaths a minute",
+    "Temperature 36.8 °C (98.2 °F), pulse 64, 14 breaths a minute",
+    "Temperature 38.6 °C (101.5 °F), pulse 108, 24 breaths a minute"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Fever, a fast pulse and fast breathing together need a call now, before the blood pressure falls.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 3, Hematological Alterations"
+   ]
+  },
+  {
+   "id": "ms-40",
+   "question": "What does a kidney-friendly diet limit? Select all that apply.",
+   "options": [
+    "Vitamin C",
+    "Potassium",
+    "Fiber",
+    "Sodium",
+    "Phosphorus"
+   ],
+   "right": [
+    1,
+    3,
+    4
+   ],
+   "reason": "Failing kidneys cannot get rid of these. Protein is often limited too, but less strictly once a client is on dialysis.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 8, Renal and Urinary System Alterations"
+   ]
+  },
+  {
+   "id": "ms-46",
+   "question": "A client has a severe headache, a stiff neck and a high fever. The provider suspects bacterial meningitis, and the germ is not known yet. Which precautions do you start?",
+   "options": [
+    "Airborne",
+    "Droplet",
+    "Contact",
+    "None beyond standard precautions"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Wear a mask in the room. They usually end after 24 hours of the right antibiotic, as your facility’s policy says.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 9, Nervous System Alterations"
+   ]
+  },
+  {
+   "id": "ms-59",
+   "question": "You come on shift. Which client do you see first?",
+   "options": [
+    "One who wants to know when he goes home",
+    "One with knee pain, 6 out of 10",
+    "One whose lips have started to swell after a new antibiotic",
+    "One with a wound dressing due in an hour"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "A swelling airway can close within minutes. Airway comes first, then breathing, then circulation.",
+   "sources": [
+    "Open RN, Nursing Management and Professional Concepts 2e, chapter 2, Prioritization"
+   ]
+  },
+  {
+   "id": "ms-21",
+   "question": "What tells you best that the bowel works again after abdominal surgery?",
+   "options": [
+    "The belly does not hurt",
+    "The client feels hungry",
+    "You hear bowel sounds in one spot",
+    "The client passes gas or stool"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Bowel sounds alone say little about whether anything moves through.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 2, Perioperative Care"
+   ]
+  },
+  {
+   "id": "ms-34",
+   "question": "A client took a high dose of prednisone for a year and stopped it from one day to the next. What do you fear?",
+   "options": [
+    "A blood sugar that is too high",
+    "A crisis from too little cortisol",
+    "A thyroid storm",
+    "A gout attack"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Her own adrenal glands have stopped making enough. Watch for low blood pressure, weakness and vomiting. Steroids are reduced step by step.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 7, Endocrine Alterations"
+   ]
+  },
+  {
+   "id": "ms-07",
+   "question": "A client on an IV heparin drip starts to bleed heavily. Which drug reverses heparin?",
+   "options": [
+    "Vitamin K",
+    "Naloxone",
+    "Protamine sulfate",
+    "Flumazenil"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Vitamin K reverses warfarin. Naloxone is for opioids and flumazenil for benzodiazepines.",
+   "sources": [
+    "Open RN, Nursing Pharmacology 2e, chapter 6, Cardiovascular & Renal Systems",
+    "Open RN, Nursing Pharmacology 2e, answer key"
+   ]
+  },
+  {
+   "id": "ms-52",
+   "question": "Where does a client with acute pancreatitis usually feel the pain?",
+   "options": [
+    "In the lower right belly",
+    "Around the navel, in waves",
+    "In the left lower belly",
+    "In the upper belly, going through to the back"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The lower right fits the appendix, and the lower left fits diverticulitis.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 11, Gastrointestinal System Alterations"
+   ]
+  },
+  {
+   "id": "ms-08",
+   "question": "What do you teach a client on warfarin about leafy green vegetables?",
+   "options": [
+    "Eat as many as you can",
+    "Eat them only on the day of a blood test",
+    "Never eat them again",
+    "Eat about the same amount from week to week"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "They hold vitamin K, which works against warfarin. A sudden change moves the INR.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 3, Hematological Alterations"
+   ]
+  },
+  {
+   "id": "ms-15",
+   "question": "A client with a chest injury has a tension pneumothorax and can hardly breathe. What does he need now?",
+   "options": [
+    "A bed flat on his back until the pain is gone",
+    "A chest X-ray before anything else",
+    "A needle or a chest tube to let the trapped air out",
+    "A cough medicine"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The trapped air presses on the lung and the heart. Waiting for a picture can cost the client’s life.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 6, Respiratory Alterations"
+   ]
+  },
+  {
+   "id": "ms-28",
+   "question": "An 84-year-old with a urinary tract infection becomes drowsy, and her blood pressure falls. What do you suspect?",
+   "options": [
+    "A normal effect of age",
+    "Low blood sugar from the antibiotic",
+    "Dementia",
+    "Sepsis"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "In older people the infection often gets into the blood without a high fever.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 8, Renal and Urinary System Alterations"
+   ]
+  },
+  {
+   "id": "ms-41",
+   "question": "A nasogastric tube has drained a client’s stomach for three days. Which problem do you look for in the blood gas?",
+   "options": [
+    "Metabolic alkalosis",
+    "Respiratory acidosis",
+    "Respiratory alkalosis",
+    "Metabolic acidosis"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The suction takes stomach acid away. Diarrhea does the opposite, because it takes base away.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 8, Renal and Urinary System Alterations"
+   ]
+  },
+  {
+   "id": "ms-47",
+   "question": "A client with myasthenia gravis gets weaker by the hour. What do you check first?",
+   "options": [
+    "Whether she can read",
+    "Whether her feet are warm",
+    "Whether she can breathe and swallow",
+    "Whether she can lift her arms"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The disease can reach the muscles for breathing. Keep suction and a breathing bag at the bedside.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 9, Nervous System Alterations"
+   ]
+  },
+  {
+   "id": "ms-22",
+   "question": "Two days after surgery, one of a client’s calves is red, swollen and painful. What do you do?",
+   "options": [
+    "Massage the calf",
+    "Have him walk the hall to loosen it",
+    "Report it, and do not rub the leg",
+    "Look at it again tomorrow"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "These are signs of a clot. Rubbing the leg could send it to the lungs.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 2, Perioperative Care"
+   ]
+  },
+  {
+   "id": "ms-35",
+   "question": "The day after thyroid surgery, a client’s lips and fingers tingle. Which lab value do you want?",
+   "options": [
+    "Glucose",
+    "Hemoglobin",
+    "Calcium",
+    "Sodium"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "The small glands behind the thyroid keep calcium up, and surgery can remove or bruise them. Very low calcium can bring on spasms that close the airway.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 7, Endocrine Alterations"
+   ]
+  },
+  {
+   "id": "ms-56",
+   "question": "A client with diabetes has a deep ulcer on his foot that does not heal. Which complication do you watch for?",
+   "options": [
+    "Gout in the big toe",
+    "A broken hip",
+    "A clot in the lung",
+    "An infection of the bone"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "It is called osteomyelitis. It needs weeks of antibiotics, and sometimes surgery.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 10, Musculoskeletal System Alterations"
+   ]
+  },
+  {
+   "id": "ms-09",
+   "question": "A client’s calves cramp when he walks and stop hurting when he rests. His feet are cool, with weak pulses. What fits best?",
+   "options": [
+    "Peripheral artery disease",
+    "Gout",
+    "Deep vein thrombosis",
+    "Weak leg veins"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Too little blood gets through the narrowed arteries once the muscles work. A clot in a vein makes one leg warm and swollen instead.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 5, Cardiovascular Alterations"
+   ]
+  },
+  {
+   "id": "ms-60",
+   "question": "Which client’s meal do you not leave to a nursing assistant?",
+   "options": [
+    "One who eats slowly and swallows well",
+    "One with a broken arm who needs her food cut",
+    "One who is blind and healthy otherwise",
+    "One who had a stroke yesterday and coughs when he drinks"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "He may breathe food into his lungs. He needs a swallow test first.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 1, Leadership Principles"
+   ]
+  },
+  {
+   "id": "ms-53",
+   "question": "A client who takes ibuprofen every day has black stools, sticky like tar. What do you suspect?",
+   "options": [
+    "Bleeding in the stomach",
+    "Too much fiber",
+    "A gallstone",
+    "Bleeding hemorrhoids"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Blood turns black on its way through the bowel. Ibuprofen and similar drugs weaken the lining of the stomach.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 11, Gastrointestinal System Alterations"
+   ]
+  },
+  {
+   "id": "ms-16",
+   "question": "A client with a blood clot in the leg is suddenly short of breath and has chest pain. What do you think of first?",
+   "options": [
+    "A panic attack",
+    "Heartburn",
+    "A cold",
+    "A clot that moved to the lung"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "A pulmonary embolism can kill within minutes. Raise the head of the bed, give oxygen as your protocol allows, and call the rapid response team.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 5, Cardiovascular Alterations"
+   ]
+  },
+  {
+   "id": "ms-29",
+   "question": "A client with sickle cell disease comes in with severe pain in the arms and legs. What comes first?",
+   "options": [
+    "Oxygen as needed and strong pain relief",
+    "A long walk to loosen the muscles",
+    "Less to drink",
+    "Ice packs on the painful places"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "The sickled cells block small vessels, so tissue gets too little oxygen. Cold and too little fluid make it worse.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 3, Hematological Alterations"
+   ]
+  },
+  {
+   "id": "ms-42",
+   "question": "How do you give potassium chloride through a vein?",
+   "options": [
+    "Undiluted through a central line, as fast as it runs",
+    "Diluted and slowly, on a pump",
+    "As a quick push",
+    "As a push, if the client is on a monitor"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Given fast, potassium stops the heart. No order changes that.",
+   "sources": [
+    "Open RN, Nursing Fundamentals 2e, chapter 15, Fluids and Electrolytes"
+   ]
+  },
+  {
+   "id": "ms-48",
+   "question": "A client says: “This is the worst headache of my life. It came out of nowhere.” What do you suspect?",
+   "options": [
+    "A sinus infection",
+    "A tension headache",
+    "Too little coffee",
+    "Bleeding in the brain"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Call the stroke team. Aspirin and other blood thinners are out until a CT scan has shown that nothing bleeds.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 9, Nervous System Alterations"
+   ]
+  },
+  {
+   "id": "ms-23",
+   "question": "What helps most to prevent pneumonia after surgery?",
+   "options": [
+    "Giving less to drink",
+    "Closing the windows",
+    "Getting the client out of bed and walking early",
+    "Keeping the client flat in bed"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Walking opens the lungs and moves mucus. Between walks, the client uses the incentive spirometer.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 2, Perioperative Care"
+   ]
+  },
+  {
+   "id": "ms-36",
+   "question": "After brain surgery, a client passes liters of very pale urine and is always thirsty. His blood sugar is normal. What fits best?",
+   "options": [
+    "SIADH",
+    "Type 2 diabetes",
+    "A bladder infection",
+    "Diabetes insipidus"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The pituitary gives off too little ADH, so the kidneys let the water go. In SIADH the opposite happens, and the client passes little urine.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 7, Endocrine Alterations"
+   ]
+  },
+  {
+   "id": "ms-10",
+   "question": "A client’s lower legs swell because the veins are weak. What do you teach her?",
+   "options": [
+    "To raise the legs above the level of the heart when she sits",
+    "To let the legs hang down as much as she can",
+    "To stand still for an hour a day",
+    "To keep a hot pack on the legs"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Raised legs let the blood flow back by its own weight. With poor arteries, raising the legs can make the pain worse.",
+   "sources": [
+    "Open RN, Health Alterations, chapter 5, Cardiovascular Alterations"
+   ]
+  }
+ ]
+}

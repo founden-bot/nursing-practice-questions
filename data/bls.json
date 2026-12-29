@@ -1,0 +1,859 @@
+{
+ "title": "BLS practice test: 50 questions with answers",
+ "source": "https://nursingjobs.now/bls-practice-test",
+ "license": "CC BY 4.0",
+ "notes": "These questions are for practice. They are not the exam of any course, they give no card, and the American Heart Association has no part in them. In an emergency, follow your training and your facility's protocol.",
+ "questions": [
+  {
+   "id": "bl-01",
+   "question": "A man lies still on the floor of a hallway, and the scene is safe. What do you do first?",
+   "options": [
+    "Start compressions",
+    "Give 2 breaths",
+    "Go and get the AED",
+    "Tap his shoulder and shout"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Find out whether he responds. If he does not, shout for help, and then check his pulse and breathing.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-02",
+   "question": "How long do you take to check the pulse and breathing of an unresponsive adult?",
+   "options": [
+    "Up to 3 seconds",
+    "5 to 10 seconds",
+    "15 to 20 seconds",
+    "30 seconds"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "You check both at the same time. If you are not sure you feel a pulse within 10 seconds, start CPR.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-03",
+   "question": "Where do you feel for the pulse of an unresponsive adult?",
+   "options": [
+    "At the artery on top of the foot",
+    "At the radial artery in the wrist",
+    "At the brachial artery in the upper arm",
+    "At the carotid artery in the neck"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The carotid pulse is the last one to go when the blood pressure is very low. The brachial artery is for infants.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-04",
+   "question": "Where do you put your hands for compressions on an adult?",
+   "options": [
+    "On the upper half of the breastbone",
+    "On the left side, over the heart",
+    "On the belly, just below the breastbone",
+    "On the lower half of the breastbone"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Put the heel of one hand on the center of the chest and the other hand on top. Lower than the breastbone you can injure the liver.",
+   "sources": [
+    "American Heart Association, BLS adult CPR and AED skills checklist, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-05",
+   "question": "A coworker does compressions on an adult at about 140 a minute. What do you tell her?",
+   "options": [
+    "Slow down to 100 to 120",
+    "Keep this rate",
+    "Go faster",
+    "Slow down to 60 to 80"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Above 120 the heart has too little time to fill, and compressions get shallow.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-06",
+   "question": "The feedback device shows that a coworker pushes 1.4 inches (3.5 cm) deep on an adult. What do you tell him?",
+   "options": [
+    "Push deeper, at least 2 inches (5 cm)",
+    "Keep this depth and push faster",
+    "This is deep enough",
+    "Push less deep, about 1 inch (2.5 cm)"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Most people do not push deep enough, and they get tired without noticing it.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-07",
+   "question": "What do you do between two compressions?",
+   "options": [
+    "Keep a little weight on the chest",
+    "Lift your hands off the chest",
+    "Pause for 1 second",
+    "Let the chest come all the way back up"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The heart fills while the chest comes up. Your hands stay on the chest, but you do not lean on it.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-08",
+   "question": "You give a breath with a pocket mask. How do you know it is right?",
+   "options": [
+    "The chest does not move",
+    "You hear air leak from the mask",
+    "It takes 3 seconds and the belly rises",
+    "It takes 1 second and the chest rises"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "More air than that goes to the stomach and can make the patient vomit.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-09",
+   "question": "For how long may compressions stop at most, for example to give 2 breaths?",
+   "options": [
+    "Less than 10 seconds",
+    "Less than 20 seconds",
+    "Less than 30 seconds",
+    "Less than 1 minute"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Every pause stops the blood flow to the brain and the heart, and it takes several compressions to build it up again.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-10",
+   "question": "An adult does not respond and only gasps now and then. You feel no pulse. What do you do?",
+   "options": [
+    "Start CPR",
+    "Put her on her side",
+    "Give oxygen and watch her",
+    "Give 1 breath every 6 seconds"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Gasping is not breathing. It is common in the first minutes of a cardiac arrest.",
+   "sources": [
+    "American Heart Association, CPR and choking posters, January 2026 (international edition, posted by the Irish Heart Foundation)",
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-11",
+   "question": "Two of you do CPR on an adult with a bag-mask device. How many compressions and breaths do you give?",
+   "options": [
+    "15 compressions, then 2 breaths",
+    "30 compressions, then 2 breaths",
+    "30 compressions, then 1 breath",
+    "50 compressions, then 2 breaths"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "For an adult it is 30 to 2 with one rescuer and with two. The 15 to 2 is for children and infants when there are two of you.",
+   "sources": [
+    "American Heart Association, Advanced Cardiovascular Life Support algorithms, December 2025 (international English edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-12",
+   "question": "Somebody has put the AED next to the patient. What is your first step with it?",
+   "options": [
+    "Check the pulse again",
+    "Put the pads on",
+    "Turn it on",
+    "Press the shock button"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Once it is on, it tells you each next step. Some devices turn on when you open the lid.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-13",
+   "question": "Where do the two AED pads go on an adult?",
+   "options": [
+    "On the patient's upper right chest, and left side below the armpit",
+    "On the patient's upper left chest, and right side below the armpit",
+    "Both on the left side of the patient's chest",
+    "One on the patient's chest and one on the belly"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "This way the shock goes through the heart. The picture on each pad shows the place.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-14",
+   "question": "The patient wears a thin T-shirt. How do you put the pads on?",
+   "options": [
+    "Over the shirt, with gel",
+    "On the arms, where the skin is bare",
+    "Over the shirt, when it is dry",
+    "Remove or cut the shirt, and put them on bare skin"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The pads only work when they stick to the skin.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-15",
+   "question": "The AED is analyzing the heart rhythm. What do you do?",
+   "options": [
+    "Take the pads off",
+    "Go on with compressions",
+    "Make sure nobody touches the patient",
+    "Give 2 breaths"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Any movement can disturb the reading. That includes the person who gives the breaths.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-16",
+   "question": "The AED gave a shock. What do you do right after it?",
+   "options": [
+    "Check the pulse",
+    "Let the AED analyze again",
+    "Take the pads off",
+    "Start compressions"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "The heart needs compressions right after a shock. The pads stay on, and the AED analyzes again after about 2 minutes.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-17",
+   "question": "The AED says that no shock is advised. The patient still does not respond or breathe. What do you do?",
+   "options": [
+    "Go on with CPR, starting with compressions",
+    "Press the shock button anyway",
+    "Move the pads and analyze again",
+    "Stop, because the heart is beating"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "No shock advised means that a shock would not help this rhythm. It does not mean that the heart is beating well.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-18",
+   "question": "From what age do you use the adult pads of an AED?",
+   "options": [
+    "1 year",
+    "5 years",
+    "8 years",
+    "16 years"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Under 8 you use the child pads or the child setting when the AED has them.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-19",
+   "question": "Two of you are doing CPR on an adult when the AED arrives. When do you use it?",
+   "options": [
+    "After 5 more cycles of CPR",
+    "After the next pulse check",
+    "Right away",
+    "When the ambulance is there"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "One goes on with compressions while the other turns the AED on and puts on the pads. Every minute without a shock lowers the chance of survival.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-20",
+   "question": "Who counts as a child in BLS for health care professionals?",
+   "options": [
+    "From 1 month to 1 year",
+    "From 1 year to puberty",
+    "From 1 year to 5 years",
+    "From 1 year to 18 years"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Under 1 year it is an infant. From puberty on you follow the steps for adults.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-21",
+   "question": "You are alone and do CPR on a 5-year-old. How many compressions and breaths do you give?",
+   "options": [
+    "5 compressions, then 1 breath",
+    "15 compressions, then 2 breaths",
+    "30 compressions, then 2 breaths",
+    "50 compressions, then 2 breaths"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Alone it is 30 to 2 at any age. When a second rescuer comes, you change to 15 to 2.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-22",
+   "question": "Now two of you do CPR on a 5-year-old. How many compressions and breaths do you give?",
+   "options": [
+    "5 compressions, then 1 breath",
+    "15 compressions, then 2 breaths",
+    "30 compressions, then 2 breaths",
+    "30 compressions, then 1 breath"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Children need breaths more often than adults, because most of them went into arrest from a lack of oxygen.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-23",
+   "question": "How deep do you push on a child's chest?",
+   "options": [
+    "One fifth of its depth, about 1 inch (2.5 cm)",
+    "Two thirds of its depth, about 4 inches (10 cm)",
+    "At least one third of its depth, about 2 inches (5 cm)",
+    "One tenth of its depth, about half an inch (1.5 cm)"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "One third fits every size of child.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-24",
+   "question": "What do you use for compressions on a child?",
+   "options": [
+    "Two fingers",
+    "Always two hands",
+    "Always one hand",
+    "One hand or two, whichever lets you push deep enough"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "It depends on how big the child is and how strong you are.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-25",
+   "question": "You are alone and find a child without pulse or breathing. Nobody saw it happen, and you must leave to call for help. When do you go?",
+   "options": [
+    "At once",
+    "After 5 cycles of CPR",
+    "After 1 breath",
+    "After 10 minutes of CPR"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Nobody saw it, so the cause is probably a lack of oxygen, and CPR helps first. Five cycles take about 2 minutes.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-26",
+   "question": "A child suddenly collapses in front of you. She does not respond or breathe, and you are alone. What comes first?",
+   "options": [
+    "Call for help and get an AED",
+    "2 breaths",
+    "A pulse check of 1 minute",
+    "5 cycles of CPR"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "A sudden collapse that you see can come from the heart rhythm, and then the child needs a shock soon.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-27",
+   "question": "What is the most common reason that a child's heart stops?",
+   "options": [
+    "High blood pressure",
+    "A heart attack",
+    "Breathing failure or shock",
+    "A stroke"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "That is why breaths matter so much in children.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-28",
+   "question": "You are alone with an infant in cardiac arrest. How do you compress the chest under the 2025 guidelines?",
+   "options": [
+    "With 2 fingers",
+    "With 2 hands on top of each other",
+    "With your palm on the belly",
+    "With the heel of 1 hand, or with 2 thumbs"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "Two fingers are out since 2025, because they do not push deep enough.",
+   "sources": [
+    "American Heart Association, 2025 BLS Science Summary Table"
+   ]
+  },
+  {
+   "id": "bl-29",
+   "question": "Two of you do CPR on an infant. Which technique does the one who compresses use?",
+   "options": [
+    "2 thumbs, with the hands around the chest",
+    "The heels of both hands",
+    "1 thumb",
+    "2 fingers"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Your thumbs push while your fingers support the back. It gives better depth and blood flow.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-30",
+   "question": "Where do you push on an infant's chest?",
+   "options": [
+    "On the left, over the heart",
+    "In the center, just below the nipple line",
+    "In the center, just above the nipple line",
+    "On the lower tip of the breastbone"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "On the tip of the breastbone you can injure the liver.",
+   "sources": [
+    "American Heart Association, BLS infant CPR skills checklist, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-31",
+   "question": "How deep do you push on an infant's chest?",
+   "options": [
+    "About 0.5 inch (1 cm)",
+    "About 1 inch (2.5 cm)",
+    "About 1.5 inches (4 cm)",
+    "About 2.5 inches (6 cm)"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "That is at least one third of the depth of the chest.",
+   "sources": [
+    "American Heart Association, BLS infant CPR skills checklist, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-32",
+   "question": "Where do you feel for the pulse of an infant?",
+   "options": [
+    "At the radial artery in the wrist",
+    "At the artery on top of the foot",
+    "At the carotid artery in the neck",
+    "At the brachial artery in the upper arm"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "An infant's neck is short and chubby, so the carotid pulse is hard to find.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-33",
+   "question": "How fast do you compress the chest of an infant?",
+   "options": [
+    "80 to 100 a minute",
+    "100 to 120 a minute",
+    "120 to 140 a minute",
+    "140 to 160 a minute"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "The rate is the same at every age. Only the depth and the technique change.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-34",
+   "question": "An adult has a pulse but does not breathe. How often do you give a breath?",
+   "options": [
+    "Every 2 to 3 seconds",
+    "Every 6 seconds",
+    "Every 10 seconds",
+    "Every 15 seconds"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "That is 10 breaths a minute. Every 2 to 3 seconds is for children and infants.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-35",
+   "question": "A 4-year-old has a strong pulse but does not breathe. How often do you give a breath?",
+   "options": [
+    "Every 2 to 3 seconds",
+    "Every 6 seconds",
+    "Every 8 seconds",
+    "Every 10 seconds"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Children breathe faster than adults. It makes 20 to 30 breaths a minute.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-36",
+   "question": "You give breaths to a patient who has a pulse. How often do you check that the pulse is still there?",
+   "options": [
+    "Every 30 seconds",
+    "Every 2 minutes",
+    "Every 5 minutes",
+    "Every 10 minutes"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Without breathing, the heart can stop at any moment. When the pulse is gone, start CPR.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-37",
+   "question": "An infant in cardiac arrest has an endotracheal tube. How do you give breaths during CPR?",
+   "options": [
+    "1 every 2 to 3 seconds, without pausing compressions",
+    "1 every 6 seconds, without pausing compressions",
+    "2 after every 15 compressions",
+    "2 after every 30 compressions"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "With a tube in place, nobody waits for the breaths. The 6 seconds are for adults.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-38",
+   "question": "How much air do you give with a bag-mask device?",
+   "options": [
+    "Until you feel resistance",
+    "Just enough to see the chest rise",
+    "As much as you can in 1 second",
+    "The whole bag"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Large breaths push air into the stomach and slow the blood that flows back to the heart.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-39",
+   "question": "What is the danger of too many breaths during CPR?",
+   "options": [
+    "The body cools down",
+    "The AED can no longer read the rhythm",
+    "Less blood flows back to the heart",
+    "The patient wakes up in pain"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Each breath raises the pressure in the chest. Then the veins empty less well and less blood reaches the brain.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-40",
+   "question": "Which sign tells you that a choking adult needs help at once?",
+   "options": [
+    "He coughs loudly",
+    "He says that something is stuck",
+    "He breathes fast and talks",
+    "He cannot speak or cough"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "While somebody can cough hard or talk, air still gets through. Stay close and let him cough.",
+   "sources": [
+    "American Heart Association, CPR and choking posters, January 2026 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-41",
+   "question": "A 6-year-old is choking and cannot make a sound. What do you do under the 2025 guidelines?",
+   "options": [
+    "5 back blows, then 5 abdominal thrusts, and repeat",
+    "Abdominal thrusts only",
+    "A finger sweep of the mouth",
+    "5 back blows, then 5 chest thrusts, and repeat"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "It is the same as for an adult. Chest thrusts are for infants.",
+   "sources": [
+    "American Heart Association, 2025 BLS Science Summary Table"
+   ]
+  },
+  {
+   "id": "bl-42",
+   "question": "A 7-month-old is choking and cannot cry. What do you do?",
+   "options": [
+    "2 breaths, then 30 compressions",
+    "5 back blows, then 5 chest thrusts, and repeat",
+    "5 back blows, then 5 abdominal thrusts, and repeat",
+    "Hold her upside down by the feet"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "Never use abdominal thrusts on an infant, because they can injure the liver. Give the chest thrusts with the heel of 1 hand.",
+   "sources": [
+    "American Heart Association, 2025 BLS Science Summary Table"
+   ]
+  },
+  {
+   "id": "bl-43",
+   "question": "A choking adult stops responding. What do you do?",
+   "options": [
+    "Go on with abdominal thrusts",
+    "Give 5 more back blows",
+    "Lower her to the floor and start CPR",
+    "Wait until she breathes again"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "Compressions can push the object out. Look in the mouth each time before you give the breaths.",
+   "sources": [
+    "American Heart Association, CPR and choking posters, January 2026 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-44",
+   "question": "During CPR on a patient who choked, you open the mouth and see nothing. What do you do?",
+   "options": [
+    "Stop CPR and give back blows",
+    "Skip all breaths from now on",
+    "Feel deep in the throat with a finger",
+    "Go on with CPR, without reaching in"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "You could push the object in farther. Take it out only when you can see it.",
+   "sources": [
+    "American Heart Association, CPR and choking posters, January 2026 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-45",
+   "question": "You think a patient took too many opioids. He has a pulse but does not breathe. What do you do?",
+   "options": [
+    "Give breaths and naloxone",
+    "Attach an AED and wait",
+    "Start compressions",
+    "Put him on his side and wait"
+   ],
+   "right": [
+    0
+   ],
+   "reason": "Opioids stop the breathing first. Breaths keep him alive until naloxone works. Call for help right away.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-46",
+   "question": "You think a patient took too many opioids. She does not breathe and has no pulse. What comes first?",
+   "options": [
+    "Naloxone, then wait 3 minutes",
+    "CPR",
+    "Breaths only, 1 every 6 seconds",
+    "Putting her on her side"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "This is cardiac arrest, so she gets CPR and an AED. Naloxone can be given too, but it never delays CPR.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-47",
+   "question": "A patient who took opioids is drowsy, but he breathes normally and has a pulse. What do you do?",
+   "options": [
+    "Give 1 breath every 6 seconds",
+    "Let him sleep and look in after an hour",
+    "Watch his breathing and consider naloxone",
+    "Start CPR"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "His breathing can stop later. Call for help and stay with him.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-48",
+   "question": "A woman who is 8 months pregnant is in cardiac arrest. What is true about compressions, breaths and the AED?",
+   "options": [
+    "She gets breaths only",
+    "The AED is not used",
+    "Compressions are half as deep",
+    "They are the same as for any adult"
+   ],
+   "right": [
+    3
+   ],
+   "reason": "When there are enough trained people, one of them also pushes the uterus to the side, so that the blood can flow back.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-49",
+   "question": "In a code, what is the lowest share of the time that somebody should be doing compressions?",
+   "options": [
+    "20%",
+    "40%",
+    "60%",
+    "95%"
+   ],
+   "right": [
+    2
+   ],
+   "reason": "This is the chest compression fraction (CCF). A good team reaches 80%.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  },
+  {
+   "id": "bl-50",
+   "question": "In a code, the team leader asks you to get the AED. What do you do first?",
+   "options": [
+    "Wait until she asks again",
+    "Repeat the order out loud",
+    "Write it down",
+    "Go without answering"
+   ],
+   "right": [
+    1
+   ],
+   "reason": "This is closed-loop communication. You say the order back, do it, and then report that it is done.",
+   "sources": [
+    "American Heart Association, BLS renewal lesson plans, 2025 (international edition, posted by the Irish Heart Foundation)"
+   ]
+  }
+ ]
+}
